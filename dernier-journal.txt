@@ -6,7 +6,7 @@ Instagram · posts publiés par l'API sur 24 h : 45 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 102 infos
+Web · GOOGLE NEWS → HTTP 429
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -19,50 +19,48 @@ Web · IGN FRANCE → 24 infos
 Web · JEUXVIDEO.COM → 16 infos
 Web · INSIDER GAMING → 5 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
-Instagram · @playstationfr → 12 posts lus, 2 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6062 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6072 / 10000)
+Instagram · @playstationfr → 12 posts lus, 1 gardés
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6080 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6090 / 10000)
 Lancement GTA 6 jusqu'au 2026-11-30T23:59 : 16 posts/jour maxi, note mini 5
-230 infos fraîches et jamais traitées (sur 487 lues)
+161 infos fraîches et jamais traitées (sur 384 lues)
   10/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
    9/10 ✗ déjà publiée « GTA VI Pushes Series To Nearly 1 Trillion YouTube Views With Record Br »
   10/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
    8/10 ✗ déjà publiée « GTA VI Features a Previously Unreleased Song From D’Angelo  »
    9/10 ✗ déjà publiée « GTA VI Causes Console Sales Surge, Physical Copies Dominate UK Charts! »
    9/10 ✗ déjà publiée « GTA VI Pushes Series To Nearly 1 Trillion YouTube Views With Record Br »
+   2/10 ✗ pas une news « Tous les joueurs de GTA 6 devraient avoir cette manette pour améliorer »
+   8/10 ✓ « Justice Watched GTA VI For 8 Hours A Day, Story Rewrites Changed It Al »
+   4/10 ✗ pas une news « Les 9 gangs de GTA 6 et leurs zones d'activité »
+   7/10 ✓ « Est-ce que coucher dans “GTA VI”, c’est tromper ? »
+   7/10 ✗ déjà publiée « Est-ce que coucher dans “GTA VI”, c’est tromper ? »
+   3/10 ✗ pas une news « PODCAST - Nos premières impressions sur GTA VI »
+   1/10 ✗ pas une news « Vous avez aimé réparer des maisons dans GTA 6 ? Voici 5 jeux où vous p »
    5/10 ✓ « Brèves de culture : « GTA VI » bat tous les records, prix Renaudot des »
-   0/10 ✗ pas une news « Un Coup Bien Monté GTA 6 : Quel choix faire pendant la scène de Jason  »
-   7/10 ✓ « ‘GTA 6’ Has Two Main, Mirrored Endgame Problems »
-   8/10 ✓ « Top albums France: la soundtrack de GTA VI, #1 avec 26 000 ventes, mei »
-   8/10 ✗ déjà publiée « Gamer Gets Hate for Playing GTA 6 While Their Wife is Giving Birth »
-   0/10 ✗ pas une news « GTA 6: All Peewees Billboard locations, rewards »
-   0/10 ✗ pas une news « How To Unlock More Hair And Makeup Styles For Jason And Lucia In GTA 6 »
-   0/10 ✗ pas une news « GTA 6: Can Lucia Make Money Dancing At Strip Clubs? »
+   1/10 ✗ pas une news « Guide de pêche de GTA 6 : toutes les espèces, tous les leurres et tous »
    6/10 ✓ « La technologie NVIDIA DLSS 5 pourrait bientôt arriver sur la version P »
-   6/10 ✗ déjà publiée « NVIDIA DLSS 5 may be coming soon to the unofficial PC version of GTA 6 »
-  10/10 ✗ déjà publiée « Grand Theft Auto VI Sold Over 53 Million Units and Grossed $4.7 Billio »
-   0/10 ✗ pas une news « How to get the Truffade Thrax in GTA 6 »
    6/10 ✓ « Le portage PC de Grand Theft Auto VI avec un Intel Core i9 13900K et u »
-   6/10 ✗ déjà publiée « Grand Theft Auto VI PC port with Intel Core i9 13900K and RTX 5060 Ti  »
-GAMING · 5 infos retenues, meilleure : « Top albums France: la soundtrack de GTA VI, #1 avec 26 000 ventes, meilleur déma » (8/10)
-  article · musicbiz.media
-  article · 3562 caractères lus
-  photo · 1 image(s) : 1088x1344
+   6/10 ✓ « Le développeur de GTA 6 affirme que les magasins de Leonida sont conçu »
+   7/10 ✓ « GTA 6 sur PC, Superintelligence et hypothèse de Riemann – le récap tec »
+   7/10 ✓ « Ni de droite, ni de gauche, voire de nulle part : GTA VI, cet objet po »
+GAMING · 8 infos retenues, meilleure : « Justice Watched GTA VI For 8 Hours A Day, Story Rewrites Changed It All » (8/10)
+  photo · 3 image(s) : 1500x1500, 3200x3200, 1024x576
+  contexte · 1 complément(s) : GTA BOOM
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche « Grand Theft Auto VI The Album » trop vague : pas de vidéo
-  vidéo · trouvée sur X « GTA 6 gameplay » (12997 likes) : i still don't understand how some people hate on gta 6.
-
-this is what 
-  vidéo · téléchargée (67 s, 6 Mo)
+  vidéo · recherche X « Justice band Quotidien GTA 6 » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « Justice band » (447 likes) : tony hadley sang true, gold and every other spandau ballet hit, and in
+  vidéo · téléchargée (112 s, 10 Mo)
   vidéo · 40 images analysées, texte incrusté sur 40
-  couverture · video@22s · zoom 1.0 · propre
-  carrousel prêt : « Grand Theft Auto VI: The Album est numéro un en France » (4 slides)
-  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (7.2 s)
-  vidéo · 10 images analysées, texte incrusté sur 10
-  vidéo · temps forts : 5 passages (6s, 22s, 45s, 52s, 62s) sur 67 s
-  reel · 8.8 s · 5 plans dont 5 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgSpF2VEs3I/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgSpNY1hpHP/
+  couverture · photo3 · zoom 1.0 · propre
+  carrousel prêt : « Justice a regardé GTA 6 huit heures par jour » (4 slides)
+  voix · ⚠️ refaite, texte différent (65%) : « Justice a regardé GTA 6 8 heures par jour pour la musique. 75% de leur travail a été coupé. Tu écouterais la musique du jeu ? Justice a regardé GTA 6 8 heures p »
+  voix · contrôle OK (96%, essai 2, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (7.9 s)
+  vidéo · 12 images analysées, texte incrusté sur 12
+  vidéo · temps forts : 6 passages (21s, 26s, 44s, 88s, 96s, 102s) sur 112 s
+  reel · 9.6 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgSwCYdjdPd/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgSwD6HhIyf/
   ✅ STORY PUBLIÉE (vidéo)
 Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
