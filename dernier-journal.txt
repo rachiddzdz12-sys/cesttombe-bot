@@ -6,7 +6,7 @@ Instagram · posts publiés par l'API sur 24 h : 45 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 102 infos
+Web · GOOGLE NEWS → HTTP 429
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -17,51 +17,69 @@ Web · GTABASE → 30 infos
 Web · GAMEKULT → 12 infos
 Web · IGN FRANCE → 24 infos
 Web · JEUXVIDEO.COM → 16 infos
-Web · INSIDER GAMING → 6 infos
+Web · INSIDER GAMING → 7 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 1 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6104 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6114 / 10000)
-X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 7 gardés (ce mois : 6122 / 10000)
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6130 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6140 / 10000)
 Lancement GTA 6 jusqu'au 2026-11-30T23:59 : 16 posts/jour maxi, note mini 5
-236 infos fraîches et jamais traitées (sur 494 lues)
+155 infos fraîches et jamais traitées (sur 386 lues)
+   5/10 ✗ déjà publiée « GTA VI Gets Special Treatment From XBOX When Cloud Streamed!  »
    6/10 ✗ déjà publiée « GTA VI Features a Hidden Memorial for Rockstar Developers' Late Family »
-  10/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
-   8/10 ✗ déjà publiée « GTA VI Pushes Series To Nearly 1 Trillion YouTube Views With Record Br »
-  10/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
-   8/10 ✗ déjà publiée « GTA VI Features a Previously Unreleased Song From D’Angelo  »
-   9/10 ✗ déjà publiée « GTA VI Causes Console Sales Surge, Physical Copies Dominate UK Charts! »
-   3/10 ✗ pas une news « Not sure if I can put up with GTA 6 anymore. The player freedom is ver »
-   4/10 ✗ pas une news « The weather effects in GTA VI make the game so much more immersive 😮‍💨 »
-   5/10 ✓ « GTA 6 Mobile IOS Port (10-25 fps) VERY LOW RESOLUTION (using the windo »
-   4/10 ✗ pas une news « Rain in GTA 6 is beautiful. »
-   5/10 ✗ pas une news « Does GTA 6’s slow start, running errands and chores, drag the game dow »
-   8/10 ✗ déjà publiée « GTA 6's Lucia Actor Says She Spent Nearly A Decade In The Role »
-   7/10 ✗ déjà publiée « GTA 6 fait aussi vendre des consoles »
-   8/10 ✓ « GTA 6 à 120 FPS en 4K sur PS5 Pro : PSSR et Frame Generation »
-   7/10 ✗ déjà publiée « Some PS5 players are noticing worse visuals in GTA 6 after the latest  »
-   7/10 ✓ « GTA 6 money glitch earns you $1M in 5 minutes, but it's so easy it'll  »
-   2/10 ✗ pas une news « How to Find the Pegassi Gold Rush Tempesta in GTA 6—Blinged Up Vehicle »
-   2/10 ✗ pas une news « How to Find the Pegassi Gold Rush Tempesta in GTA 6—Blinged Up Vehicle »
-   2/10 ✗ pas une news « How To Unlock Permanent Health, Stamina, And Focus Buffs In GTA 6 »
-   8/10 ✗ déjà publiée « Retailers Can’t Keep Up With PS5 Demand Following GTA 6's Launch »
-GAMING · 3 infos retenues, meilleure : « GTA 6 à 120 FPS en 4K sur PS5 Pro : PSSR et Frame Generation » (8/10)
-  article · pro-gamer.fr
-  article · 5747 caractères lus
-  photo · 1 image(s) : 1200x675
-  visuels · steam « Grand Theft Auto VI » → 3 image(s)
-  vidéo · trouvée sur X « GTA 6 PS5 Pro 120 FPS Sword » (834 likes) : “oh it’s gonna tank in the city” 😂
-“you’re only showing light scenes” 
-  vidéo · téléchargée (62 s, 16 Mo)
-  vidéo · 40 images analysées, texte incrusté sur 40
-  couverture · photo1 · zoom 1.0 · propre
-  carrousel prêt : « GTA 6 à 120 FPS sur PS5 Pro » (4 slides)
+   9/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
+   7/10 ✗ déjà publiée « GTA VI Pushes Series To Nearly 1 Trillion YouTube Views With Record Br »
+   9/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
+   6/10 ✗ déjà publiée « GTA VI Features a Previously Unreleased Song From D’Angelo  »
+   1/10 ✗ pas une news « How to Find the Gold Pegassi Lustrous Toros in GTA 6—Blinged Up Vehicl »
+   8/10 ✓ « « C’est ça le jeu dont tout le monde parle ? » : Jules Koundé s’attaqu »
+   6/10 ✗ déjà publiée « GTA 6 fait aussi vendre des consoles »
+   7/10 ✓ « Même en réduisant la résolution à 50 % sur PS5 de base dans GTA 6, on  »
+   2/10 ✗ pas une news « All GTA 6 Lucia Naked Glitches, Sex Guides & Romance Options »
+   6/10 ✓ « GTA 6 rend-il les jeunes violents ? Une psy spécialisée répond aux que »
+   6/10 ✗ déjà publiée « GTA 6 rend-il les jeunes violents ? Une psy spécialisée répond aux que »
+   7/10 ✓ « «GTA VI»: le jeu accusé d’être devenu trop gentil »
+   7/10 ✓ « Les optimisations de Cool Fox ont permis à GTA VI de fonctionner sur u »
+   0/10 ✗ pas une news « Soluce chapitre 2 GTA 6 : Liste des missions, comment toutes les finir »
+   6/10 ✓ « Est-ce que coucher dans “GTA VI”, c’est tromper ? »
+   1/10 ✗ pas une news « Vous avez aimé réparer des maisons dans GTA 6 ? Voici 5 jeux où vous p »
+   3/10 ✗ trop faible (mini 5) « Brèves de culture : « GTA VI » bat tous les records, prix Renaudot des »
+   1/10 ✗ pas une news « Un Coup Bien Monté GTA 6 : Quel choix faire pendant la scène de Jason  »
+GAMING · 6 infos retenues, meilleure : « « C’est ça le jeu dont tout le monde parle ? » : Jules Koundé s’attaque frontale » (8/10)
+  article · leparisien.fr
+  article · 164 caractères lus
+  ⏭️ article illisible, info écartée : « « C’est ça le jeu dont tout le monde parle ? » : Jules Kound »
+  article · fr.gamegpu.com
+  article · 2368 caractères lus
+  photo · 1 image(s) : 1920x1080
+  contexte · 1 complément(s) : LES NUMÉRIQUES
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · trouvée sur X « GTA 6 PS5 gameplay test » (9599 likes) : the ps5 blackout has started. i called it back in early august. first 
+  vidéo · téléchargée (33 s, 6 Mo)
+  vidéo · 33 images analysées, texte incrusté sur 12
+  couverture · photo1 · zoom 1.25 · propre
+  carrousel prêt : « GTA 6 ne peut pas atteindre 60 FPS sur PS5 » (4 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (7.8 s)
+  vidéo · 12 images analysées, texte incrusté sur 3
+  vidéo · temps forts : 6 passages (2s, 8s, 10s, 14s, 26s, 28s) sur 33 s
+  reel · 9.5 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ⏭️ déjà publié sur le compte (https://www.instagram.com/p/DgR_2LUDcwh/) : on passe
+  article · 24heures.ch
+  article · 4503 caractères lus
+  photo · 1 image(s) : 1200x599
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche « Grand Theft Auto VI gameplay » trop vague : pas de vidéo
+  vidéo · trouvée sur X « GTA 6 gameplay » (3662 likes) : jason is one cold mf gta 6 stealth gameplay 💀 https://t.co/qbw3amswvq
+  vidéo · téléchargée (32 s, 7 Mo)
+  vidéo · 32 images analysées, texte incrusté sur 10
+  couverture · video@0s · zoom 1.0 · propre
+  carrousel prêt : « Le nouveau GTA 6 accusé d'être trop gentil » (4 slides)
   voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (10.8 s)
-  vidéo · 14 images analysées, texte incrusté sur 14
-  vidéo · temps forts : 7 passages (8s, 20s, 36s, 40s, 42s, 48s, 50s) sur 62 s
-  reel · 12.5 s · 8 plans dont 8 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgS9vdymqm2/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgS9wzQBe7g/
+  voix · Gemini (Aoede) (8.6 s)
+  vidéo · 12 images analysées, texte incrusté sur 5
+  vidéo · temps forts : 6 passages (1s, 4s, 6s, 10s, 27s, 29s) sur 32 s
+  reel · 10.2 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgTE5PeEoo7/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgTE9AlIGwC/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
