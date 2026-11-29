@@ -1,1 +1,37 @@
-Pas de post : dernier post il y a 174 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (17 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → 10 tweets lus, 1 gardés (ce mois : 1532 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 10 gardés (ce mois : 1542 / 9000)
+X · @Rapunchline → 5 tweets lus, 5 gardés (ce mois : 1547 / 9000)
+X · @SpotifyFrance → 4 tweets lus, 4 gardés (ce mois : 1551 / 9000)
+6 infos fraîches et jamais traitées (sur 56 lues)
+   0/10 ✗ pas une news « 🚨 ALERTE !  »
+   0/10 ✗ pas une news « 🚨 INCROYABLE ! »
+   5/10 ✗ trop faible (mini 6) « Ninho est passé derrière la caméra 😂 »
+   6/10 ✓ « « Je voulais être un rappeur fort » ✍️ »
+   7/10 ✓ « Aya Nakamura rejoint Triangle des Bermudes sur la scène de l’Accor Are »
+   9/10 ✗ déjà publiée « 🔥 En direct de leur deuxième date à l’Accor Arena, Triangle des Bermud »
+RAP FR · 2 infos retenues, meilleure : « Aya Nakamura rejoint Triangle des Bermudes sur la scène de l’Accor Arena 💃🏽 » (7/10)
+  photo · 1 image(s) : 720x1280
+  contexte · 3 complément(s) : @BOOSKA_P, @RAP.MINUTE, @RAPUNCHLINE
+  visuels · deezer « Aya Nakamura » → 3 image(s)
+  visuels · deezer « Triangle des Bermudes » → 3 image(s)
+  vidéo · téléchargée (37 s, 9 Mo)
+  vidéo · 37 images analysées, texte incrusté sur 14
+  couverture LE BRUIT · video@12s · plein
+  carrousel prêt : « Aya Nakamura rejoint Triangle des Bermudes à l'Accor Arena » (3 slides)
+  voix · contrôle OK (95%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (6.2 s)
+  vidéo · 14 images analysées, texte incrusté sur 0
+  vidéo · temps forts : 7 passages (10s, 20s, 24s, 26s, 28s, 31s, 33s) sur 37 s
+  reel LE BRUIT · 12.7 s · 4 plans · vidéo de la source en fond (plein, 12.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgVAm8nCcdb/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgVAstEJ1--/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : réponse en 2 s
