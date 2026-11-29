@@ -1,6 +1,5 @@
 {
  "vus": {
-  "ig:18040139858849900": "2026-11-15T12:31:25.023120+00:00",
   "ig:18119642474020380": "2026-11-15T18:01:40.440346+00:00",
   "web:google news:CBMi0wFBVV95cUxQbUlyVlhCYXdIRV84aEpUTTFWOVkzWmxwRndPX3VzOEY2T0UtZkEySnFRajh1c3FBY1ZvZ3VmUmNxeVZSd3V0V3lYRGY1aFNEbEdBMXlqd181OFI0SVBwbWZnMkpmNlRiTWJvelZqZjdxa25kSzZDRVh0SXY3TDNuZEtUZTRxQXhLMlg0R3RpbGhPMFpDb3NsbUhfVldSMXBKY1RzcjFXR284UWU0cmsyR2Z1bXp2bTd1TWhSR0stTGhBNXdOQVhPcWVXWDM4WXJSdm9j": "2026-11-15T19:27:17.718914+00:00",
   "web:google news:CBMiwAFBVV95cUxNcnFkbW5RUUc2MGZ1S2xMdlFrNXFRR21xb2lwUEdIYVJlWldEQlhjcHR2QV9peHpWSU0wdkRtRFJuNVYwdlduNGhiTWdzVzFoam5rRVJlcS1EUHB2MkE4MWlxUU1DbjFqSk1UeHMzN1lzbUxxcXU1OUQwU3dXbzU5c0t2Wk8yLUI4bVdrQ1M3clVaR05sUUQ5Y18wSmZPM3daWWpnVDRGa1lzTHpPTXpzS1I0RFU4TkFCaG5Sa3hCMVY": "2026-11-15T19:27:17.718914+00:00",
@@ -1402,7 +1401,16 @@
   "web:google actu:CBMipwFBVV95cUxQQ0p2UG13STZjVFdSRS01M09hTVRBVFg0eU16dzJtR2dNbmQwOS04VEt1VDljd2xjZTlNWS1UY3hLNHM5cWd2LXgzaXJyTFNWOTEyeFFWaFFzZHh4akVqbVR6VE1kbGpwandGMDM2MTVpU1F0eC1qeFBLdm8yVW5XSUtreDMtOFhoN0hMTmNSbm5FZHBIYUJ4UEZ4UHUtVnRtVE1lRlVOZw": "2026-11-29T12:02:15.994232+00:00",
   "web:google news:CBMieEFVX3lxTE5uTEV1T2dzYjRWRXVzQzlWZEY2blVORk02cXAteFBSS3plaGtCd0VpbzhBcGNKV19UaVZ5R3hSaklSYWZFS3hmMjNxWGwySjFDa2FPc0lqXzRiN0w4Y0tYdDQteVc0eS1QM3pGTVNhRk1Ib3VxRVI0Nw": "2026-11-29T12:02:15.994232+00:00",
   "web:google news:CBMiX0FVX3lxTFBRRmRPdlZQUFdOSWZNV1RrOTNXZVJKVXh4Q0MteWhUcVgtY0pPcUk0czFTZXJudlU2OW5oVFM3Qkc2dDZha0FJdE00WFNQZVFDZ3BTWDlrcWhDMk1ibEtr": "2026-11-29T12:02:15.994232+00:00",
-  "web:google news:CBMikAFBVV95cUxQYXI0RnVaZGxzZmpqdEQxaThab1E5R1E3YjBrZWlBRDdDRVYxNTFlUmVkNUZYNmZUMWZTUlRmTkg1cnoxYkJNU2MycXptR1JEVDQ0SkFDanE4OE5IVGNKZlBNb2RBNm9DSXhVckxYT25VWWlTUC00aG1kR2FyTUw4VXlISGNTQXFHektIM1lVaF8": "2026-11-29T12:02:15.994232+00:00"
+  "web:google news:CBMikAFBVV95cUxQYXI0RnVaZGxzZmpqdEQxaThab1E5R1E3YjBrZWlBRDdDRVYxNTFlUmVkNUZYNmZUMWZTUlRmTkg1cnoxYkJNU2MycXptR1JEVDQ0SkFDanE4OE5IVGNKZlBNb2RBNm9DSXhVckxYT25VWWlTUC00aG1kR2FyTUw4VXlISGNTQXFHektIM1lVaF8": "2026-11-29T12:02:15.994232+00:00",
+  "web:gamesradar:WyKm596mK8gbMkBgGXMExj": "2026-11-29T13:01:58.277647+00:00",
+  "web:jeuxvideo.com:https://www.jeuxvideo.com/news/2117537/pfister-growler-gta-6-ou-trouver-cette-voiture-pour-randy.htm": "2026-11-29T13:01:58.277647+00:00",
+  "web:bing actu:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2256840d4f3dac4d393bc19abe20&url=https%3a%2f%2fwww.msn.com%2ffr-fr%2factualite%2fother%2fpfister-growler-gta-6-o%25C3%25B9-trouver-cette-voiture-pour-randy%2far-AA2itsK8&c=1543908971878538184&mkt=fr-fr": "2026-11-29T13:01:58.277647+00:00",
+  "web:bing actu:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0c2256840d4f3dac4d393bc19abe20&url=https%3a%2f%2fwww.journaldugeek.com%2fdossier%2fbloque-dans-gta-6-tous-nos-guides-astuces-et-secrets-reunis-au-meme-endroit%2f&c=12628131040022861036&mkt=fr-fr": "2026-11-29T13:01:58.277647+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-audacity-stunt-jump-locations-9200": "2026-11-29T13:01:58.277647+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-audacity-stunts-downtown-vcia-993d": "2026-11-29T13:01:58.277647+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-trial-by-tire-walkthrough-19ea-5b70": "2026-11-29T13:01:58.277647+00:00",
+  "web:gamekult:https://www.gamekult.com/actualite/gta-6-va-avoir-sa-soiree-officielle-a-paris-avec-justice-en-tete-d-affiche-3050873239.html": "2026-11-29T13:01:58.277647+00:00",
+  "web:gamesradar:DUdfmkoSFoF8DDzkQguWN8": "2026-11-29T13:01:58.277647+00:00"
  },
  "publies": [
   {
@@ -3637,11 +3645,20 @@
    "lien": "https://www.instagram.com/p/DgUyZDDkoRR/",
    "reel": "https://www.instagram.com/reel/DgUybH9wIcA/",
    "story": "18157796281549000"
+  },
+  {
+   "ts": "2026-11-29T13:01:58.277647+00:00",
+   "categorie": "GAMING",
+   "titre": "Rockstar a réécrit la simulation des véhicules pour GTA 6",
+   "source_id": "web:gamesradar:DUdfmkoSFoF8DDzkQguWN8",
+   "lien": "https://www.instagram.com/p/DgU5jErGkpu/",
+   "reel": "https://www.instagram.com/reel/DgU5k8jAoOM/",
+   "story": "17961492963067067"
   }
  ],
  "x_mois": {
   "mois": "2026-11",
-  "tweets": 6321
+  "tweets": 6340
  },
  "x_recherches": {
   "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-11-29T10:02:04.353326+00:00"
