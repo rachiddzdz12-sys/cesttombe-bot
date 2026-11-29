@@ -2,11 +2,11 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @cesttombe.actu (20 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 45 / 100
+Instagram · posts publiés par l'API sur 24 h : 48 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → HTTP 429
+Web · GOOGLE NEWS → 100 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -16,54 +16,53 @@ Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 12 infos
 Web · IGN FRANCE → 24 infos
-Web · JEUXVIDEO.COM → 15 infos
-Web · INSIDER GAMING → 7 infos
+Web · JEUXVIDEO.COM → 16 infos
+Web · INSIDER GAMING → 6 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 1 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6156 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6166 / 10000)
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6174 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6184 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 6 gardés (ce mois : 6192 / 10000)
 Lancement GTA 6 jusqu'au 2026-11-30T23:59 : 16 posts/jour maxi, note mini 5
-148 infos fraîches et jamais traitées (sur 385 lues)
-   6/10 ✓ « GTA VI Has a Hidden OG Vice City Achievement Reference »
+184 infos fraîches et jamais traitées (sur 491 lues)
    6/10 ✗ déjà publiée « GTA VI Gets Special Treatment From XBOX When Cloud Streamed!  »
    7/10 ✗ déjà publiée « GTA VI Features a Hidden Memorial for Rockstar Developers' Late Family »
-  10/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
-   9/10 ✗ déjà publiée « GTA VI Pushes Series To Nearly 1 Trillion YouTube Views With Record Br »
-  10/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
-   6/10 ✓ « GTA VI Has a Hidden OG Vice City Achievement Reference »
-   7/10 ✓ « 9 Days After Release, One Player Has 100% Completed GTA 6’s Mythic Ach »
-   7/10 ✗ déjà publiée « Le taux de rafraîchissement de GTA 6 sur PS5 Pro est passé de 60 à 120 »
-   2/10 ✗ pas une news « C’est confirmé, la PS5 Pro 2 TO la moins chère après GTA 6 est de reto »
-   7/10 ✓ « GTA 6 sur PC : une fuite majeure chez Microsoft sur le point d'accélér »
-   2/10 ✗ pas une news « E.Leclerc assomme le marché des PS5 ce dimanche 29 novembre : moins de »
-   1/10 ✗ pas une news « Chambre forte GTA 6 : Comment les ouvrir et les braquer ? »
-   5/10 ✗ déjà publiée « GTA 6 fait aussi vendre des consoles »
-   1/10 ✗ pas une news « GTA 6 : terminer l’activité illégale Biker Hideout »
-   6/10 ✓ « GTA 6 rend-il les jeunes violents ? Une psy spécialisée répond aux que »
-   6/10 ✗ déjà publiée « GTA 6 rend-il les jeunes violents ? Une psy spécialisée répond aux que »
-   2/10 ✗ pas une news « GTA 6 : comment corriger le bug météo sur PS5 et Xbox »
-   1/10 ✗ pas une news « GTA 6 : jouer encore après l’histoire principale ? »
-   6/10 ✓ « Les optimisations de Cool Fox ont permis à GTA VI de fonctionner sur u »
-   6/10 ✗ trop faible (mini 9) « Fortnite met les bouchées doubles avant son événement de fin de chapit »
-GAMING · 6 infos retenues, meilleure : « GTA VI Has a Hidden OG Vice City Achievement Reference » (6/10)
-  photo · échec : image trop petite (48x48)
-  photo · 1 image(s) : 1200x675
-  contexte · 3 complément(s) : ROCKSTAR INTEL, ZDNET VIA MSN
+   9/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
+   8/10 ✗ déjà publiée « GTA VI Pushes Series To Nearly 1 Trillion YouTube Views With Record Br »
+   9/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
+   6/10 ✓ « GTA 6 Mobile IOS Port (10-25 fps) VERY LOW RESOLUTION (using the windo »
+   2/10 ✗ pas une news « Stop crashing in GTA 6! Change these 4 driving settings right now. htt »
+   3/10 ✗ pas une news « $1,000,000 in 60 seconds in GTA 6 »
+   1/10 ✗ pas une news « that one guy on Dark Souls 2 instead of GTA VI https://t.co/ty9EFIZEAP »
+   7/10 ✓ « Samsung prépare une grosse batterie pour le Galaxy S27 Ultra, GTA 6 én »
+   6/10 ✓ « Xbox GDK Leak: 3 GPU Vendors, 0 Verified GTA 6 PC Builds »
+   3/10 ✗ pas une news « Arnaques GTA 6 : faux téléchargements et accès »
+   8/10 ✓ « “GTA VI” s’aligne sur #MeToo et… déclenche une vague de haine masculin »
+   2/10 ✗ pas une news « Pour bien attaquer GTA 6, rien de tel qu’une DualSense PS5 neuve à “pr »
+   5/10 ✗ déjà publiée « Le "vrai" Jason Duval, héros de GTA 6, vit en Normandie (et c'est un f »
+   5/10 ✓ « With GTA VI and Zelda, 2026 in Gaming has Been the Year AAA Studios St »
+   6/10 ✓ « Le projet Whiplash vise à proposer des graphismes de la Xbox Series X  »
+   6/10 ✗ déjà publiée « Project Whiplash aims for Xbox Series X graphics in an unofficial GTA  »
+   7/10 ✓ « GTA VI : PlayStation suspend un utilisateur pour avoir envoyé un « nud »
+   7/10 ✓ « Project GTAC porters achieved 66 FPS in 4K on an RTX 2070 in GTA VI. »
+GAMING · 8 infos retenues, meilleure : « “GTA VI” s’aligne sur #MeToo et… déclenche une vague de haine masculiniste » (8/10)
+  article · telerama.fr
+  article · 964 caractères lus
+  photo · 1 image(s) : 1200x800
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « GTA VI Ocean View Hotel » : rien qui montre vraiment le sujet
-  vidéo · trouvée sur X « Ocean View » (562 likes) : 🌊🏡 would you live in a floating beach house like this? 👀🤯
-
-imagine wak
-  vidéo · téléchargée (92 s, 16 Mo)
-  vidéo · 40 images analysées, texte incrusté sur 0
-  couverture · video@1s · zoom 1.0 · propre
-  carrousel prêt : « GTA VI caché une référence à Vice City » (4 slides)
-  voix · contrôle OK (92%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (7.3 s)
-  vidéo · 10 images analysées, texte incrusté sur 1
-  vidéo · temps forts : 5 passages (10s, 24s, 54s, 68s, 78s) sur 92 s
-  reel · 8.9 s · 6 plans dont 6 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgTLgXYjp_E/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgTLiqyi9qF/
+  vidéo · recherche X « GTA 6 Lucia jail escape » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Lucia jail » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « GTA 6 gameplay » (4336 likes) : jason is one cold mf gta 6 stealth gameplay 💀 https://t.co/qbw3amswvq
+  vidéo · téléchargée (32 s, 7 Mo)
+  vidéo · 32 images analysées, texte incrusté sur 10
+  couverture · video@10s · zoom 1.0 · propre
+  carrousel prêt : « GTA VI s'aligne sur #MeToo et déclenche une vague de haine » (4 slides)
+  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.5 s)
+  vidéo · 14 images analysées, texte incrusté sur 6
+  vidéo · temps forts : 7 passages (1s, 4s, 6s, 10s, 25s, 27s, 29s) sur 32 s
+  reel · 11.1 s · 7 plans dont 7 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgUJSCGjdYK/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgUJTh1psMY/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 8 s · gemini-flash-lite-latest : réponse en 2 s
