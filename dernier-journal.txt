@@ -5,8 +5,8 @@ Instagram · @cesttombe.actu (20 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 48 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → HTTP 429
-Web · GOOGLE NEWS → 102 infos
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
 Web · BING ACTU → 11 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -20,46 +20,46 @@ Web · JEUXVIDEO.COM → 13 infos
 Web · INSIDER GAMING → 5 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 1 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6277 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6287 / 10000)
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6295 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6305 / 10000)
 Lancement GTA 6 jusqu'au 2026-11-30T23:59 : 16 posts/jour maxi, note mini 5
-99 infos fraîches et jamais traitées (sur 381 lues)
+150 infos fraîches et jamais traitées (sur 479 lues)
    6/10 ✗ déjà publiée « GTA VI Gets Special Treatment From XBOX When Cloud Streamed!  »
-   6/10 ✗ déjà publiée « GTA VI Features a Hidden Memorial for Rockstar Developers' Late Family »
-   8/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
-   7/10 ✗ déjà publiée « GTA VI Pushes Series To Nearly 1 Trillion YouTube Views With Record Br »
-   8/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
-   6/10 ✓ « GTA VI Hits 117.8 FPS on Jailbroken PS5 Pro, Not Native »
-   5/10 ✓ « GTA 6 fans go wild over Miami model Nia Piedra: “This is who they shou »
-   3/10 ✗ pas une news « 3 Things Open-World Games Should Learn From GTA 6 (and 2 They Shouldn' »
-   4/10 ✗ trop faible (mini 5) « GTA VI launches, DFA causes chaos and Big Talk about Big Walk - The De »
-   4/10 ✗ pas une news « The Real-Life Version of Jason's 'GTA VI' House Is Up for Sale »
-   5/10 ✓ « No rules, no remorse, no real-world consequences: The psychology behin »
-   7/10 ✓ « GTA VI console graphics settings revealed, PS5 Pro features Ultra ray  »
-   5/10 ✓ « ‘The human in me feels bad’: the over-40s gamers struggling to enjoy G »
-   8/10 ✗ déjà publiée « Grand Theft Auto VI made $3.8 billion in global retail sales in its fi »
-   6/10 ✗ déjà publiée « GTA 6 and AI: What Zelnick’s Statement Covers »
-   7/10 ✗ déjà publiée « Grand Theft Auto VI Shatters Records »
-   8/10 ✗ déjà publiée « GTA VI Sales Record: $3.79B in One Day, Why It Worked »
-   6/10 ✓ « Carly Rae Jepsen on GTA 6 making her 2015 song go viral »
-   3/10 ✗ pas une news « From EA FC to GTA VI: How gaming became every footballer's favourite p »
-   6/10 ✓ « Xbox GDK Leak: 3 GPU Vendors, 0 Verified GTA 6 PC Builds »
-GAMING · 7 infos retenues, meilleure : « GTA VI console graphics settings revealed, PS5 Pro features Ultra ray tracing BV » (7/10)
-  article · videocardz.com
-  article · 1893 caractères lus
-  photo · 1 image(s) : 1280x720
+   7/10 ✗ déjà publiée « GTA VI Features a Hidden Memorial for Rockstar Developers' Late Family »
+   9/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
+   8/10 ✗ déjà publiée « GTA VI Pushes Series To Nearly 1 Trillion YouTube Views With Record Br »
+   9/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
+   8/10 ✓ « GTA 6 player 100% completes game just nine days after launch, unlockin »
+   2/10 ✗ pas une news « GTA VI ESRB Rating: M 17+, 7 Descriptors Explained »
+   6/10 ✓ « New evidence of deteriorating lighting in Grand Theft Auto VI has surf »
+   0/10 ✗ pas une news « Guide voitures les plus rapides de GTA 6 : classement et stats »
+   1/10 ✗ pas une news « Tuned Lamborghini Aventador Looks Like a Real-Life GTA VI Prop »
+   5/10 ✓ « Le ray tracing dans le portage PC non officiel de GTA 6 a été accéléré »
+   5/10 ✗ déjà publiée « Ray tracing in the unofficial PC port of GTA 6 has been accelerated to »
+   0/10 ✗ pas une news « Gaming > Guide > Jeux comme GTA 6 : 10 alternatives en monde ouvert »
+   7/10 ✓ « Someone Counted All The GTA 6 Buildings That Have Interiors »
+   5/10 ✓ « Les développeurs du portage de GTA VI utilisant la carte graphique NVI »
+   5/10 ✗ déjà publiée « Developers of the NVIDIA-powered GTA VI port have managed to reduce RA »
+   6/10 ✓ « Activités GTA 6 : effets sur Jason et Lucia en jeu »
+   0/10 ✗ pas une news « Fasted Cars in Grand Theft Auto 6 »
+   8/10 ✓ « Inter Milan : Marcus Thuram a dédié son but à Lucia de GTA 6 »
+   3/10 ✗ pas une news « PS5 update required for GTA 6: what to do »
+GAMING · 7 infos retenues, meilleure : « GTA 6 player 100% completes game just nine days after launch, unlocking rare ach » (8/10)
+  article · gamingbible.com
+  article · 3403 caractères lus
+  photo · 1 image(s) : 1200x675
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « GTA 6 graphics comparison PS5 Pro » (6652 likes) : gta 6 on every console! from series s to ps5 pro, who is better? 🤔 htt
-  vidéo · téléchargée (30 s, 5 Mo)
-  vidéo · 30 images analysées, texte incrusté sur 30
-  couverture · photo1 · zoom 1.0 · propre
-  carrousel prêt : « Les réglages graphiques de GTA VI sur consoles ont fuité » (5 slides)
-  voix · contrôle OK (95%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (10.0 s)
+  vidéo · recherche X « Mr_Dishyy GTA 6 achievement A Long Road » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Mr_Dishyy achievement » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « GTA 6 gameplay » (5889 likes) : new gta 6 pc gameplay shows walking around the prologue, with textures
+  vidéo · téléchargée (14 s, 1 Mo)
   vidéo · 14 images analysées, texte incrusté sur 14
-  vidéo · temps forts : 7 passages (1s, 6s, 8s, 11s, 15s, 22s, 25s) sur 30 s
-  reel · 11.7 s · 7 plans dont 7 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgUr5fbDYmP/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgUr7ghhwHk/
+  couverture · video@8s · zoom 1.12 · propre
+  carrousel prêt : « Premier 100 pourcent sur GTA 6 en neuf jours » (4 slides)
+  voix · contrôle OK (94%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (6.9 s)
+  reel · 8.6 s · 5 plans dont 5 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgUyZDDkoRR/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgUybH9wIcA/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : réponse en 2 s · texte sans accents ou sans apostrophes : réécriture demandée · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : surchargé (HTTP 503) · gemini-3-flash-preview : réponse en 19 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
