@@ -16,52 +16,54 @@ Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 11 infos
 Web · IGN FRANCE → 24 infos
-Web · JEUXVIDEO.COM → 15 infos
+Web · JEUXVIDEO.COM → 14 infos
 Web · INSIDER GAMING → 6 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 1 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6223 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6233 / 10000)
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6241 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6251 / 10000)
 Lancement GTA 6 jusqu'au 2026-11-30T23:59 : 16 posts/jour maxi, note mini 5
-180 infos fraîches et jamais traitées (sur 485 lues)
+164 infos fraîches et jamais traitées (sur 484 lues)
    6/10 ✗ déjà publiée « GTA VI Gets Special Treatment From XBOX When Cloud Streamed!  »
-   7/10 ✗ déjà publiée « GTA VI Features a Hidden Memorial for Rockstar Developers' Late Family »
+   5/10 ✗ déjà publiée « GTA VI Features a Hidden Memorial for Rockstar Developers' Late Family »
    9/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
    8/10 ✗ déjà publiée « GTA VI Pushes Series To Nearly 1 Trillion YouTube Views With Record Br »
    9/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
-   8/10 ✓ « Fumée, pixels verts et consoles mortes : GTA 6 a un problème avec cert »
-   6/10 ✓ « GTA 6 and AI: What Zelnick’s Statement Covers »
-   7/10 ✗ déjà publiée « Grand Theft Auto VI Shatters Records »
-   8/10 ✗ déjà publiée « GTA VI Sales Record: $3.79B in One Day, Why It Worked »
+   7/10 ✗ déjà publiée « GTA VI sur PC peut tourner à 180 FPS : les modders avancent très (très »
+   2/10 ✗ pas une news « Codes de triche GTA 6 : les 61 cheat codes PS5 et Xbox »
+   7/10 ✓ « GTA VI console graphics settings revealed, PS5 Pro features Ultra ray  »
+   8/10 ✓ « Take-Two CEO says generative AI had zero part in building GTA VI »
+   1/10 ✗ pas une news « How to Open Bank Vault Doors in GTA 6 »
+   6/10 ✓ « ‘The human in me feels bad’: the over-40s gamers struggling to enjoy G »
+   7/10 ✗ déjà publiée « Le portage PC non officiel de GTA 6 dispose déjà d'un mode multijoueur »
+   9/10 ✗ déjà publiée « Grand Theft Auto VI made $3.8 billion in global retail sales in its fi »
+   8/10 ✓ « Un insider laisse entendre que des extensions de l’histoire ou de la c »
+   6/10 ✗ déjà publiée « GTA 6 and AI: What Zelnick’s Statement Covers »
+   8/10 ✗ déjà publiée « Grand Theft Auto VI Shatters Records »
+   9/10 ✗ déjà publiée « GTA VI Sales Record: $3.79B in One Day, Why It Worked »
    8/10 ✗ déjà publiée « "C'est un GTA féministe" : GTA VI, le nouveau terrain de la guerre cul »
-   0/10 ✗ pas une news « GTA 6 Irons Building Supply Robbery: Final Chapter Shotgun and Moses'  »
-   0/10 ✗ pas une news « GTA 6 The AudaCity Walkthrough and When to Sell DacityCoin »
-   0/10 ✗ pas une news « GTA 6 Catching a Whale Walkthrough: Fly the Stunts and Reach the Yacht »
-   0/10 ✗ pas une news « GTA 6 Quit Your Job, Sell Your House Walkthrough: Unlock DacityCoin »
+   7/10 ✓ « Carly Rae Jepsen on GTA 6 making her 2015 song go viral »
    7/10 ✓ « Sylvie Vartan dans GTA 6 : l’improbable renaissance planétaire de « Wh »
-   2/10 ✗ pas une news « The Witcher 4 sur les traces de GTA VI, nos pépites indés sur Steam »
-   5/10 ✓ « D’EA FC à GTA VI : comment le jeu vidéo est devenu le loisir préféré d »
-   4/10 ✗ trop faible (mini 5) « 'Grand Theft Auto VI' is putting online streamers in the spotlight »
-   5/10 ✗ déjà publiée « From EA FC to GTA VI: How gaming became every footballer's favourite p »
-   7/10 ✓ « Jeu vidéo. GTA VI : une prétendue version PC circule, il s’agit d’une  »
-GAMING · 5 infos retenues, meilleure : « Fumée, pixels verts et consoles mortes : GTA 6 a un problème avec certaines PS5 » (8/10)
-  article · journaldugeek.com
-  article · 3743 caractères lus
-  photo · 1 image(s) : 1600x900
+GAMING · 6 infos retenues, meilleure : « Take-Two CEO says generative AI had zero part in building GTA VI » (8/10)
+  article · cryptobriefing.com
+  article · 3021 caractères lus
+  photo · 1 image(s) : 800x450
+  contexte · 1 complément(s) : DEXERTO
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « GTA 6 PS5 crash smoke » : rien qui montre vraiment le sujet
-  vidéo · trouvée sur X « PS5 crash » (5630 likes) : this explosion looks too real. dlss 5 on ps5 pro, next gen graphics in
-  vidéo · téléchargée (125 s, 19 Mo)
-  vidéo · 40 images analysées, texte incrusté sur 31
-  couverture · video@83s · zoom 1.0 · propre
-  carrousel prêt : « GTA 6 provoque des pannes et des surchauffes sur certaines PS5 » (5 slides)
-  voix · ⚠️ refaite, texte différent (65%) : « Des fumées et des plantages sur PS5 à cause de GTA VI. Ta console tient le choc ? Des fumées et des plantages sur PS5 à cause de GTA VI. Ta console tient le cho »
-  voix · contrôle OK (98%, essai 2, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (4.7 s)
-  vidéo · 8 images analysées, texte incrusté sur 4
-  vidéo · temps forts : 4 passages (20s, 94s, 96s, 119s) sur 125 s
-  reel · 6.4 s · 4 plans dont 4 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgUW9kVjdiT/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgUXAUtMuMK/
+  vidéo · recherche « Grand Theft Auto VI trailer gameplay » trop vague : pas de vidéo
+  vidéo · trouvée sur X « GTA 6 gameplay » (13042 likes) : i still don't understand how some people hate on gta 6.
+
+this is what 
+  vidéo · téléchargée (67 s, 6 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 40
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « GTA 6 n'utilise aucune intelligence artificielle générative » (4 slides)
+  voix · contrôle OK (95%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (9.4 s)
+  vidéo · 14 images analysées, texte incrusté sur 14
+  vidéo · temps forts : 7 passages (6s, 22s, 38s, 45s, 52s, 57s, 62s) sur 67 s
+  reel · 11.0 s · 7 plans dont 7 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgUd1TFmqOY/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgUd3opszxM/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 6 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 9 s · gemini-flash-lite-latest : réponse en 3 s
