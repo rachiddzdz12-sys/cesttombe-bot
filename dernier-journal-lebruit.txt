@@ -1,1 +1,38 @@
-Pas de post : hors horaires (10:30 à Paris)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (18 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → 5 tweets lus, 0 gardés (ce mois : 1586 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 9 gardés (ce mois : 1596 / 9000)
+X · @Rapunchline → 3 tweets lus, 3 gardés (ce mois : 1599 / 9000)
+X · @SpotifyFrance → 0 tweets lus, 0 gardés (ce mois : 1599 / 9000)
+9 infos fraîches et jamais traitées (sur 48 lues)
+   0/10 ✗ pas une news « 🚨 CET HOMME A CHANGÉ LE MONDE ! »
+   0/10 ✗ pas une news « 🚨 ALERTE !  »
+   6/10 ✓ « 🚨 LE RAPPEUR LETO REVIENT SUR LA POLÉMIQUE AVEC LUCIA SUR GTA 6 ET S’A »
+   0/10 ✗ pas une news « 🚨 ROCKSTAR SONT BEAUCOUP TROP FORTS !  »
+   2/10 ✗ pas une news « 🚨 WHAT THE FUCK ?!  »
+   6/10 ✓ « Leto revient sur sa polémique autour de GTA VI 🥶 »
+   0/10 ✗ pas une news « Mais comment se passerait le date de rêve de ptimoha avec Mikasa ? 👀 »
+   0/10 ✗ pas une news « 📊 La France prend possession de Vice City ! »
+   7/10 ✓ « « Je voulais être un rappeur fort » ✍️ »
+RAP FR · 3 infos retenues, meilleure : « « Je voulais être un rappeur fort » ✍️ » (7/10)
+  photo · 1 image(s) : 1080x1350
+  contexte · 2 complément(s) : Deezer (officiel)
+  visuels · deezer « Zed » → 5 image(s)
+  vidéo · recherche X « Zed NEPHILIM Booska P » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Zed NEPHILIM » : rien qui montre vraiment le sujet
+  vidéo · @bifval : compte introuvable ou trop petit, pas de vidéo officielle
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « Zed sort son nouvel album NEPHILIM avec 24 titres » (5 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (7.8 s)
+  reel LE BRUIT · 9.0 s · 4 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgXJaOMDScI/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgXJhMzgyFd/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s
