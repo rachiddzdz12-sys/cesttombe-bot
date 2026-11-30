@@ -6,7 +6,7 @@ Instagram · posts publiés par l'API sur 24 h : 45 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 100 infos
+Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -20,45 +20,51 @@ Web · JEUXVIDEO.COM → 10 infos
 Web · INSIDER GAMING → 3 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 1 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6526 / 10000)
-X · @RockstarIntel → 8 tweets lus, 8 gardés (ce mois : 6534 / 10000)
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6551 / 10000)
+X · @RockstarIntel → 8 tweets lus, 8 gardés (ce mois : 6559 / 10000)
 Lancement GTA 6 jusqu'au 2026-11-30T23:59 : 16 posts/jour maxi, note mini 5
-146 infos fraîches et jamais traitées (sur 472 lues)
+155 infos fraîches et jamais traitées (sur 474 lues)
    6/10 ✗ déjà publiée « GTA VI Has a Hidden OG Vice City Achievement Reference  »
-   8/10 ✗ déjà publiée « GTA6 is dominating the Spotify Charts by having the current most playe »
+   7/10 ✗ déjà publiée « GTA6 is dominating the Spotify Charts by having the current most playe »
    7/10 ✗ déjà publiée « GTA VI Gets Special Treatment From XBOX When Cloud Streamed!  »
   10/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
-   7/10 ✓ « GTA 6 is now booting on a base M5 Mac thanks to the leaked Xbox build »
-   9/10 ✗ déjà publiée « ‘GTA VI: The Album’ Is the First Video Game Soundtrack To Top the Bill »
-   6/10 ✓ « Lucia gets jumped while in the hood in GTA 6 and you're telling me the »
-   8/10 ✗ déjà publiée « Dépassant les limites de Rockstar, GTA 6 tourne à près de 120 FPS sur  »
-   6/10 ✓ « Une version non officielle de GTA 6 sur PC de 209 Go circule déjà sur  »
-   7/10 ✗ déjà publiée « QUICK TAKE | How Did GTA VI’s Soundtrack Make Billboard History? Seven »
-   8/10 ✓ « GTA 6 : les autres voitures essaient-elles de vous ralentir quand vous »
-   5/10 ✓ « GTA VI le fantasme de toute-puissance dans une société de l’impuissanc »
-   7/10 ✗ déjà publiée « GTA 6 Planes Are Harder to Fly Thanks to Rockstar's Rewrite »
-   6/10 ✓ « GTA 6 Traversal: Faster Than RDR2, 0 Specs Confirmed »
-   7/10 ✓ « "Je serai totalement coupé du monde" : célébrations sur le terrain, nu »
-   8/10 ✗ déjà publiée « GTA 6 album debuts at No. 1, beating BTS World's Game record, ARMY tak »
-   6/10 ✓ « Red Dead Redemption 2 Hits New Steam Player Record as GTA 6 PC Port Wa »
-   9/10 ✗ déjà publiée « PS5 Datamine Puts GTA 6 at 43.8 Million Unique PSN Accounts in One Wee »
-   2/10 ✗ pas une news « Locked into GTA 6? I found the 3 best PS5 deals to take your experienc »
-   8/10 ✗ déjà publiée « Grand Theft Auto VI The Album is the first game soundtrack to top Bill »
-GAMING · 8 infos retenues, meilleure : « GTA 6 : les autres voitures essaient-elles de vous ralentir quand vous êtes au v » (8/10)
-  article · 4593 caractères lus
-  photo · 1 image(s) : 1200x675
+   2/10 ✗ pas une news « Grand Theft Auto VI – Where to Find a Grotti Carbonizzare »
+   8/10 ✓ « La bande originale de GTA 6 devient le premier album de jeu vidéo à at »
+   1/10 ✗ pas une news « Guide GTA 6 : comment sauver Nicole et réussir le braquage parfait dan »
+   1/10 ✗ pas une news « GTA 6: What to do Before Lucia Gets Out of Jail »
+   8/10 ✗ déjà publiée « GTA 6’s soundtrack tops the Billboard 200 in a historic first »
+   5/10 ✓ « Comme GTA 6 se fait attendre sur PC, Red Dead Redemption 2 bat des rec »
+   1/10 ✗ pas une news « Guide GTA 6 Brooks Boatworks : infiltration et code 6823 »
+   7/10 ✓ « GTA 6 boote sur un Mac M5 de base : ARM64, Metal et limites »
+   2/10 ✗ pas une news « GTA 6 money guide: how one bank vault run can bring in $300,000 in mar »
+   7/10 ✓ « GTA 6 sur PS5 : Sony enquête sur l’erreur CE-108255-1 et un remboursem »
+   1/10 ✗ pas une news « GTA 6 Kingpin Bowling Alley Safe Code and Location »
+   3/10 ✗ pas une news « How to Play GTA VI with a Steering Wheel on PS5 »
+   8/10 ✓ « Sheriff urges parents to keep children away from GTA 6 over anti-polic »
+   2/10 ✗ pas une news « Actualité high-tech : Samsung, OpenAI, SpaceX, cybersécurité et GTA 6 »
+   6/10 ✗ déjà publiée « Unofficial GTA 6 PC port: what 180 FPS means here »
+   2/10 ✗ pas une news « Looks like GTA 6 has broken out of its sandbox and made its way into t »
+GAMING · 5 infos retenues, meilleure : « La bande originale de GTA 6 devient le premier album de jeu vidéo à atteindre la » (8/10)
+  article · mezha.net
+  article · 2549 caractères lus
+  photo · 1 image(s) : 1200x630
+  contexte · 1 complément(s) : GTA BOOM
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « GTA 6 traffic cutting off player » : rien qui montre vraiment le sujet
-  vidéo · recherche X « traffic cutting » : rien qui montre vraiment le sujet
-  vidéo · trouvée sur X « GTA 6 gameplay » (2397 likes) : a new viral video from gta 6 shows a plane suddenly crashing onto a ci
-  vidéo · téléchargée (16 s, 1 Mo)
-  vidéo · 16 images analysées, texte incrusté sur 8
-  couverture · photo1 · zoom 1.0 · propre
-  carrousel prêt : « GTA 6 : pourquoi les PNJ vous coupent la route » (5 slides)
-  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (9.0 s)
-  reel · 10.6 s · 7 plans dont 7 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgW4R3NEv-y/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgW4TVkBPBO/
+  vidéo · recherche X « GTA 6 soundtrack vinyl » : rien qui montre vraiment le sujet
+  vidéo · recherche X « soundtrack vinyl » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « GTA 6 gameplay » (13081 likes) : i still don't understand how some people hate on gta 6.
+
+this is what 
+  vidéo · téléchargée (67 s, 6 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 40
+  couverture · video@22s · zoom 1.0 · propre
+  carrousel prêt : « GTA 6 The Album premier du Billboard 200 » (5 slides)
+  voix · contrôle OK (94%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (7.1 s)
+  vidéo · 10 images analysées, texte incrusté sur 10
+  vidéo · temps forts : 5 passages (6s, 22s, 45s, 52s, 62s) sur 67 s
+  reel · 8.7 s · 5 plans dont 5 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgW_F6eoFi0/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgW_HZ1Q1I-/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
