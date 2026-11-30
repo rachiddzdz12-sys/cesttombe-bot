@@ -5,7 +5,7 @@ Instagram · @cesttombe.actu (20 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 45 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE ACTU → HTTP 429
 Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
@@ -14,55 +14,54 @@ Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
-Web · GAMEKULT → 11 infos
-Web · IGN FRANCE → 20 infos
-Web · JEUXVIDEO.COM → 11 infos
-Web · INSIDER GAMING → 8 infos
+Web · GAMEKULT → 12 infos
+Web · IGN FRANCE → 19 infos
+Web · JEUXVIDEO.COM → 9 infos
+Web · INSIDER GAMING → 6 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
-Instagram · @playstationfr → 12 posts lus, 1 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6737 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6747 / 10000)
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6771 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6781 / 10000)
 Lancement GTA 6 jusqu'au 2026-11-30T23:59 : 16 posts/jour maxi, note mini 5
-245 infos fraîches et jamais traitées (sur 479 lues)
+168 infos fraîches et jamais traitées (sur 374 lues)
+   8/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album!  »
    8/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album! »
    6/10 ✗ déjà publiée « GTA VI Has a Hidden OG Vice City Achievement Reference  »
    7/10 ✗ déjà publiée « GTA6 is dominating the Spotify Charts by having the current most playe »
    7/10 ✗ déjà publiée « GTA VI Gets Special Treatment From XBOX When Cloud Streamed!  »
+   6/10 ✓ « GTA 6's latest money-making scheme survived the patch, and I'm $1 mill »
+   7/10 ✗ déjà publiée « Rockstar Just Killed the GTA 6 First-Person Glitch, Sparking Community »
+   5/10 ✓ « In ‘GTA VI,’ every stolen car is a music discovery machine »
+   8/10 ✗ déjà publiée « GTA 6 : la mise à jour du 30 novembre apporte 120 correctifs et met fi »
+   7/10 ✗ déjà publiée « ‘Grand Theft Auto VI’ Gets a Big Update to Fix Bugs, Graphics Issues,  »
+   8/10 ✗ déjà publiée « ‘Grand Theft Auto VI: The Album’ Becomes First Video Game Soundtrack t »
+   0/10 ✗ pas une news « How to find every Kitty Litter Lab in GTA 6 »
+   0/10 ✗ pas une news « Which car should you pick in the GTA 6 mission, "Company Cars"? »
+   7/10 ✓ « GTA 6 Team Focusing on “Sideways Expansion” to Deliver “More Stuff Fas »
+   6/10 ✓ « Man Goes Viral For Accidentally Giving Away His Copy Of 'GTA 6' In Pai »
+   8/10 ✓ « Man accused of laughing, yelling about Grand Theft Auto VI after shoot »
    8/10 ✗ déjà publiée « GTA 6 soundtrack becomes first video game album to ever top Billboard  »
-   9/10 ✓ « GTA 6 Sets a New Record No Other Video Game Has Ever Come Close To »
-   8/10 ✓ « GTA 6 reçoit déjà un nouveau patch, et celui-là est énorme avec plus d »
-   7/10 ✓ « After Stealing the Show in GTA 6, Fans Revisit Lucia Actor's Original  »
-   7/10 ✓ « Why GTA 6's Breakfast Run Is the Gaming Moment of the Year »
-   4/10 ✗ déjà publiée « Trending Now: Stray sea lion rescued and GTA VI music makes history »
-   8/10 ✓ « The Witcher 4 dev says playing GTA 6 is "like looking into the future  »
-   2/10 ✗ pas une news « Roblox Survived the GTA VI Launch. Now Comes Its AI Glow-Up. »
-   7/10 ✓ « "C'est la première fois que j'ai autant de public !" : Sylvie Vartan r »
-   7/10 ✓ « 'We're Entering Endgame': GTA 6 PC Ports Are Nearly Playable »
-   6/10 ✓ « Comment GTA VI a-t-il influencé les campagnes de com des marques ? »
-   7/10 ✗ déjà publiée « Rockstar has released an update for GTA 6 for the second time: which e »
-   0/10 ✗ pas une news « How to go cave diving in GTA 6 »
-   4/10 ✗ trop faible (mini 5) « GTA 6 and the growing influence of unhealthy food marketing in gaming »
-   0/10 ✗ pas une news « GTA 6 Ending Explained »
-   7/10 ✗ déjà publiée « Why GTA 6's Breakfast Run Is the Gaming Moment of the Year »
-   7/10 ✗ trop faible (mini 9) « Calendrier des sorties jeux vidéo décembre 2026 »
-   5/10 ✗ trop faible (mini 9) « Une vidéo d’un jeu Star Wars annulé chez Electronic Arts, nom de code  »
-GAMING · 8 infos retenues, meilleure : « GTA 6 Sets a New Record No Other Video Game Has Ever Come Close To » (9/10)
-  article · polygon.com
-  article · 2088 caractères lus
-  photo · 1 image(s) : 1600x900
-  contexte · 1 complément(s) : ACTUGAMING
+   6/10 ✓ « Forget Crime, I Just Spent Hours Lost In The Swamp Pursuing GTA 6′ s W »
+   0/10 ✗ pas une news « All Port Gellhorn standout vehicles in GTA 6 »
+   8/10 ✓ « GTA est plus fort que Pokémon et Call of Duty, mais cette légende du j »
+   4/10 ✗ trop faible (mini 9) « Le studio derrière le catastrophique MindsEye persiste dans sa paranoï »
+GAMING · 7 infos retenues, meilleure : « Man accused of laughing, yelling about Grand Theft Auto VI after shooting 4 peop » (8/10)
+  article · wbtv.com
+  article · 2361 caractères lus
+  photo · 1 image(s) : 1200x600
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « Grand Theft Auto 6 album Billboard » : rien qui montre vraiment le sujet
-  vidéo · recherche X « Billboard » : rien qui montre vraiment le sujet
-  vidéo · trouvée sur X « GTA 6 gameplay » (17254 likes) : cellbit tendo uma gameplay normal de gta 6 é tipo: https://t.co/a7sa0l
-  vidéo · téléchargée (14 s, 2 Mo)
-  vidéo · 14 images analysées, texte incrusté sur 3
-  couverture · photo1 · zoom 1.0 · propre
-  carrousel prêt : « GTA 6 : L'album bat un record historique » (3 slides)
-  voix · contrôle OK (97%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (8.1 s)
-  reel · 9.7 s · 6 plans dont 6 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgX2ON7GEK4/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgX2WvIBm61/
+  vidéo · recherche X « Grand Theft Auto VI Charlotte police » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « Charlotte police » (26875 likes) : 🚨#breaking: bodycam footage shows the moment a black police officer in
+  vidéo · téléchargée (116 s, 17 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 39
+  couverture · video@77s · zoom 1.12 · propre
+  carrousel prêt : « Un suspect arrêté après une fusillade et des propos sur GTA 6 » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (7.6 s)
+  vidéo · 12 images analysées, texte incrusté sur 12
+  vidéo · temps forts : 6 passages (4s, 22s, 30s, 40s, 66s, 77s) sur 116 s
+  reel · 9.3 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgX8_q8D7uk/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgX9HtIOgos/
   ✅ STORY PUBLIÉE (vidéo)
 Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
