@@ -5,8 +5,8 @@ Instagram · @cesttombe.actu (20 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 45 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → HTTP 429
-Web · GOOGLE NEWS → 100 infos
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -14,55 +14,58 @@ Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
-Web · GAMEKULT → 13 infos
+Web · GAMEKULT → 11 infos
 Web · IGN FRANCE → 21 infos
-Web · JEUXVIDEO.COM → 10 infos
-Web · INSIDER GAMING → 3 infos
+Web · JEUXVIDEO.COM → 11 infos
+Web · INSIDER GAMING → 5 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 1 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6582 / 10000)
-X · @RockstarIntel → 9 tweets lus, 9 gardés (ce mois : 6591 / 10000)
-X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 8 gardés (ce mois : 6599 / 10000)
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6607 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6617 / 10000)
 Lancement GTA 6 jusqu'au 2026-11-30T23:59 : 16 posts/jour maxi, note mini 5
-133 infos fraîches et jamais traitées (sur 381 lues)
-   9/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album! »
-   6/10 ✗ déjà publiée « GTA VI Has a Hidden OG Vice City Achievement Reference  »
+200 infos fraîches et jamais traitées (sur 477 lues)
+   9/10 ✓ « 👀 Today's new GTA VI is a big one and contains lots of highly requeste »
+   8/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album! »
+   7/10 ✗ déjà publiée « GTA VI Has a Hidden OG Vice City Achievement Reference  »
    8/10 ✗ déjà publiée « GTA6 is dominating the Spotify Charts by having the current most playe »
    7/10 ✗ déjà publiée « GTA VI Gets Special Treatment From XBOX When Cloud Streamed!  »
-  10/10 ✓ « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
-   2/10 ✗ pas une news « Mundial 2026 ✅  »
-   6/10 ✓ « 🚨 acabei de vivenciar um furacão no GTA 6 e ainda ao som de travis sco »
-   5/10 ✓ « downloaded gta 6 pc build and my webcam started blinking https://t.co/ »
-   6/10 ✓ « NickEh30 found a bridge deep in the mountains of GTA 6 and proceeded t »
-   6/10 ✓ « NickEh30 has officially completed GTA VI and says it’s the best game h »
-   3/10 ✗ pas une news « IS THIS THE BEST LOOT SPOT IN GTA 6??😱 »
-   9/10 ✓ « New GTA VI Update Released, 1.0.3.0 Patch Notes »
-   7/10 ✓ « Rockstar Games and Justice previews debut of ‘Grand Theft Auto VI: Ori »
-   8/10 ✓ « New GTA 6 Update Rolling Out Today in Phases »
-   8/10 ✗ déjà publiée « New GTA 6 Update Rolling Out Today in Phases »
-   7/10 ✓ « Does GTA 6 Run Better On Xbox Series X Or PS5? New Tests Reveal All »
-   2/10 ✗ pas une news « How To Get A Perfect Run In The Cartel Heist In GTA 6 »
-   9/10 ✗ déjà publiée « ‘GTA VI: The Album’ Becomes First Video Game Soundtrack To Top Billboa »
-   5/10 ✓ « Rockstar wants GTA 6 players to feel connected to Jason and Lucia »
-   1/10 ✗ pas une news « GTA VI tattoos, AI music, Céline Dion home »
-   4/10 ✗ trop faible (mini 9) « Playtonic explique pourquoi Yooka-Laylee and the Impossible Lair: Defi »
-   5/10 ✗ trop faible (mini 9) « Le remake supposé de The Simpsons: Hit & Run aurait été annulé chez Ne »
-GAMING · 10 infos retenues, meilleure : « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Billion!  » (10/10)
+   4/10 ✗ trop faible (mini 5) « Un internaute a demandé à Claude de repeindre des villes réelles aux c »
+   8/10 ✗ déjà publiée « New GTA VI update rolls out with tons of bug fixes, Rockstar releases  »
+   2/10 ✗ pas une news « How To Use GTA 6 Mod Menu on PS5—Installing and Running Mods, Explaine »
+   2/10 ✗ pas une news « How To Use GTA 6 Mod Menu on PS5—Installing and Running Mods, Explaine »
+   8/10 ✗ déjà publiée « Grand Theft Auto VI version 1.003.000 is now available with story fixe »
+   6/10 ✓ « Rockstar Games and Justice previews debut of 'Grand Theft Auto VI: Ori »
+   5/10 ✓ « GTA 6 FOMO Is Sending PC Players Back To Red Dead Redemption 2 »
+   7/10 ✗ déjà publiée « GTA 6 sur PC : après avoir supprimé 3 007 dépôts, GitHub fait la promo »
+   6/10 ✓ « Red Dead Redemption 2 PC hits highest player count ever as fans wait f »
+   8/10 ✗ déjà publiée « GTA 6 drops patch update 930.087.001 as framerate and autosave improve »
+   0/10 ✗ pas une news « Pegassi Tempesta GTA 6 : Où trouver cette voiture pour Randy ? »
+   7/10 ✗ déjà publiée « GTA 6 Update 01.003.000 Rolling Out Now — No Patch Notes Yet »
+   8/10 ✗ déjà publiée « GTA 6 PS5 Patch 1.003 Out Now, Get All the Details Here »
+   9/10 ✗ déjà publiée « GTA 6 : mise à jour du 30 novembre, tous les correctifs du patch »
+   9/10 ✗ déjà publiée « GTA 6 Gets Its Biggest Update So Far, Includes Fix For Two Big Xbox Gl »
+   6/10 ✗ déjà publiée « Red Dead Redemption 2, record Steam à 105 000 joueurs »
+GAMING · 4 infos retenues, meilleure : « 👀 Today's new GTA VI is a big one and contains lots of highly requested fixes to » (9/10)
   photo · échec : image trop petite (48x48)
   photo · 1 image(s) : 1200x675
-  contexte · 1 complément(s) : GTA BOOM
+  contexte · 2 complément(s) : INSIDER GAMING, ROCKSTAR INTEL
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « Grand Theft Auto VI gameplay PS5 » (626 likes) : grand theft auto vi on kytyps5 emulator. https://t.co/hll43mqcop
-  vidéo · téléchargée (55 s, 2 Mo)
-  vidéo · 40 images analysées, texte incrusté sur 2
+  vidéo · recherche X « GTA 6 gameplay update » : rien qui montre vraiment le sujet
+  vidéo · recherche X « update » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « GTA 6 gameplay » (13086 likes) : i still don't understand how some people hate on gta 6.
+
+this is what 
+  vidéo · téléchargée (67 s, 6 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 40
   couverture · photo1 · zoom 1.0 · propre
-  carrousel prêt : « GTA 6 atteint 53 millions de ventes en 1 semaine » (5 slides)
-  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (10.7 s)
-  vidéo · 14 images analysées, texte incrusté sur 0
-  vidéo · temps forts : 7 passages (1s, 4s, 6s, 25s, 42s, 46s, 51s) sur 55 s
-  reel · 12.3 s · 8 plans dont 8 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgXM6Lljaa4/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgXM7wnh8kT/
+  carrousel prêt : « Mise à jour 1.0.3.0 de GTA 6 » (4 slides)
+  voix · contrôle OK (89%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (12.9 s)
+  voix · 12.9 s → accélérée ×1.17 (11.0 s)
+  vidéo · 14 images analysées, texte incrusté sur 14
+  vidéo · temps forts : 7 passages (6s, 22s, 38s, 45s, 52s, 57s, 62s) sur 67 s
+  reel · 12.7 s · 8 plans dont 8 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgXUEMQjU2d/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgXUHoWRg3-/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 4 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s · texte sans accents ou sans apostrophes : réécriture demandée · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : surchargé (HTTP 503) · gemini-3-flash-preview : ReadTimeout après 60 s · gemini-3-flash-preview : réponse en 9 s
