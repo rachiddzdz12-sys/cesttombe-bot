@@ -2,7 +2,7 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @cesttombe.actu (20 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 48 / 100
+Instagram · posts publiés par l'API sur 24 h : 45 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
@@ -15,42 +15,50 @@ Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 12 infos
-Web · IGN FRANCE → 23 infos
-Web · JEUXVIDEO.COM → 12 infos
+Web · IGN FRANCE → 22 infos
+Web · JEUXVIDEO.COM → 10 infos
 Web · INSIDER GAMING → 3 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 1 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6518 / 10000)
-X · @RockstarIntel → 8 tweets lus, 8 gardés (ce mois : 6526 / 10000)
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6526 / 10000)
+X · @RockstarIntel → 8 tweets lus, 8 gardés (ce mois : 6534 / 10000)
 Lancement GTA 6 jusqu'au 2026-11-30T23:59 : 16 posts/jour maxi, note mini 5
-153 infos fraîches et jamais traitées (sur 475 lues)
+146 infos fraîches et jamais traitées (sur 472 lues)
    6/10 ✗ déjà publiée « GTA VI Has a Hidden OG Vice City Achievement Reference  »
-   7/10 ✗ déjà publiée « GTA6 is dominating the Spotify Charts by having the current most playe »
-   6/10 ✗ déjà publiée « GTA VI Gets Special Treatment From XBOX When Cloud Streamed!  »
+   8/10 ✗ déjà publiée « GTA6 is dominating the Spotify Charts by having the current most playe »
+   7/10 ✗ déjà publiée « GTA VI Gets Special Treatment From XBOX When Cloud Streamed!  »
   10/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
-   8/10 ✓ « Sony confirms GTA 6 PS5 error is under investigation along with a refu »
-   3/10 ✗ pas une news « Panini GTA VI Trading Cards: Top Chases and What to Know »
-   1/10 ✗ pas une news « How to Buy an Arcade in GTA Online and Choose the Right Location »
+   7/10 ✓ « GTA 6 is now booting on a base M5 Mac thanks to the leaked Xbox build »
+   9/10 ✗ déjà publiée « ‘GTA VI: The Album’ Is the First Video Game Soundtrack To Top the Bill »
+   6/10 ✓ « Lucia gets jumped while in the hood in GTA 6 and you're telling me the »
    8/10 ✗ déjà publiée « Dépassant les limites de Rockstar, GTA 6 tourne à près de 120 FPS sur  »
    6/10 ✓ « Une version non officielle de GTA 6 sur PC de 209 Go circule déjà sur  »
-   2/10 ✗ pas une news « Ce lundi après-midi, Electro Dépôt vide les stocks de ces 3 accessoire »
-   6/10 ✗ déjà publiée « QUICK TAKE | How Did GTA VI’s Soundtrack Make Billboard History? Seven »
-   2/10 ✗ pas une news « Want to discuss ‘Grand Theft Auto VI’ with gaming friends? Here’s a pr »
-   7/10 ✓ « GTA 6 : les autres voitures essaient-elles de vous ralentir quand vous »
+   7/10 ✗ déjà publiée « QUICK TAKE | How Did GTA VI’s Soundtrack Make Billboard History? Seven »
+   8/10 ✓ « GTA 6 : les autres voitures essaient-elles de vous ralentir quand vous »
    5/10 ✓ « GTA VI le fantasme de toute-puissance dans une société de l’impuissanc »
-   4/10 ✗ pas une news « I tried playing GTA 6 like a normal person, but ended up with my first »
-   7/10 ✓ « «J'ai pêché de la drogue» : les pensionnaires d'une résidence pour sen »
-   6/10 ✗ déjà publiée « GTA 6 Planes Are Harder to Fly Thanks to Rockstar's Rewrite »
-   5/10 ✓ « GTA 6 Traversal: Faster Than RDR2, 0 Specs Confirmed »
-   6/10 ✓ « "Je serai totalement coupé du monde" : célébrations sur le terrain, nu »
-   8/10 ✗ déjà publiée « Le nombre impressionnant de joueurs de GTA 6 sur PS5 fuite du PSN et c »
-   1/10 ✗ pas une news « How to Get the Tallaloko Knife »
-GAMING · 7 infos retenues, meilleure : « Sony confirms GTA 6 PS5 error is under investigation along with a refund offer » (8/10)
-  article · lien Google Actualités non décodé : titre seul
-  ⏭️ article illisible, info écartée : « Sony confirms GTA 6 PS5 error is under investigation along w »
-  article · jeuxvideo.com
-  article · 0 caractères lus
-  ⏭️ article illisible, info écartée : « GTA 6 : les autres voitures essaient-elles de vous ralentir  »
-  article · lien Google Actualités non décodé : titre seul
-  ⏭️ article illisible, info écartée : « «J'ai pêché de la drogue» : les pensionnaires d'une résidenc »
-Gemini : gemini-flash-lite-latest : réponse en 2 s
+   7/10 ✗ déjà publiée « GTA 6 Planes Are Harder to Fly Thanks to Rockstar's Rewrite »
+   6/10 ✓ « GTA 6 Traversal: Faster Than RDR2, 0 Specs Confirmed »
+   7/10 ✓ « "Je serai totalement coupé du monde" : célébrations sur le terrain, nu »
+   8/10 ✗ déjà publiée « GTA 6 album debuts at No. 1, beating BTS World's Game record, ARMY tak »
+   6/10 ✓ « Red Dead Redemption 2 Hits New Steam Player Record as GTA 6 PC Port Wa »
+   9/10 ✗ déjà publiée « PS5 Datamine Puts GTA 6 at 43.8 Million Unique PSN Accounts in One Wee »
+   2/10 ✗ pas une news « Locked into GTA 6? I found the 3 best PS5 deals to take your experienc »
+   8/10 ✗ déjà publiée « Grand Theft Auto VI The Album is the first game soundtrack to top Bill »
+GAMING · 8 infos retenues, meilleure : « GTA 6 : les autres voitures essaient-elles de vous ralentir quand vous êtes au v » (8/10)
+  article · 4593 caractères lus
+  photo · 1 image(s) : 1200x675
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 traffic cutting off player » : rien qui montre vraiment le sujet
+  vidéo · recherche X « traffic cutting » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « GTA 6 gameplay » (2397 likes) : a new viral video from gta 6 shows a plane suddenly crashing onto a ci
+  vidéo · téléchargée (16 s, 1 Mo)
+  vidéo · 16 images analysées, texte incrusté sur 8
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « GTA 6 : pourquoi les PNJ vous coupent la route » (5 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.0 s)
+  reel · 10.6 s · 7 plans dont 7 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgW4R3NEv-y/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgW4TVkBPBO/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s
