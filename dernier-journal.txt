@@ -13,71 +13,71 @@ Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
-Web · GTABASE → erreur : HTTPSConnectionPool(host='www.gtabase.com', port=443): Read timed out. (read timeout=25)
+Web · GTABASE → 30 infos
 Web · GAMEKULT → 13 infos
 Web · IGN FRANCE → 23 infos
-Web · JEUXVIDEO.COM → 14 infos
-Web · INSIDER GAMING → 4 infos
+Web · JEUXVIDEO.COM → 13 infos
+Web · INSIDER GAMING → 3 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 1 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6475 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 6485 / 10000)
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6494 / 10000)
+X · @RockstarIntel → 8 tweets lus, 8 gardés (ce mois : 6502 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 5 gardés (ce mois : 6510 / 10000)
 Lancement GTA 6 jusqu'au 2026-11-30T23:59 : 16 posts/jour maxi, note mini 5
-155 infos fraîches et jamais traitées (sur 451 lues)
+158 infos fraîches et jamais traitées (sur 482 lues)
    6/10 ✗ déjà publiée « GTA VI Has a Hidden OG Vice City Achievement Reference  »
-   7/10 ✗ déjà publiée « GTA6 is dominating the Spotify Charts by having the current most playe »
+   8/10 ✗ déjà publiée « GTA6 is dominating the Spotify Charts by having the current most playe »
    7/10 ✗ déjà publiée « GTA VI Gets Special Treatment From XBOX When Cloud Streamed!  »
-   9/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
-   8/10 ✗ déjà publiée « GTA VI Pushes Series To Nearly 1 Trillion YouTube Views With Record Br »
-   0/10 ✗ pas une news « How to Use Auto-Drive in GTA 6 »
-   7/10 ✗ déjà publiée « An unofficial GTA 6 tool targets the 30fps cap on jailbroken PS5 — aft »
-   8/10 ✓ « PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first »
-   8/10 ✗ déjà publiée « ‘Grand Theft Auto VI: The Album’ Becomes First Game Soundtrack to Hit  »
-   0/10 ✗ pas une news « Tommy Vercetti contre Jason Duval : quel est le meilleur héros de Vice »
-   5/10 ✓ « GTA 6 PC port claims spread on X, with users touting AI help »
-   0/10 ✗ pas une news « Magazines, livres et BD GTA 6 : où les trouver pour le 100 % ? »
-   7/10 ✗ déjà publiée « GTA 6 tourne en 4K jusqu'à 120 FPS sur une PS5 Pro jailbreaké, mais il »
-   7/10 ✓ « GTA 6 Online Has Gamers Ready For A Fresh Start »
-   6/10 ✓ « GTA 6 : l'absence de version PC fait exploser le nombre de joueurs sur »
-   7/10 ✓ « Red Dead Redemption 2 Reaches New Steam Player Peak as Rockstar Fans A »
-   7/10 ✗ déjà publiée « GTA 6 FOMO has given Red Dead Redemption 2 its highest Steam concurren »
-   0/10 ✗ pas une news « Avez-vous vraiment compris le premier chapitre de GTA 6 ? Voilà pourqu »
-   0/10 ✗ pas une news « Game Review: GTA VI is worth the 13-year wait »
-   6/10 ✓ « GTA 6 à 60 images par seconde sur Xbox grâce à un bug ? Ce que cache v »
-GAMING · 6 infos retenues, meilleure : « PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update » (8/10)
-  article · notebookcheck.net
-  article · 2191 caractères lus
+  10/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
+   6/10 ✓ « Cops in GTA 5: “We lost him, all units return to patrol” »
+   0/10 ✗ pas une news « Don't forget, if you pre-ordered GTA 6 you'll have an extremely sick c »
+   4/10 ✗ pas une news « 3 SECRET LEGENDARY SNIPERS WITHIN 100 YARDS OF EACH OTHER IN GTA 6! Th »
+   6/10 ✓ « You can make Jason swim while flying in GTA 6 https://t.co/vzqxWp1Nau »
+   7/10 ✗ déjà publiée « GTA 6 Planes Are Harder to Fly Thanks to Rockstar's Rewrite »
+   5/10 ✓ « GTA 6 Traversal: Faster Than RDR2, 0 Specs Confirmed »
+   6/10 ✓ « "Je serai totalement coupé du monde" : célébrations sur le terrain, nu »
+   0/10 ✗ pas une news « GTA 6 : Karim meurt-il toujours et peut-on le sauver ? »
+   0/10 ✗ pas une news « GTA 6 : Nicole meurt-elle ? Comment la sauver avec un braquage parfait »
+   8/10 ✗ déjà publiée « Le nombre impressionnant de joueurs de GTA 6 sur PS5 fuite du PSN et c »
+   8/10 ✗ déjà publiée « Un projet PC non officiel pour GTA 6 augmente le nombre d’images par s »
+   8/10 ✓ « Le PS Store accorde de rares remboursements pour GTA 6 sur PS5, alors  »
+   7/10 ✓ « GTA 6 décharge la batterie des manettes DualSense de la PS5 presque de »
+   7/10 ✗ déjà publiée « GTA 6 album debuts at No. 1, beating BTS World's Game record, ARMY tak »
+   5/10 ✓ « Red Dead Redemption 2 Hits New Steam Player Record as GTA 6 PC Port Wa »
+   3/10 ✗ pas une news « Your GTA 6 probably doesn't look as good as it should, and HDR setting »
+   0/10 ✗ pas une news « How to Get the Wortham W-22 »
+   0/10 ✗ pas une news « Vespucci Beach Mansion Robbery Guide: Kingpin Heathen Rifle, Safes and »
+GAMING · 7 infos retenues, meilleure : « Le PS Store accorde de rares remboursements pour GTA 6 sur PS5, alors que les pl » (8/10)
+  article · notebookcheck.biz
+  article · 2689 caractères lus
   photo · 1 image(s) : 2000x1500
   contexte · 1 complément(s) : @PLAYSTATIONFR
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « GTA 6 PS5 error crash » (9595 likes) : the ps5 blackout has started. i called it back in early august. first 
-  vidéo · téléchargée (33 s, 6 Mo)
-  vidéo · 33 images analysées, texte incrusté sur 12
+  vidéo · recherche X « GTA 6 PS5 crash error » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « PS5 crash » (183 likes) : gta 6 pc port hits 30 fps and still looks like an unplayable piece of 
+  vidéo · téléchargée (12 s, 1 Mo)
+  vidéo · 12 images analysées, texte incrusté sur 12
   couverture · photo1 · zoom 1.8 · propre
-  carrousel prêt : « Des remboursements pour GTA 6 sur PS5 » (4 slides)
-  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (8.9 s)
-  vidéo · 12 images analysées, texte incrusté sur 3
-  vidéo · temps forts : 6 passages (2s, 8s, 10s, 14s, 26s, 28s) sur 33 s
-  reel · 10.6 s · 7 plans dont 7 extraits vidéo · voix + musique
+  carrousel prêt : « Remboursements pour GTA 6 sur PS5 après des plantages » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (8.1 s)
+  reel · 9.7 s · 6 plans dont 6 extraits vidéo · voix + musique
   ⏭️ déjà publié sur le compte (https://www.instagram.com/p/DgVAId3Dyhr/) : on passe
-  article · screenrant.com
-  article · 3171 caractères lus
-  photo · 1 image(s) : 1600x900
-  visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « GTA 6 online open world » (1578 likes) : gta 6 pc port update 🚨
-
-multiplayer has now been demonstrated on the u
-  vidéo · téléchargée (38 s, 7 Mo)
-  vidéo · 38 images analysées, texte incrusté sur 5
-  couverture · video@12s · zoom 1.0 · propre
-  carrousel prêt : « GTA 6 Online : vers un nouveau départ pour les joueurs » (4 slides)
-  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (7.1 s)
-  vidéo · 10 images analysées, texte incrusté sur 2
-  vidéo · temps forts : 5 passages (8s, 16s, 27s, 31s, 34s) sur 38 s
-  reel · 8.8 s · 5 plans dont 5 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgVwdN6Dcmc/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgVwe4OqCAV/
+  article · notebookcheck.biz
+  article · 1688 caractères lus
+  photo · 1 image(s) : 900x675
+  rédaction impossible pour « GTA 6 décharge la batterie des manettes DualSense de la PS5  » : réponse incomplète (titre ou slides manquants)
+  photo · échec : image trop petite (48x48)
+  photo · 1 image(s) : 1199x669
+  visuels · steam « Grand Theft Auto V » → 4 image(s)
+  vidéo · téléchargée (12 s, 1 Mo)
+  vidéo · 12 images analysées, texte incrusté sur 9
+  couverture · video@10s · zoom 1.25 · propre
+  carrousel prêt : « Les flics de GTA 5 abandonnent la poursuite » (4 slides)
+  voix · contrôle OK (93%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (5.2 s)
+  reel · 6.8 s · 4 plans dont 4 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgWuExSoLep/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgWuHRBKPNW/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 4 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
