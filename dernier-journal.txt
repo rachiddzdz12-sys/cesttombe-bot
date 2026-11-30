@@ -6,7 +6,7 @@ Instagram · posts publiés par l'API sur 24 h : 45 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 102 infos
+Web · GOOGLE NEWS → 100 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -14,57 +14,55 @@ Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
-Web · GAMEKULT → 12 infos
-Web · IGN FRANCE → 22 infos
+Web · GAMEKULT → 13 infos
+Web · IGN FRANCE → 20 infos
 Web · JEUXVIDEO.COM → 10 infos
 Web · INSIDER GAMING → 3 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 1 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6551 / 10000)
-X · @RockstarIntel → 8 tweets lus, 8 gardés (ce mois : 6559 / 10000)
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6573 / 10000)
+X · @RockstarIntel → 8 tweets lus, 8 gardés (ce mois : 6581 / 10000)
 Lancement GTA 6 jusqu'au 2026-11-30T23:59 : 16 posts/jour maxi, note mini 5
-155 infos fraîches et jamais traitées (sur 474 lues)
+166 infos fraîches et jamais traitées (sur 471 lues)
    6/10 ✗ déjà publiée « GTA VI Has a Hidden OG Vice City Achievement Reference  »
    7/10 ✗ déjà publiée « GTA6 is dominating the Spotify Charts by having the current most playe »
    7/10 ✗ déjà publiée « GTA VI Gets Special Treatment From XBOX When Cloud Streamed!  »
   10/10 ✗ déjà publiée « GTA VI Hits 53 Million Copies Sold in Just 1 Week, Generating $4.7 Bil »
-   2/10 ✗ pas une news « Grand Theft Auto VI – Where to Find a Grotti Carbonizzare »
-   8/10 ✓ « La bande originale de GTA 6 devient le premier album de jeu vidéo à at »
-   1/10 ✗ pas une news « Guide GTA 6 : comment sauver Nicole et réussir le braquage parfait dan »
-   1/10 ✗ pas une news « GTA 6: What to do Before Lucia Gets Out of Jail »
-   8/10 ✗ déjà publiée « GTA 6’s soundtrack tops the Billboard 200 in a historic first »
-   5/10 ✓ « Comme GTA 6 se fait attendre sur PC, Red Dead Redemption 2 bat des rec »
-   1/10 ✗ pas une news « Guide GTA 6 Brooks Boatworks : infiltration et code 6823 »
-   7/10 ✓ « GTA 6 boote sur un Mac M5 de base : ARM64, Metal et limites »
-   2/10 ✗ pas une news « GTA 6 money guide: how one bank vault run can bring in $300,000 in mar »
-   7/10 ✓ « GTA 6 sur PS5 : Sony enquête sur l’erreur CE-108255-1 et un remboursem »
-   1/10 ✗ pas une news « GTA 6 Kingpin Bowling Alley Safe Code and Location »
-   3/10 ✗ pas une news « How to Play GTA VI with a Steering Wheel on PS5 »
-   8/10 ✓ « Sheriff urges parents to keep children away from GTA 6 over anti-polic »
-   2/10 ✗ pas une news « Actualité high-tech : Samsung, OpenAI, SpaceX, cybersécurité et GTA 6 »
-   6/10 ✗ déjà publiée « Unofficial GTA 6 PC port: what 180 FPS means here »
-   2/10 ✗ pas une news « Looks like GTA 6 has broken out of its sandbox and made its way into t »
-GAMING · 5 infos retenues, meilleure : « La bande originale de GTA 6 devient le premier album de jeu vidéo à atteindre la » (8/10)
-  article · mezha.net
-  article · 2549 caractères lus
-  photo · 1 image(s) : 1200x630
-  contexte · 1 complément(s) : GTA BOOM
+   0/10 ✗ pas une news « How to Complete Lawyer Up in GTA 6 »
+   0/10 ✗ pas une news « How to Complete Heavy Lifting in GTA 6 »
+   8/10 ✓ « GTA 6 à 100 % : premiers joueurs mondiaux PS5 et Xbox (151h) »
+   0/10 ✗ pas une news « GTA 6 Fresh Evidence Walkthrough With Key Card, Tiger and Mural Soluti »
+   9/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album »
+   0/10 ✗ pas une news « GTA 6 Company Cars Walkthrough for Choosing Cars and Returning to the  »
+   4/10 ✗ trop faible (mini 5) « Red Dead Redemption 2 Pulls Off Impressive First Thanks To GTA 6 »
+   0/10 ✗ pas une news « GTA 6 Blood Sweat and Gear Walkthrough »
+   0/10 ✗ pas une news « GTA 6 Another Life Walkthrough for Calming Tomás With the Rattle and R »
+   0/10 ✗ pas une news « How to Complete Amateur Hour in GTA 6 »
+   0/10 ✗ pas une news « GTA 6 Adventures in Babysitting Walkthrough »
+   6/10 ✓ « GTA 6 a été lancé sur un PC équipé d'une RTX 4080 via NVIDIA Victory,  »
+   6/10 ✗ déjà publiée « GTA 6 launched on PC with RTX 4080 via NVIDIA Victory, performance is  »
+   7/10 ✓ « GTA 6 : un dialogue caché révèle que Jason aurait eu une relation avec »
+   8/10 ✓ « GTA 6 fait fondre la batterie de votre manette Dual Sense sur PS5 et o »
+  10/10 ✗ déjà publiée « GTA 6 First-Week Sales Hit 53 Million Copies and $4.7 Billion in Reven »
+   7/10 ✗ trop faible (mini 9) « Les sorties jeux vidéo de la semaine du 30 novembre (Rayman Legends Re »
+GAMING · 4 infos retenues, meilleure : « GTA 6 à 100 % : premiers joueurs mondiaux PS5 et Xbox (151h) » (8/10)
+  article · pro-gamer.fr
+  article · 4908 caractères lus
+  photo · 1 image(s) : 1200x675
+  contexte · 3 complément(s) : DEXERTO, NUMERAMA, NUMERAMA VIA MSN
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « GTA 6 soundtrack vinyl » : rien qui montre vraiment le sujet
-  vidéo · recherche X « soundtrack vinyl » : rien qui montre vraiment le sujet
-  vidéo · trouvée sur X « GTA 6 gameplay » (13081 likes) : i still don't understand how some people hate on gta 6.
-
-this is what 
-  vidéo · téléchargée (67 s, 6 Mo)
-  vidéo · 40 images analysées, texte incrusté sur 40
-  couverture · video@22s · zoom 1.0 · propre
-  carrousel prêt : « GTA 6 The Album premier du Billboard 200 » (5 slides)
-  voix · contrôle OK (94%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (7.1 s)
-  vidéo · 10 images analysées, texte incrusté sur 10
-  vidéo · temps forts : 5 passages (6s, 22s, 45s, 52s, 62s) sur 67 s
-  reel · 8.7 s · 5 plans dont 5 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgW_F6eoFi0/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgW_HZ1Q1I-/
+  vidéo · trouvée sur X « GTA 6 100 percent completion Mr Dishyy » (4692 likes) : 🚨 gta 6 pc port: they're merging into one mega-fork to hit 100% and al
+  vidéo · téléchargée (38 s, 8 Mo)
+  vidéo · 38 images analysées, texte incrusté sur 5
+  couverture · video@32s · zoom 1.0 · propre
+  carrousel prêt : « GTA 6 : les premiers joueurs à 100 % en 151 heures » (5 slides)
+  voix · contrôle OK (94%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (11.4 s)
+  voix · 11.4 s → accélérée ×1.04 (11.0 s)
+  vidéo · 14 images analysées, texte incrusté sur 2
+  vidéo · temps forts : 7 passages (5s, 8s, 10s, 16s, 27s, 31s, 34s) sur 38 s
+  reel · 12.6 s · 8 plans dont 8 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgXGUOqmv34/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgXGWQbCsBi/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · texte sans accents ou sans apostrophes : réécriture demandée · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-3-flash-preview : ReadTimeout après 60 s · gemini-3-flash-preview : réponse en 10 s
