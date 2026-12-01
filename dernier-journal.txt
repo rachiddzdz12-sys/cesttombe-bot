@@ -1,1 +1,65 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (20 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 38 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 12 infos
+Web · IGN FRANCE → 15 infos
+Web · JEUXVIDEO.COM → 10 infos
+Web · INSIDER GAMING → 3 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → refus de Meta : Please reduce the amount of data you're asking for, then retry your request
+X · @RockstarGames → 1 tweets lus, 1 gardés (ce mois : 27 / 10000)
+X · @RockstarIntel → 9 tweets lus, 9 gardés (ce mois : 36 / 10000)
+274 infos fraîches et jamais traitées (sur 468 lues)
+   9/10 ✗ déjà publiée « Thank you to the community for all the tremendous support for Grand Th »
+   6/10 ✓ « GTA VI Players Discover a Hidden Mystery Across Leonida! »
+   8/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album!  »
+   8/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album! »
+   7/10 ✗ déjà publiée « GTA VI Has a Hidden OG Vice City Achievement Reference  »
+   4/10 ✗ pas une news « GTA 6: The 41 best Easter eggs and secrets found so far in Leonida »
+   7/10 ✓ « GTA 6 : Rockstar a conçu la carte de Leonida pour accueillir de futurs »
+   2/10 ✗ pas une news « Grotti Carbonizzare GTA 6 : Où trouver cette voiture pour Randy ? »
+   5/10 ✗ trop faible (mini 6) « Red Dead Online Event Month: Holiday Special (December 1st-January 4th »
+   7/10 ✓ « GTA 6 : après une série de délits présumés aux États-Unis, un suspect  »
+   4/10 ✗ pas une news « GTA VI : les références cachées aux anciens GTA et Red Dead Redemption »
+   7/10 ✓ « GTA VI Just Helped Red Dead Redemption 2 Break An All-Time Steam Recor »
+   8/10 ✗ déjà publiée « GTA VI : un énorme patch avec pas moins de 117 corrections, de quoi sa »
+   3/10 ✗ pas une news « GTA VI will dominate the headlines. But it won’t define the future of  »
+   8/10 ✗ déjà publiée « GTA 6 : missions bloquées, crashs, météo figée… Ce que le nouveau patc »
+   8/10 ✗ déjà publiée « GTA VI fait des ravages sur les consoles, un réparateur de PS5 et de X »
+   6/10 ✓ « PlayStation 5 GTA VI : édition Collector limitée à une centaine d'exem »
+   8/10 ✗ déjà publiée « GTA 6 to bring back single-player DLC as expansion teased alongside on »
+   7/10 ✗ déjà publiée « GTA 6 : un homme prétend être Jason Duval après une série de délits au »
+   8/10 ✗ déjà publiée « "GTA VI: The Album" devient le premier disque de jeu vidéo à atteindre »
+   5/10 ✗ trop faible (mini 9) « Un nouvel épisode de Professeur Layton vient d’être annoncé et se déro »
+   4/10 ✗ trop faible (mini 9) « Un nouveau Devolver Direct aura lieu cette semaine avec de nouvelles a »
+   5/10 ✗ trop faible (mini 9) « Attack on Titan 3 sort sa démo pour vous laisser créer votre propre pe »
+   6/10 ✗ trop faible (mini 9) « Face à l’invasion de jeux IA slop, Valve décide d’annuler son prochain »
+GAMING · 5 infos retenues, meilleure : « GTA VI Just Helped Red Dead Redemption 2 Break An All-Time Steam Record » (7/10)
+  photo · 1 image(s) : 1920x1080
+  contexte · 3 complément(s) : DEXERTO, IGN FRANCE
+  visuels · steam « Red Dead Redemption 2 » → 4 image(s)
+  vidéo · trouvée sur X « Red Dead Redemption 2 Steam gameplay » (1164 likes) : even 7 years after its pc release, red dead redemption 2 still hit ove
+  vidéo · téléchargée (17 s, 1 Mo)
+  vidéo · 17 images analysées, texte incrusté sur 0
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Red Dead Redemption 2 bat un record de joueurs » (4 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (10.8 s)
+  reel · 12.4 s · 8 plans dont 8 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgZxpcTkd7o/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgZxyLEPFr_/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : réponse en 2 s
