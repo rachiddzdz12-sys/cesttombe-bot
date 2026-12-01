@@ -2,10 +2,10 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @cesttombe.actu (20 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 29 / 100
+Instagram · posts publiés par l'API sur 24 h : 24 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE ACTU → 100 infos
 Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
@@ -14,56 +14,56 @@ Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
-Web · GAMEKULT → 11 infos
-Web · IGN FRANCE → 11 infos
-Web · JEUXVIDEO.COM → 9 infos
-Web · INSIDER GAMING → 4 infos
+Web · GAMEKULT → 10 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 11 infos
+Web · INSIDER GAMING → 2 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 80 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 90 / 10000)
-199 infos fraîches et jamais traitées (sur 365 lues)
-   8/10 ✓ « The new GTA VI patch notes left out a couple of gameplay improvements »
-   9/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album!  »
-   9/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album! »
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 95 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 105 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 7 gardés (ce mois : 113 / 10000)
+292 infos fraîches et jamais traitées (sur 465 lues)
+   7/10 ✗ déjà publiée « GTA VI Players Discover a Hidden Mystery Across Leonida!  »
+   8/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album!  »
+   8/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album! »
    7/10 ✗ déjà publiée « GTA VI Has a Hidden OG Vice City Achievement Reference  »
-   6/10 ✓ « How Close Are We to a GTA VI PC Port? This Site Is Keeping Track »
-   8/10 ✓ « GTA 6’s Lucia actor dealt blackjack in GTA Online’s casino before her  »
-   5/10 ✗ trop faible (mini 6) « Celebrate the holiday season in Red Dead Online with 3X RDO$, Gold, an »
-   0/10 ✗ pas une news « GTA 6: How to get gold wrap and colour on your weapons »
-   7/10 ✓ « Did Rockstar Downgrade GTA 6's Visuals? We Put the Game to the Test »
-   0/10 ✗ pas une news « Can You Play GTA 6 on PlayStation Portal? »
-   0/10 ✗ pas une news « How to Find and Complete Slator Towing Inc Illegal Operation in GTA 6– »
-   0/10 ✗ pas une news « How to Find and Complete Slator Towing Inc Illegal Operation in GTA 6– »
-   0/10 ✗ pas une news « GTA 6: How To Skip Time »
-   6/10 ✓ « GTA 6 Users Are Bringing A Trailer To Restore Abandoned In-Game Classi »
-   0/10 ✗ pas une news « The New Best Gun In ‘GTA 6’ Costs Under $4,000 »
-   7/10 ✗ déjà publiée « GTA 6 Players Discover New Way to Access First-Person Mode Following R »
-   0/10 ✗ pas une news « How To Beat The Cartel Heist in GTA 6—Keeping Nicole Alive, Explained »
-   0/10 ✗ pas une news « How To Beat The Cartel Heist in GTA 6—Keeping Nicole Alive, Explained »
-   0/10 ✗ pas une news « All Nudist Locations & Resorts in GTA 6—Every Map Location & Where to  »
-   0/10 ✗ pas une news « All Nudist Locations & Resorts in GTA 6—Every Map Location & Where to  »
-   5/10 ✗ déjà publiée « Celebrate the holiday season in Red Dead Online with 3X RDO$, Gold, an »
-   6/10 ✗ trop faible (mini 9) « Une date de sortie pour Kirby and the World Beyond, qui arrivera en ma »
-   5/10 ✗ déjà publiée « Game Awards : Vous pouvez dès maintenant choisir votre jeu préféré dan »
-GAMING · 5 infos retenues, meilleure : « The new GTA VI patch notes left out a couple of gameplay improvements » (8/10)
+   8/10 ✓ « NAH BRO FOUND THE SECRET PRESIDENT'S BUNKER IN GTA 6 😭🔥 CODE 010317 GE »
+   3/10 ✗ pas une news « Average GTA VI 3-star experience: https://t.co/CMnSPlNM8P »
+   7/10 ✓ « GTA 6 Could Get Bigger Much Faster Than You’d Expect »
+   7/10 ✓ « « Dans GTA VI, il y a un souci du détail extrême » : ce qu’un physicie »
+   8/10 ✓ « GTA 6 – Deux nouvelles apparitions d’OVNI dont une en pleine centre vi »
+   2/10 ✗ pas une news « PXPlay is my favorite Remote Play alternative to play GTA 6 on my Andr »
+   4/10 ✗ pas une news « GTA 6 Streaming on Steam Deck: Better Than It Has Any Right to Be »
+   5/10 ✗ trop faible (mini 6) « Upstate NY man’s family wants his headstone to appear in GTA VI »
+   6/10 ✓ « Suspect in DC Thanksgiving crime spree IDs himself as Grand Theft Auto »
+   3/10 ✗ pas une news « GTA 6 Shows Why Single-Player Games Will Always Matter »
+   2/10 ✗ pas une news « Grotti Carbonizzare GTA 6 Location – Where to Find Ferrari »
+   2/10 ✗ pas une news « GTA 6: Can You Gamble At The Casino? »
+   3/10 ✗ pas une news « 8 Cool Things in 'GTA 6' More People Should Be Talking About »
+   8/10 ✓ « Un joueur de 31 ans gravement blessé après 13h de jeu d'affilé sur GTA »
+   2/10 ✗ pas une news « Shopping for Jeans in Grand Theft Auto VI »
+   1/10 ✗ pas une news « GTA VI and my other lives »
+   5/10 ✗ trop faible (mini 9) « Celebrate the holiday season in Red Dead Online with 3X RDO$, Gold, an »
+   7/10 ✗ trop faible (mini 9) « Microsoft aurait trouvé un repreneur pour Arkane afin de finir Marvel’ »
+   6/10 ✗ trop faible (mini 9) « Rayman Legends Retold : Ubisoft invite un duo français mythique sur un »
+   6/10 ✗ trop faible (mini 9) « Quantic Dream : La restructuration causée par Spellcasters Chronicles  »
+   6/10 ✗ trop faible (mini 9) « Enshrouded dépasse les 6 millions de joueurs et dévoile sa feuille de  »
+GAMING · 6 infos retenues, meilleure : « NAH BRO FOUND THE SECRET PRESIDENT'S BUNKER IN GTA 6 😭🔥 CODE 010317 GETS YOU IN, » (8/10)
+  photo · échec : image trop petite (48x48)
   photo · échec : image trop petite (48x48)
   photo · 1 image(s) : 1200x675
-  visuels · steam « Grand Theft Auto VI » → 3 image(s)
-  vidéo · recherche X « GTA 6 gameplay improvements patch » : rien qui montre vraiment le sujet
-  vidéo · trouvée sur X « improvements patch » (688 likes) : new hytale pre-release!
-- better boats
-- new zone 2 region (available 
-  vidéo · téléchargée (27 s, 7 Mo)
-  vidéo · 27 images analysées, texte incrusté sur 27
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · téléchargée (92 s, 16 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 32
   couverture · photo1 · zoom 1.0 · propre
-  carrousel prêt : « De nouvelles améliorations de gameplay oubliées dans GTA VI » (3 slides)
-  voix · contrôle OK (97%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (5.7 s)
-  vidéo · 10 images analysées, texte incrusté sur 10
-  vidéo · temps forts : 5 passages (2s, 10s, 12s, 21s, 23s) sur 27 s
-  reel · 7.3 s · 5 plans dont 5 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgaT7WbjajK/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgaUAZZOnst/
+  carrousel prêt : « Un bunker secret découvert dans GTA 6 » (4 slides)
+  voix · contrôle OK (95%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (10.4 s)
+  vidéo · 14 images analysées, texte incrusté sur 14
+  vidéo · temps forts : 7 passages (22s, 24s, 40s, 43s, 46s, 84s, 86s) sur 92 s
+  reel · 12.1 s · 7 plans dont 7 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgamKL0kqJ_/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgamPdQy0LM/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 3 s
