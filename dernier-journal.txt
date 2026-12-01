@@ -2,11 +2,11 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @cesttombe.actu (20 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 44 / 100
+Instagram · posts publiés par l'API sur 24 h : 41 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → 102 infos
-Web · GOOGLE NEWS → 102 infos
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -17,50 +17,49 @@ Web · GTABASE → 30 infos
 Web · GAMEKULT → 12 infos
 Web · IGN FRANCE → 17 infos
 Web · JEUXVIDEO.COM → 10 infos
-Web · INSIDER GAMING → 2 infos
+Web · INSIDER GAMING → 3 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 6873 / 10000)
-X · @RockstarIntel → 0 tweets lus, 0 gardés (ce mois : 6873 / 10000)
-Lancement GTA 6 jusqu'au 2026-11-30T23:59 : 16 posts/jour maxi, note mini 5
-246 infos fraîches et jamais traitées (sur 461 lues)
-   8/10 ✓ « GTA 6 Highlights Game Awards Players’ Voice Category »
-   6/10 ✓ « Streams Are Way Up for This 11-Year-Old Carly Rae Jepsen Song—Thanks t »
-   7/10 ✗ déjà publiée « ‘GTA 6’ Is So Popular Even The Album Is Making History »
-   6/10 ✓ « GTA 6 Might Be The Best Bird-Watching Game Ever Made »
-   8/10 ✓ « Rockstar déploie 117 correctifs pour GTA 6, avec les missions bloquées »
-   8/10 ✓ « GTA 6’s Lucia Actress Breaks Her Silence Following the Game’s Record-B »
-   5/10 ✓ « Man Claiming to Be Grand Theft Auto Character Is Accused of Crime Spre »
-   0/10 ✗ pas une news « Best Cyber Monday PS5 game deals (since you already bought GTA VI) »
-   0/10 ✗ pas une news « Where to Find the Ghostbusters Car in GTA 6 »
-   6/10 ✓ « Belleville native reveals role in Grand Theft Auto VI »
-   7/10 ✓ « GTA VI album beats every soundtrack debut in 26 years of German chart  »
-   7/10 ✓ « Plus de 8 ans après sa sortie, Red Dead Redemption 2 change de dimensi »
-   8/10 ✗ déjà publiée « Grand Theft Auto VI The Album Makes History As First Video Game Soundt »
-   6/10 ✓ « The Game Awards Got GTA VI Right. Its Jury Still Needs Fixing »
-   0/10 ✗ pas une news « GTA 6: How To Lower Your Criminal Profile To Get The Best Ending »
-   0/10 ✗ pas une news « All Golden Weapon Locations in GTA 6—Every Gold-Plated Gun »
-   7/10 ✓ « Launch of ‘GTA 6’ was so big it kept people from going to the gym »
-   7/10 ✓ « GTA VI s’offre un patch correctif et corrige la météo »
-   0/10 ✗ pas une news « TEST – GTA 6, Rockstar encore en avance sur son temps »
-   7/10 ✓ « PS5 et Xbox en panne sous GTA 6 : un atelier saturé jusqu'en 2027 »
-GAMING · 13 infos retenues, meilleure : « GTA 6 Highlights Game Awards Players’ Voice Category » (8/10)
-  article · 2698 caractères lus
-  photo · 1 image(s) : 1920x1080
-  contexte · 2 complément(s) : ACTUGAMING, INSIDER GAMING
+X · @RockstarGames → 1 tweets lus, 1 gardés (ce mois : 1 / 10000)
+X · @RockstarIntel → 9 tweets lus, 9 gardés (ce mois : 10 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 7 gardés (ce mois : 18 / 10000)
+262 infos fraîches et jamais traitées (sur 475 lues)
+   6/10 ✗ déjà publiée « Thank you to the community for all the tremendous support for Grand Th »
+   7/10 ✓ « GTA VI Players Discover a Hidden Mystery Across Leonida! »
+   8/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album!  »
+   8/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album! »
+   6/10 ✗ déjà publiée « GTA VI Has a Hidden OG Vice City Achievement Reference  »
+   8/10 ✓ « GTA6 is dominating the Spotify Charts by having the current most playe »
+   6/10 ✓ « "GTA 6 is basically Red Dead Redemption 2 with vehicles." »
+   8/10 ✓ « SECRET SCARFACE EASTER EGG IN GTA 6! Tony Montana’s Legendary “Little  »
+   3/10 ✗ pas une news « A Free $2million vehicle in GTA 6 »
+   2/10 ✗ pas une news « GTA 6 traffic when you’re trying to get an advanced tracker car to Ran »
+   7/10 ✓ « NAH BRO FOUND THE SECRET PRESIDENT'S BUNKER IN GTA 6 😭🔥 CODE 010317 GE »
+   5/10 ✗ trop faible (mini 6) « You can make Jason swim while flying in GTA 6 https://t.co/vzqxWp1Nau »
+   6/10 ✓ « After Stealing the Show in GTA 6, Fans Revisit Lucia Actor's Original  »
+   4/10 ✗ pas une news « GTA 6 Ending Explained »
+   9/10 ✓ « GTA 6 corrige 117 bugs sur PS5 et Xbox, voici tout ce qui change »
+   8/10 ✓ « GTA 6 PC port ScarlettPort says you can now import your PS5 save and k »
+   5/10 ✗ trop faible (mini 6) « Parce qu'ils ne peuvent toujours pas (officiellement) jouer à GTA 6, l »
+   5/10 ✗ déjà publiée « Parce qu'ils ne peuvent toujours pas (officiellement) jouer à GTA 6, l »
+   8/10 ✓ « Sony accorde de rares remboursements alors que les plantages de GTA 6  »
+   6/10 ✗ déjà publiée « Justice au Mia Mao : une nuit parisienne autour de GTA VI »
+GAMING · 9 infos retenues, meilleure : « GTA6 is dominating the Spotify Charts by having the current most played Album &a » (8/10)
+  photo · échec : image trop petite (48x48)
+  photo · 1 image(s) : 1091x577
+  contexte · 1 complément(s) : @ROCKSTARINTEL
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « GTA 6 Game Awards trailer » : rien qui montre vraiment le sujet
-  vidéo · trouvée sur X « Awards » (1913 likes) : here are the 30 games entering round 1 of #thegameawards players' voic
-  vidéo · téléchargée (75 s, 4 Mo)
-  vidéo · 40 images analysées, texte incrusté sur 34
-  couverture · photo1 · zoom 1.25 · propre
-  carrousel prêt : « GTA 6 nommé pour le prix Players' Voice aux Game Awards » (5 slides)
-  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (8.5 s)
-  vidéo · 12 images analysées, texte incrusté sur 5
-  vidéo · temps forts : 6 passages (0s, 4s, 6s, 8s, 56s, 60s) sur 75 s
-  reel · 10.2 s · 6 plans dont 6 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgYY-4FElOM/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgYZBOWK220/
+  vidéo · trouvée sur X « GTA 6 Spotify Flower In A Hurricane » (8449 likes) : spotify’ın şarkılar arası geçiş özelliğinin grand theft auto vi müzikl
+  vidéo · téléchargée (45 s, 4 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 36
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « GTA 6 domine les classements Spotify avec un album et un titre » (3 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (8.0 s)
+  vidéo · 12 images analysées, texte incrusté sur 8
+  vidéo · temps forts : 6 passages (0s, 6s, 33s, 36s, 39s, 43s) sur 45 s
+  reel · 9.6 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgZgisKjVw9/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgZgkxNIWWX/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s · texte sans accents ou sans apostrophes : réécriture demandée · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3-flash-preview : réponse en 58 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
