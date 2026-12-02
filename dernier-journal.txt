@@ -2,7 +2,7 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @cesttombe.actu (20 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 21 / 100
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
@@ -14,54 +14,57 @@ Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
-Web · GAMEKULT → 10 infos
+Web · GAMEKULT → 9 infos
 Web · IGN FRANCE → 5 infos
 Web · JEUXVIDEO.COM → 12 infos
-Web · INSIDER GAMING → 1 infos
+Web · INSIDER GAMING → 7 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 115 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 125 / 10000)
-194 infos fraîches et jamais traitées (sur 356 lues)
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 135 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 145 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 7 gardés (ce mois : 153 / 10000)
+173 infos fraîches et jamais traitées (sur 368 lues)
+   6/10 ✓ « GTA VI Brings Back a Classic GTA III Banshee Easter Egg! »
    6/10 ✗ déjà publiée « GTA VI Players Discover a Hidden Mystery Across Leonida!  »
    8/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album!  »
    8/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album! »
-   7/10 ✗ déjà publiée « GTA VI Has a Hidden OG Vice City Achievement Reference  »
-   6/10 ✓ « GTA VI : vue subjective corrigée et casinos fermés, Rockstar joue le l »
-   7/10 ✓ « The GTA 6 Stash Money Glitch Still Works After Update 1.003.000 »
-   0/10 ✗ pas une news « GTA 6 Retrieve the Cellerica Van Walkthrough »
-   0/10 ✗ pas une news « GTA 6 Spin On This Walkthrough and Tyrone's W-10 SMG Location »
-   0/10 ✗ pas une news « How to Use Yasmani's Tip for the Rockridge Payday Loans Robbery in GTA »
-   0/10 ✗ pas une news « How to Rob the Mega Mart ATM in GTA 6 and Find a Truck With a Winch »
-   5/10 ✗ trop faible (mini 6) « You May Have to Buy These Four GTA 6 Album Songs to Hear Them Outside  »
-   0/10 ✗ pas une news « GTA 6: comment débloquer les stations de radio secrètes »
-   7/10 ✓ « Tout le monde croit qu'elle est la voix de « GTA 6 » »
-   7/10 ✓ « The Police Department That Begged for GTA 6 Now Says Calls Are Down »
-   6/10 ✓ « GTA 6 : les stratégies de braquage trouvées par les joueurs »
-   6/10 ✓ « GTA VI a commencé à fonctionner sur AMD Ryzen 5 7600X et Radeon RX 790 »
-   4/10 ✗ trop faible (mini 6) « GTA VI, élections américaines, «Choosin’ Texas»: les tendances YouTube »
-   4/10 ✗ trop faible (mini 6) « The Late Michael Caine Never Appeared in GTA, but GTA London Let You P »
-   0/10 ✗ pas une news « How to Find the Benefactor Red Queen Dubsta in GTA 6—Blinged Up Vehicl »
-   8/10 ✓ « GTA 6 est accusé de downgrade graphique sur PS5 Pro depuis sa dernière »
+   3/10 ✗ pas une news « My New Favorite Thing To Do... in GTA6 »
+   4/10 ✗ pas une news « Muleke, olha como tão assaltando e despistando os policiais no GTA VI »
+   5/10 ✗ pas une news « NickEh30 just committed his most evil crime yet in GTA 6, throwing an  »
+   7/10 ✓ « NickEh30 finished GTA 6 and got the WORST ending on the game 😭 »
+   4/10 ✗ pas une news « ABANDONED HOUSE IN GTA 6 HAS »
+   3/10 ✗ pas une news « GTA VI Tasing NPCs Part 4. #GTAVI #GTA6 https://t.co/aOEqfmx5GW »
+   7/10 ✓ « GTA VI : que corrige la mise à jour du 30 novembre sur le jeu ? »
+   7/10 ✓ « La science vient de trancher : jouer à GTA 6 développe votre empathie, »
+   7/10 ✓ « Rockstar a corrigé le bug pour jouer en vue FPS à GTA 6, alors un autr »
+   6/10 ✓ « Retrait GitHub de GTA 6 : les avis de Take-Two »
+   2/10 ✗ pas une news « GTA 6 : argent, armes, véhicules... tous les codes de triche à connaît »
+   6/10 ✗ déjà publiée « GTA 6 peut-il vraiment endommager votre PS5 ? »
+   6/10 ✗ déjà publiée « Le remplacement du métal liquide ne résout pas le problème de surchauf »
+   5/10 ✗ trop faible (mini 6) « Le portage PC de GTA VI par Old Wolf a été lancé sur une carte graphiq »
+   5/10 ✗ trop faible (mini 6) « Pourquoi les portages pirates de GTA 6 sur PC piétinent depuis quelque »
+   2/10 ✗ pas une news « GTA 6 : quels trophées se débloquent seuls et lesquels préparer dès le »
+   6/10 ✗ trop faible (mini 9) « Pas de retard en vue pour Metro 2039, qui vient tout juste de passer g »
+   4/10 ✗ pas une news « Xbox Game Pass : Voici les nouveaux jeux de décembre avec Doki Doki Li »
    6/10 ✗ déjà publiée « Game Awards : Vous pouvez dès maintenant choisir votre jeu préféré dan »
-GAMING · 7 infos retenues, meilleure : « GTA 6 est accusé de downgrade graphique sur PS5 Pro depuis sa dernière mise à jo » (8/10)
-  article · buzzarena.com
-  article · 3287 caractères lus
-  photo · 1 image(s) : 2560x1440
-  contexte · 1 complément(s) : GTABASE
+GAMING · 6 infos retenues, meilleure : « GTA VI Brings Back a Classic GTA III Banshee Easter Egg! » (6/10)
+  photo · échec : image trop petite (48x48)
+  photo · 1 image(s) : 1200x675
+  contexte · 1 complément(s) : ROCKSTAR INTEL
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « GTA 6 PS5 Pro graphics comparison » (2352 likes) : “oh it’s gonna tank in the city” 😂
-“you’re only showing light scenes” 
-  vidéo · téléchargée (62 s, 16 Mo)
-  vidéo · 40 images analysées, texte incrusté sur 40
-  couverture · video@32s · zoom 1.25 · propre
-  carrousel prêt : « GTA 6 accusé de downgrade graphique sur PS5 Pro » (4 slides)
-  voix · contrôle OK (97%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (8.9 s)
-  vidéo · 12 images analysées, texte incrusté sur 12
-  vidéo · temps forts : 6 passages (8s, 20s, 36s, 40s, 42s, 50s) sur 62 s
-  reel · 10.5 s · 6 plans dont 6 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/Dga2W5xCdUY/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dga2YUeBqHp/
+  vidéo · trouvée sur X « GTA 6 Banshee easter egg » (11316 likes) : 🚨🏛️ secret president's bunker in gta 6?!
+
+there's a hidden presidentia
+  vidéo · téléchargée (38 s, 4 Mo)
+  vidéo · 38 images analysées, texte incrusté sur 38
+  couverture · video@0s · zoom 1.12 · propre
+  carrousel prêt : « GTA 6 ramène un easter egg mythique de GTA 3 » (4 slides)
+  voix · contrôle OK (92%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (7.2 s)
+  vidéo · 10 images analysées, texte incrusté sur 10
+  vidéo · temps forts : 5 passages (12s, 15s, 20s, 27s, 30s) sur 38 s
+  reel · 8.8 s · 5 plans dont 5 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgcFQasGvl0/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgcFWnOo5Yr/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
