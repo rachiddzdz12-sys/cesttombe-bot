@@ -1,1 +1,65 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (20 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 10 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 12 infos
+Web · INSIDER GAMING → 7 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 163 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 173 / 10000)
+247 infos fraîches et jamais traitées (sur 464 lues)
+   6/10 ✗ déjà publiée « GTA VI Players Discover a Hidden Mystery Across Leonida!  »
+   7/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album!  »
+   7/10 ✗ déjà publiée « GTA VI Breaks Records With Billboard No. 1 Album! »
+   4/10 ✗ trop faible (mini 6) « Data: Football tops GTA VI in the battle for bandwidth »
+   8/10 ✓ « « Il n'y en aura pas pour tout le monde » : six ans après sa sortie, l »
+   7/10 ✓ « GTA 6: The 47 best Easter eggs and secrets found so far in Leonida »
+   5/10 ✗ trop faible (mini 6) « 26,000 copies of GTA 6 flown in on ACS charter for launch day »
+   0/10 ✗ pas une news « Mattia GTA 6 : Quels choix faire et faut-il l'aider ? »
+   7/10 ✓ « Greensboro Police joke GTA 6 may be behind drop in calls for service »
+   8/10 ✓ « Les services de police américains signalent une baisse des appels liés »
+   8/10 ✗ déjà publiée « Les services de police américains signalent une baisse des appels liés »
+   0/10 ✗ pas une news « 'GTA 6' Ultimate Edition: What you get, when you get it, and is it wor »
+   7/10 ✓ « New GTA VI Radio Discovery Could Hint At Christmas Content Coming »
+   7/10 ✗ déjà publiée « New GTA VI Radio Discovery Could Hint At Christmas Content Coming »
+   0/10 ✗ pas une news « Guide GTA 6 : comment obtenir des gants (glitch Mall Rats) »
+   6/10 ✓ « 'Grand Theft Auto VI': Guns, drugs and 170 species of wildlife »
+   6/10 ✗ déjà publiée « Naked man yelled about Grand Theft Auto VI after deadly shooting in No »
+   7/10 ✓ « GTA VI : le phénomène qui redéfinit l'industrie du jeu vidéo »
+   0/10 ✗ pas une news « GTA 6 Satanic Ritual guide: Where to find the Capri pentagram and how  »
+   7/10 ✗ déjà publiée « "GTA 6" : la BO en tête des classements de ventes, une première pour u »
+   6/10 ✗ déjà publiée « Game Awards : Vous pouvez dès maintenant choisir votre jeu préféré dan »
+GAMING · 7 infos retenues, meilleure : « « Il n'y en aura pas pour tout le monde » : six ans après sa sortie, la PS5 fait » (8/10)
+  article · 4594 caractères lus
+  photo · 2 image(s) : 800x800, 1920x1080
+  contexte · 1 complément(s) : GTABASE
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · trouvée sur X « Grand Theft Auto VI PS5 shortage » (408 likes) : playstation has generated around $1 billion from grand theft auto vi s
+  vidéo · téléchargée (26 s, 1 Mo)
+  vidéo · 26 images analysées, texte incrusté sur 7
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « La PS5 en rupture totale de stock après GTA 6 » (4 slides)
+  voix · contrôle OK (97%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (10.8 s)
+  vidéo · 14 images analysées, texte incrusté sur 5
+  vidéo · temps forts : 7 passages (2s, 6s, 8s, 12s, 16s, 20s, 23s) sur 26 s
+  reel · 12.4 s · 8 plans dont 8 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgcWWMsDNTS/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgcWe3ABzh8/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : réponse en 2 s
