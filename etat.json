@@ -1,16 +1,5 @@
 {
  "vus": {
-  "web:gamesradar:quyT8Fba6M3Y949oYErMSg": "2026-11-18T19:01:42.683278+00:00",
-  "web:google actu:CBMijAJBVV95cUxNbDVUVHE1UWREeGQ4emVYaDhTZEtaSG5XSXREcWFvelhNazZadXRxN25iN1NoUV9zWkEtZ3F1ekpSbDFVb0hNMzJ0c1dYRVpQb2RMZVh2LXVtRDl0d2dhOUY4OVNUeERGRVhNbE5hQjRxM2tGTFNBdWdaczNOU1c2eGYtNmpZUHlNdnowWm13WkxoZWlybm16V0NZS2Z6Z0V1YXdTaEh0VzlybldkbnlHbFR6R0ozMjRLdkdwUWRRNTZpd3lNSEUzbUF1bmR5WWlQLUx5WEt4WW5yR3YtZUhFN3ZVVlREYXlBSnJMRXB3Zm92dzF3Umgxa19wNTJuTC1wWjJaOTNyRkhYenRK": "2026-11-18T19:01:42.683278+00:00",
-  "web:insider gaming:https://insider-gaming.com/?p=238814": "2026-11-18T19:01:42.683278+00:00",
-  "web:gamekult:https://www.gamekult.com/actualite/mindseye-en-faillite-le-studio-veut-eponger-ses-dettes-en-attaquant-ses-detracteurs-en-justice-3050873055.html": "2026-11-18T19:01:42.683278+00:00",
-  "ag:https://www.actugaming.net/?p=833953": "2026-11-18T19:01:42.683278+00:00",
-  "ag:https://www.actugaming.net/?p=833872": "2026-11-18T19:01:42.683278+00:00",
-  "ag:https://www.actugaming.net/?p=833950": "2026-11-18T19:01:42.683278+00:00",
-  "web:gamesradar:stNhiWGa6YGPEVJqNa5arG": "2026-11-18T19:01:42.683278+00:00",
-  "web:google actu:CBMi5wFBVV95cUxPYnZBMW1xVTZmX1dZdFhVM2YwRzdHdi1aclpoZ0xjRG1sMHpkX05MOEdIU1lfbktKNVBualc1ZGtIRmZnR0Z4T1VvRVMzUlc0U3RmZGZHbnFFM053MDlGZXBmdEpMOTZ2OWhnR2pVOXVTS1hFV0xGR1FIRENOemdGdUtHY1REb0JYVkJoN2tzYU1DX0E0aU54NUxZZk9Da1p4cjJmUDJMSEVFSEtXV0pmcFBHbC1aMEJWTi0wR2RkZlJmYVBpcC1zd2hBZHBGM29xa0owcGh6QzE5VXZsczJ0QVhfNS1WMnc": "2026-11-18T20:01:36.917534+00:00",
-  "web:google actu:CBMi3AFBVV95cUxPZTluUzNtRVk1WUJzdTJJdkx3T2c5UjhSMF9SUXg2eE1QNDBDbG5SUWkzdHE4X1dJNktLS0twajJ1bWxtWU41OUVDcXJxZTdHclQxdktDX1NCSlpPMERuNkxCWWMyU016SUhqeTlsNmNxWXlIVVA2NEZldjgtS3ZBVG5qcWdRdG5wZ21Jc1I1UVB2cGhrei04QUZCcXc4MFJfbmJCanBPeUxIVjAzTkRtVkxjeFZaWmlQRVM0S3Q5Vlo2MUhGekd2bVVJR0FORkVyVHU4d2N0YU9UNlYz": "2026-11-18T20:01:36.917534+00:00",
-  "web:google actu:CBMikgFBVV95cUxNaXFIdFJxbmg5NnNtbWMtZnJKX2FWX1h3U3FPX3ZsZFJUR1k5WFpIeWt3ekN5bDItNUI1R2FSb1BHMUFpTjIwUzJqNXlTNl9hM0tCQ3l1cVlRZjU3TlAzR2dzeFdnT1BqYy1QdE84NmRqVExHUXFlYjVGQVpPSXE1d0pNcFB0dzZkOVkxVFVsSDVoQQ": "2026-11-18T20:01:36.917534+00:00",
   "web:google actu:CBMinAFBVV95cUxONDhocDVJNFpJWjhzZ0hDU0dIMnBNdWZZb1l3OXNsNVFJV0xxLXZIb0ZZd3dKV282Z1hFSktfY2lNRlhYQm1QYUJ2bEJ2aFR3YXRBS1VRSTg4eTVkUkZ0dlNCZG5kcDlzVl9OTnpWQ212bTUwWU5ialRwUVpTeklZNlo4WXZSUVBKcV9OV0QyRmRxeTZ4MVJMcWlmVm8": "2026-11-18T21:01:53.519354+00:00",
   "web:google actu:CBMihwJBVV95cUxPeXM1c25DQlhESlg3ZzAtZ1VJTkZTZUItMU1HZ0dUNjd3aVN2Z054STNhcjFDeGZsc2FFOUlnZEZrNzduQjd1SWxwUzZwaGFsTFNxNUR0OXA5LWppekFtdUlfbElOWGpueWpDa2Nwa2pqTm4tNC1EaHpMckgtY0YwaWtuWVQyZm5hbHJqN3FQM29vb0dPWHlyVUtBWnh4WWlXS0xtc1dOckhpQ1pwUkFlbDJhUHUtM3lKa3JoWlBiNHl2S0VlcjR6eWJTQ2d6dVJQR1RNQzBIQ0k2Z19fTElva2FDWGY0S2RLZFJzZy11djZ2X1F4QmJWc3NMN0VSSThSTGpoT292Zw": "2026-11-18T21:01:53.519354+00:00",
   "web:google news:CBMiaEFVX3lxTE1qMWNrMEZkcW92RmNKdHdoeXJQeVdtQTlhN3BQc2I1dFdLZ3dvZko4WGk1bGxoM05IVjl2dHJsWWh2bWx5TDRoMHlTQWQzMzRQM1JFTXdWYzBkM3d2TkFuaWJhSzdBZWxU": "2026-11-18T21:01:53.519354+00:00",
@@ -1475,7 +1464,17 @@
   "ag:https://www.actugaming.net/?p=838625": "2026-12-02T18:01:50.095557+00:00",
   "ag:https://www.actugaming.net/?p=838436": "2026-12-02T18:01:50.095557+00:00",
   "ag:https://www.actugaming.net/?p=837280": "2026-12-02T18:01:50.095557+00:00",
-  "x:2128142395166388622": "2026-12-02T18:01:50.095557+00:00"
+  "x:2128142395166388622": "2026-12-02T18:01:50.095557+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-randys-wish-list-pegassi-vitello-location-and-payout-4c81": "2026-12-02T20:31:38.678305+00:00",
+  "web:google news:CBMimgFBVV95cUxNX3FXUHJJY0xTYVdHN1FfUXUzT0xaY2ktZFhMVE9NVDlFeDhueWJWdlgwbU5hbEJ5T1BnaUpNN3lnNjNrdVRkQ2QwUXBHaFBZaHQ0b1pVZHIyRzJ0NnU3YnFmV1JuUTZXMFRvbWQxWmNqYm5PeG1sUlRZSE5ZemFHT1RUMlJjTzJOYkc2Qk1zV0YwQ20ycU4xNVJn": "2026-12-02T20:31:38.678305+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-vcia-takedown-walkthrough-how-to-complete-the-airport-heist-38a5": "2026-12-02T20:31:38.678305+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-randys-wish-list-pegassi-infernus-location-code-and-payout-8bc2": "2026-12-02T20:31:38.678305+00:00",
+  "web:google news:CBMifkFVX3lxTE55d1RuU0s5QWtqcHlISEV4cXltcHliYmJnV0g4bVNrWHQ2al9KZ3VKQXVRYS1NQWpMM0N4aXJ6aEk0djdOeFMzNjhNY3FjTGxEMTZUM0NoMFhMOHJBdEU0WGlZTklrOVZ4aG1qaVJBQVFsTDRsX0Nxc3JDUXdpUQ": "2026-12-02T20:31:38.678305+00:00",
+  "web:google news:CBMiX0FVX3lxTE92LXdyUEpNMjNadnZnX3VuaFZ4TElxazlTcWtpd1pkRG5kRVZIMFk0eVZ4Mjg4OEZEaHNHd3hMcDg3eVFYMWlvcFB2UjhHcmQ3VC1QRGJ1bExWRVdZaEo4": "2026-12-02T20:31:38.678305+00:00",
+  "web:google news:CBMiqgFBVV95cUxPUVZJQmhLanlIRFA1VC1HSDJTWVJ0allGaUFyRTl1c053ZlI2WTFlTWwwLUZ1bDZpNHJ0cG9JMzBLc2xSbEVvTVh3ZlVQck5YSUpxQk5uWS1OazZla0NfXzJORDNxX0RwQVh1QUlpM21hZzNYMEZQb2V5WEpyT0ZWZmtBTmRzQUdsQ1dmdFdhRzFEOEpOeXhINDMzdV9tR0FLYVJ6QjZpcXJUdw": "2026-12-02T20:31:38.678305+00:00",
+  "web:google news:CBMigwFBVV95cUxNYkFFNmRadFRKYnRWU3VJOUliNVZnbXIzNE02MGVTQjBXbnVDYTFiTnZvWnMtWmU0eEROdzV4aU5NWFVDQloyVklXY193UGZyU3MxNTJyRUtuOFdNVFRMWURpN0JjN1RXSVVqWWp2c2JsZklHT01MR25MRGRabTZzT0RlUQ": "2026-12-02T20:31:38.678305+00:00",
+  "ag:https://www.actugaming.net/?p=838760": "2026-12-02T20:31:38.678305+00:00",
+  "x:2128157493708591162": "2026-12-02T20:31:38.678305+00:00"
  },
  "publies": [
   {
@@ -4034,11 +4033,20 @@
    "lien": "https://www.instagram.com/p/DgdKBszm-2w/",
    "reel": "https://www.instagram.com/reel/DgdKJTZsVuN/",
    "story": "17964643758274120"
+  },
+  {
+   "ts": "2026-12-02T20:31:38.678305+00:00",
+   "categorie": "GAMING",
+   "titre": "GTA VI fait revivre Top Fun avec un défi de trophées",
+   "source_id": "x:2128157493708591162",
+   "lien": "https://www.instagram.com/p/DgdbHRuEScO/",
+   "reel": "https://www.instagram.com/reel/DgdbKBZtSjG/",
+   "story": "18113154065246835"
   }
  ],
  "x_mois": {
   "mois": "2026-12",
-  "tweets": 257
+  "tweets": 277
  },
  "x_recherches": {
   "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-02T18:02:25.148971+00:00"

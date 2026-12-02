@@ -13,58 +13,52 @@ Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
-Web · GTABASE → 30 infos
+Web · GTABASE → erreur : HTTPSConnectionPool(host='www.gtabase.com', port=443): Read timed out. (read timeout=25)
 Web · GAMEKULT → 9 infos
 Web · IGN FRANCE → 6 infos
 Web · JEUXVIDEO.COM → 11 infos
-Web · INSIDER GAMING → 3 infos
+Web · INSIDER GAMING → 4 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 231 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 241 / 10000)
-X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 8 gardés (ce mois : 249 / 10000)
-262 infos fraîches et jamais traitées (sur 467 lues)
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 259 / 10000)
+X · @RockstarIntel → 10 tweets lus, 9 gardés (ce mois : 269 / 10000)
+258 infos fraîches et jamais traitées (sur 429 lues)
+   6/10 ✗ déjà publiée « A Thanksgiving ad has popped up in GTA VI, could this mean more season »
    6/10 ✓ « Could we see a GTA VI x GTA V cross promotion ahead of the new GTA Onl »
-   6/10 ✓ « GTA VI Brings Back Vice City's Top Fun With a New Trophy Challenge! »
-   7/10 ✓ « The new GTA VI patch notes left out a couple of gameplay improvements  »
+   7/10 ✓ « GTA VI Brings Back Vice City's Top Fun With a New Trophy Challenge! »
    7/10 ✗ déjà publiée « GTA VI Players Discover a Hidden Mystery Across Leonida!  »
-   2/10 ✗ pas une news « me spreading gta 6 at zeldacon: https://t.co/ja9hS2MN7u »
-   3/10 ✗ pas une news « 3 INSANE SECRET CONTAINERS WITHIN 50 YARDS OF EACH OTHER IN GTA 6! FRE »
-   4/10 ✗ pas une news « You can put Lucia in the refrigerator in GTA VI https://t.co/vx0P2y8TJ »
-   4/10 ✗ pas une news « nintendo announcing an 80 dollar kirby game after gta 6 https://t.co/o »
-   3/10 ✗ pas une news « An NPC in GTA 6 made the BIGGEST mistake, getting inside an elevator w »
-   1/10 ✗ pas une news « GTA 6: How to complete the ‘Find Cars for Wyman’ mission »
-   5/10 ✗ trop faible (mini 6) « Who Made the GTA 6 Pause Music? Overmono’s Soundtrack Explained »
-   8/10 ✗ déjà publiée « Digital Foundry Says the GTA 6 Patch Downgrade Was Just the Weather »
-   7/10 ✓ « GTA VI Biggest US Physical Launch Since Zelda: TOTK »
-   1/10 ✗ pas une news « How to get Pegassi Charred Toros in GTA 6 explained »
-   1/10 ✗ pas une news « Where to sell cars in GTA 6 explained »
-   1/10 ✗ pas une news « How to get Declasse Vamos in GTA 6: Code and location explained »
-   1/10 ✗ pas une news « All Meditation Spots in GTA 6 »
-   8/10 ✓ « GTA 6 terminé sans tuer personne : 45 heures et zéro kill au compteur  »
-   2/10 ✗ pas une news « GTA 6 – Où trouver les 6 bouteilles à la mer et découvrir l’histoire t »
-   1/10 ✗ pas une news « GTA VI Top Fun Trophy: How Drone Racing Works »
-   6/10 ✗ trop faible (mini 9) « Blizzard fait quelques changements en interne et annonce une nouvelle  »
-   7/10 ✗ trop faible (mini 9) « Le jeu Marvel’s Iron Man d’Electronic Arts sera dévoilé ce 3 décembre  »
-   5/10 ✗ déjà publiée « First Movie Soundtrack, TV Soundtrack & More to Top Billboard 200 »
-   4/10 ✗ pas une news « Monster Hunter Wilds, notre avis sur la version Nintendo Switch 2 »
-GAMING · 5 infos retenues, meilleure : « The new GTA VI patch notes left out a couple of gameplay improvements  » (7/10)
+   2/10 ✗ pas une news « GTA 6 Randy's Wish List Pegassi Vitello Location and Payout »
+   7/10 ✓ « GTA 6 players can pull off flying triangle chokes, other combat sports »
+   8/10 ✓ « GTA VI sur PC : Take-Two fait tomber onze portages et près de 7 900 dé »
+   8/10 ✓ « Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With »
+   7/10 ✓ « GTA 6 n’est pas sur PC, mais il a quand même fait reculer les revenus  »
+   3/10 ✗ pas une news « Grand Theft Auto VI: Capturing or captivating our attention? »
+   2/10 ✗ pas une news « GTA 6 VCIA Takedown Walkthrough: How to Complete the Airport Heist »
+   2/10 ✗ pas une news « GTA 6 Randy's Wish List Pegassi Infernus Location, Code and Payout »
+   3/10 ✗ pas une news « GTA 6 can teach you to buy flowers. Real love? That's harder »
+   6/10 ✓ « Le portage non officiel de GTA 6 sur PC atteint 69 FPS sur RTX 2070 Su »
+   6/10 ✗ déjà publiée « Unofficial GTA 6 PC port hits 69 FPS on RTX 2070 Super and Core i7-107 »
+   2/10 ✗ pas une news « GTA 6: Here's Where To Find Two Game-Changing Muscle Car Barn Finds »
+   4/10 ✗ pas une news « Stop Playing Now And Change These GTA 6 Settings Before You Do Anythin »
+   7/10 ✗ déjà publiée « Digital Foundry busts myth of GTA 6 graphics downgrade after first pat »
+   2/10 ✗ pas une news « GTA 6 Guide – What You Shouldn’t Miss in Chapters 1 and 2 »
+   8/10 ✓ « 25 ans après, Rockstar pourrait ressusciter un de ses jeux cultes de l »
+   3/10 ✗ pas une news « EA Sports FC 27 dévoile la douzième Team Of The Week »
+GAMING · 8 infos retenues, meilleure : « GTA VI Brings Back Vice City's Top Fun With a New Trophy Challenge! » (7/10)
   photo · échec : image trop petite (48x48)
   photo · 1 image(s) : 1200x675
-  contexte · 1 complément(s) : @ROCKSTARINTEL
+  contexte · 3 complément(s) : @ROCKSTARINTEL, DEXERTO, ROCKSTAR INTEL
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « GTA VI patch notes gameplay » : rien qui montre vraiment le sujet
-  vidéo · trouvée sur X « patch notes » (7849 likes) : 🚨rockstar listed the lucia clothing glitch as fixed in the latest patc
-  vidéo · téléchargée (77 s, 13 Mo)
-  vidéo · 40 images analysées, texte incrusté sur 31
-  couverture · photo1 · zoom 1.0 · propre
-  carrousel prêt : « De nouvelles améliorations de gameplay cachées dans GTA VI » (3 slides)
-  voix · contrôle OK (99%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (5.9 s)
-  vidéo · 10 images analysées, texte incrusté sur 9
-  vidéo · temps forts : 5 passages (29s, 31s, 46s, 48s, 56s) sur 77 s
-  reel · 7.6 s · 5 plans dont 5 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgdKBszm-2w/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgdKJTZsVuN/
+  vidéo · trouvée sur X « GTA 6 Top Fun drone racing » (29390 likes) : 🚨 fun fact 
+ternyata tabrakan di gta 6 diduga menjadi salah satu trik 
+  vidéo · téléchargée (11 s, 2 Mo)
+  vidéo · 11 images analysées, texte incrusté sur 11
+  couverture · video@10s · zoom 1.12 · propre
+  carrousel prêt : « GTA VI fait revivre Top Fun avec un défi de trophées » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (7.6 s)
+  reel · 9.3 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgdbHRuEScO/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgdbKBZtSjG/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 1 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
