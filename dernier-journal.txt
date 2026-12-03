@@ -5,8 +5,8 @@ Instagram · @cesttombe.actu (20 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → HTTP 429
+Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -14,56 +14,58 @@ Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
-Web · GAMEKULT → 7 infos
-Web · IGN FRANCE → 7 infos
+Web · GAMEKULT → 6 infos
+Web · IGN FRANCE → 8 infos
 Web · JEUXVIDEO.COM → 12 infos
 Web · INSIDER GAMING → 1 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 363 / 10000)
-X · @RockstarIntel → 10 tweets lus, 9 gardés (ce mois : 373 / 10000)
-179 infos fraîches et jamais traitées (sur 354 lues)
+X · @RockstarGames → 3 tweets lus, 3 gardés (ce mois : 384 / 10000)
+X · @RockstarIntel → 10 tweets lus, 9 gardés (ce mois : 394 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 8 gardés (ce mois : 402 / 10000)
+200 infos fraîches et jamais traitées (sur 365 lues)
+   2/10 ✗ pas une news « New additions to the Grand Theft Auto VI Collection are now available  »
    6/10 ✓ « Get ready for the most wonderful time of the year in Southern San Andr »
-   7/10 ✓ « Could we see a GTA VI x GTA V cross promotion ahead of the new GTA Onl »
-   8/10 ✓ « GTA VI Music Budget Details Leaked With Rockstar Spending Over $16 Mil »
-   2/10 ✗ pas une news « How to Easily Win Races In GTA VI Using This Clever Trick! »
-   7/10 ✗ déjà publiée « GTA VI’s Cut Third Protagonist Uncovered in Leaked Files! »
-   6/10 ✗ déjà publiée « A Thanksgiving ad has popped up in GTA VI, could this mean more season »
-   7/10 ✓ « GTA 6, licenciements, syndicalisation : on vous résume le bazar en cou »
-   9/10 ✗ déjà publiée « Rob Nelson Puts a Number on GTA 6 NPCs and Enterable Buildings for the »
-   6/10 ✗ déjà publiée « Get ready for the most wonderful time of the year in Southern San Andr »
-   4/10 ✗ pas une news « L'open world de demain : 10 idées que toute l'industrie du jeu vidéo v »
-   8/10 ✓ « GTA 6 : des archives secrètes de la création du jeu rejoignent à Paris »
-   7/10 ✓ « Rob Nelson Reveals the Hardest Choices Behind GTA 6 Story Missions »
-   7/10 ✓ « Leonida Legacy : le fondateur du portage PC de GTA 6 aurait été arrêté »
-   2/10 ✗ pas une news « Vous cherchez encore une PS5 Slim depuis la sortie de GTA VI ? La Digi »
-   8/10 ✗ déjà publiée « Un partenariat inédit : des documents liés à la conception du jeu « GT »
-   8/10 ✗ déjà publiée « Le monstre GTA 6 : les sommes folles (ou pas) dépensées par Rockstar p »
-   7/10 ✓ « Luis Enrique a déjà fini GTA VI »
-   7/10 ✓ « Les développeurs de GTA 6 expliquent pourquoi ils ont voté contre l’ac »
-   3/10 ✗ pas une news « On a suivi un PNJ de GTAVI pendant une demi-heure »
-   7/10 ✗ déjà publiée « Les développeurs de GTA 6 expliquent pourquoi ils ont voté contre l’ac »
-   5/10 ✗ trop faible (mini 9) « Le remake du jeu Les Chevaliers de Baphomet: Les Boucliers de Quetzalc »
-   6/10 ✗ trop faible (mini 9) « En quête d’un nouveau public, ARC Raiders débarque sans prévenir sur l »
-GAMING · 9 infos retenues, meilleure : « GTA VI Music Budget Details Leaked With Rockstar Spending Over $16 Million! » (8/10)
+   6/10 ✓ « GTA Online Holiday Calendar Announced With Free Items And More! »
+   6/10 ✓ « NEW GTA Online Event Week is LIVE! »
+   7/10 ✗ déjà publiée « GTA VI Brings Back Vice City's Top Fun With a New Trophy Challenge!  »
+   6/10 ✓ « Could we see a GTA VI x GTA V cross promotion ahead of the new GTA Onl »
+   8/10 ✗ déjà publiée « GTA VI’s Cut Third Protagonist Uncovered in Leaked Files! »
+   7/10 ✗ déjà publiée « A Thanksgiving ad has popped up in GTA VI, could this mean more season »
+   4/10 ✗ pas une news « I forgot I was playing GTA 6 for a second. Look at that WATER https:// »
+   5/10 ✗ pas une news « 🚨VEJA: Rio de Janeiro virando GTA VI após as fortes chuvas que atingir »
+   7/10 ✓ « GTA Online Is Giving Every Player a Free Maibatsu MonstroCiti for the  »
+   8/10 ✗ déjà publiée « GTA 6: Rockstar Reportedly Spent up to $16 Million Licensing 800+ Song »
+   7/10 ✓ « The hardest choices that shaped ‘GTA VI,’ explained by its creators »
+   1/10 ✗ pas une news « Can you save Yago in GTA 6? »
+   1/10 ✗ pas une news « store.rockstargames.com/new-arrivals »
+   2/10 ✗ pas une news « New GTA 6 Collection Officially Announced »
+   6/10 ✓ « ‘Grand Theft Auto VI’ Sports Cards Inspire Real-Life Panini Hunt »
+   2/10 ✗ pas une news « Where to find One-Eyed Willie's in GTA 6 for unique vehicle customizat »
+   7/10 ✓ « Anti-union propaganda and a threat to bonuses from GTA 6 sales reporte »
+   7/10 ✓ « GTA 6’s Motorcycles Have One Terrifyingly Realistic Feature That Rider »
+   6/10 ✗ trop faible (mini 9) « Marvel’s Iron Man décolle avec sa première bande-annonce de gameplay,  »
+   5/10 ✗ trop faible (mini 9) « Build a Rocket Boy a discrètement retiré une mission de MindsEye dans  »
+   6/10 ✗ trop faible (mini 9) « The Witcher IV donnera de ses nouvelles lors des Game Awards, même s’i »
+GAMING · 9 infos retenues, meilleure : « Get ready for the most wonderful time of the year in Southern San Andreas.  » (6/10)
   photo · échec : image trop petite (48x48)
   photo · 1 image(s) : 1200x675
-  contexte · 3 complément(s) : GAMESRADAR, GTA BOOM, ROCKSTAR INTEL
-  visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « GTA 6 radio music leak » : rien qui montre vraiment le sujet
-  vidéo · trouvée sur X « radio music » (1863 likes) : i turned keygen music into a 24/7 radio
-
-every song is composed on the
-  vidéo · téléchargée (21 s, 1 Mo)
-  vidéo · 21 images analysées, texte incrusté sur 21
-  couverture · video@0s · zoom 1.6 · propre
-  carrousel prêt : « GTA 6 : le budget musique dépasse les 16 millions » (4 slides)
-  voix · contrôle OK (95%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (7.9 s)
+  contexte · 3 complément(s) : @ROCKSTARGAMES, GTA BOOM, GTABASE
+  visuels · steam « Grand Theft Auto Online » → 0 image(s)
+  vidéo · recherche X « GTA Online Operation Paper Trail gameplay » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « Online Operation » (529 likes) : 🚨 wow! seven people are in custody after a texas child predator sting.
+  vidéo · téléchargée (29 s, 3 Mo)
+  vidéo · 29 images analysées, texte incrusté sur 29
+  couverture · photo1 · zoom 1.12 · PAS PROPRE
+  slide 2 · video@0s : pas de zone parfaitement propre
+  slide 3 · video@4s : pas de zone parfaitement propre
+  carrousel prêt : « GTA Online : FIB Files et missions jusqu'au 9 décembre » (4 slides)
+  voix · contrôle OK (100%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.7 s)
   vidéo · 12 images analysées, texte incrusté sur 12
-  vidéo · temps forts : 6 passages (1s, 3s, 6s, 11s, 13s, 15s) sur 21 s
-  reel · 9.5 s · 6 plans dont 6 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/Dgfdu3hGAHO/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dgfd1Mdtllt/
+  vidéo · temps forts : 6 passages (3s, 5s, 12s, 18s, 24s, 26s) sur 29 s
+  reel · 10.4 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgfuxCLmEWk/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgfuziAzMD6/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 12 s · gemini-flash-lite-latest : réponse en 14 s
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 6 s · gemini-flash-lite-latest : réponse en 2 s

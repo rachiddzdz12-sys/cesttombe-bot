@@ -1,1 +1,54 @@
-Pas de post : dernier post il y a 88 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (18 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → 10 tweets lus, 1 gardés (ce mois : 251 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 2 gardés (ce mois : 261 / 9000)
+X · @Rapunchline → 2 tweets lus, 2 gardés (ce mois : 263 / 9000)
+X · @SpotifyFrance → 10 tweets lus, 10 gardés (ce mois : 273 / 9000)
+20 infos fraîches et jamais traitées (sur 51 lues)
+   9/10 ✓ « 🚨Les sorties de la semaine et à minuit (C’est une dinguerie 😱) »
+   2/10 ✗ pas une news « 🚨 Un ancien braqueur de banque qui a passé 20 ans en prison révèle plu »
+   0/10 ✗ pas une news « 🚨 ALERTE GÉNÉRALE !!!  »
+   8/10 ✓ « Ce qu’il va se passer de cool en décembre ⬇️ »
+   3/10 ✗ pas une news « pov : tes artistes préférés sont tous présents dans ton top https://t. »
+   8/10 ✓ « Le chemin de la League continue. L’album Pyramide 2 de Werenoi est l’a »
+   7/10 ✓ « Elle prend la première place à chaque fois que les aiguilles tournent. »
+   5/10 ✗ trop faible (mini 6) « Rambo Goyard x OG Plugging, on s’attendait pas à une connexion aussi f »
+   0/10 ✗ pas une news « "Il pense qu’il est meilleur que moi, mais ce n’est pas du tout le mêm »
+   2/10 ✗ pas une news « A$AP Rocky, Adèle Exarchopoulos et Lily-Rose Depp font sensation au dé »
+   0/10 ✗ pas une news « Gagne le kit Red Bull Wings Cup + un code d’accès à FC27 ⚽️ »
+   8/10 ✗ déjà publiée « 🚨Les sorties de la semaine et à minuit (C’est une dinguerie 😱) »
+   0/10 ✗ pas une news « 📸 Zendaya ouvre les portes de son intimité à Vogue.  »
+   0/10 ✗ pas une news « ⚽️🎬 Des terrains de Ligue 1 McDonald’s au cinéma, il n’y a parfois qu’ »
+   6/10 ✓ « “Jefe” de Ninho fête ses 5 ans aujourd’hui 🎂 »
+   3/10 ✗ pas une news « 💍 Cinq fois numéro 1 mondial, cinq bagues pour célébrer l’histoire. »
+   0/10 ✗ pas une news « Robert Downey Jr. va recevoir son étoile sur Hollywood Boulevard ! »
+   7/10 ✓ « Le Crime prépare un gros run sur décembre 🏃🏾 »
+   9/10 ✓ « Booba parle des "faux sold out" des concerts 🥶 »
+   7/10 ✗ déjà publiée « 🚨LE CRIME annonce la sortie de son NOUVEL ALBUM avec un casting XXL »
+RAP FR · 7 infos retenues, meilleure : « 🚨Les sorties de la semaine et à minuit (C’est une dinguerie 😱) » (9/10)
+  photo · aucune image
+  contexte · 3 complément(s) : @RAP.MINUTE, @RAPFRACTUSOFFICIEL, @SPOTIFYFRANCE
+  visuels · deezer « Le Crime » → 4 image(s)
+  vidéo · recherche X « Le Crime Gims clip » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « Le Crime » (2426 likes) : 💔🇺🇦 tout le monde doit voir cela.
+
+un crime de guerre contre les civil
+  vidéo · téléchargée (25 s, 2 Mo)
+  vidéo · 25 images analysées, texte incrusté sur 19
+  couverture LE BRUIT · video@8s · haut
+  carrousel prêt : « Le Crime annonce un nouvel album avec Gims » (4 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (5.3 s)
+  vidéo · 14 images analysées, texte incrusté sur 13
+  vidéo · temps forts : 7 passages (2s, 4s, 6s, 8s, 18s, 20s, 22s) sur 25 s
+  reel LE BRUIT · 12.7 s · 3 plans · vidéo de la source en fond (cadre, 12.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgfvUY8GDB1/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgfvWWrzHeT/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 4 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 7 s
