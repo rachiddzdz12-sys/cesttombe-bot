@@ -1,1 +1,71 @@
-Pas de post : dernier post il y a 118 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (20 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 9 infos
+Web · IGN FRANCE → 9 infos
+Web · JEUXVIDEO.COM → 12 infos
+Web · INSIDER GAMING → 4 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 1 tweets lus, 1 gardés (ce mois : 321 / 10000)
+X · @RockstarIntel → 10 tweets lus, 9 gardés (ce mois : 331 / 10000)
+261 infos fraîches et jamais traitées (sur 462 lues)
+   4/10 ✗ déjà publiée « A Thanksgiving ad has popped up in GTA VI, could this mean more season »
+   5/10 ✗ déjà publiée « GTA VI Players Discover a Hidden Mystery Across Leonida!  »
+   7/10 ✓ « « On ne peut pas faire plus fou » : pourquoi GTA 6 raconte une histoir »
+   8/10 ✓ « GTA 6 devait avoir trois héros : le déclic pour Jason et Lucia »
+   6/10 ✓ « GTA 6's Critical Acclaim Is Now Official »
+   8/10 ✓ « Pourquoi tant de joueurs détestent Lucia dans GTA 6 ? De la politique  »
+   0/10 ✗ pas une news « Where to sell jewellery in GTA 6 explained »
+   0/10 ✗ pas une news « Moufette tachetée GTA 6 : Où trouver cet animal à chasser ? »
+   0/10 ✗ pas une news « GTA 6 : concours exclusif sur Reddit – comment participer et ce que vo »
+   5/10 ✗ trop faible (mini 6) « GTA 6 Players Want More Things to Spend Money on, but What They Really »
+   6/10 ✓ « GTA 6 sur PC : Take-Two est face à un gros problème »
+   4/10 ✗ trop faible (mini 6) « How Grand Theft Auto VI Is Better Than a Steel Factory »
+   0/10 ✗ pas une news « These are the best gifts for Grand Theft Auto fans »
+   0/10 ✗ pas une news « My hissy-fit-free GTA VI night has a lesson for drag-queen-hunting Ohi »
+   6/10 ✓ « GTA 6 tourne désormais sur Mac, mais ne vous attendez pas à un miracle »
+   4/10 ✗ déjà publiée « GTA 6 : la pub Thanksgiving sur WKTT relance les événements de Noël »
+   7/10 ✓ « Chez Rockstar, la crainte liée aux primes pour la sortie de GTA 6 a jo »
+   7/10 ✗ déjà publiée « Chez Rockstar, la crainte liée aux primes pour la sortie de GTA 6 a jo »
+   0/10 ✗ pas une news « GTA 6: Exclusive Reddit giveaway – how to enter and what you can win »
+   8/10 ✓ « GTA VI’s Cut Third Protagonist Uncovered in Leaked Files »
+   5/10 ✗ trop faible (mini 9) « Nintendo se justifie très vaguement sur l’utilisation d’une game-key c »
+   6/10 ✗ trop faible (mini 9) « Gaming > Actualité > The Game Awards 2026 : tous les nommés, catégorie »
+   7/10 ✗ trop faible (mini 9) « Dan Clancy démissionne de son poste de PDG de Twitch, aucun remplaçant »
+   5/10 ✗ trop faible (mini 9) « Xbox annonce tout un tas de mesures pour faciliter la vie des studios  »
+   0/10 ✗ pas une news « Daily Trojan A&E staff picks 2026 Game Awards »
+GAMING · 8 infos retenues, meilleure : « GTA VI’s Cut Third Protagonist Uncovered in Leaked Files » (8/10)
+  article · rockstarintel.com
+  article · 3088 caractères lus
+  photo · 1 image(s) : 2560x1440
+  contexte · 1 complément(s) : ROCKSTAR INTEL
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · trouvée sur X « GTA 6 leaked build files » (606 likes) : f*ck it. one guy with claude ai just booted gta 6 on a 13-year old ps4
+  vidéo · téléchargée (24 s, 4 Mo)
+  vidéo · 24 images analysées, texte incrusté sur 10
+  couverture · video@4s · zoom 1.0 · propre
+  carrousel prêt : « Un troisième protagoniste coupé découvert dans GTA VI » (4 slides)
+  voix · ⚠️ refaite, texte différent (65%) : « Tu savais qu'un troisième héros a été coupé de GTA VI. Les fichiers du jeu contiennent des textures pour un modèle nommé Player 3. T'aurais voulu trois personna »
+  voix · contrôle OK (97%, essai 2, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (9.6 s)
+  vidéo · 14 images analysées, texte incrusté sur 5
+  vidéo · temps forts : 7 passages (4s, 7s, 9s, 12s, 14s, 18s, 20s) sur 24 s
+  reel · 11.3 s · 7 plans dont 7 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dge7Vz1DI3H/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dge7XfUzgTx/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 10 s
