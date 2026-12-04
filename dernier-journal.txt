@@ -1,1 +1,69 @@
-Pas de post : dernier post il y a 59 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (20 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 6 infos
+Web · IGN FRANCE → 9 infos
+Web · JEUXVIDEO.COM → 7 infos
+Web · INSIDER GAMING → 3 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 4 tweets lus, 3 gardés (ce mois : 490 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 500 / 10000)
+261 infos fraîches et jamais traitées (sur 454 lues)
+   6/10 ✓ « GTA VI Devs "Spooked" By Rockstar As They Reveal Reasons Behind Failed »
+   7/10 ✓ « Physical GTA VI Paper Map Is Now Available From Rockstar As A Free Gif »
+   7/10 ✓ « Rockstar Is Giving Away GTA VI Gift Boxes To Fans! »
+   9/10 ✓ « GTA VI PC Port Mentioned by Take-Two In Legal Filing »
+   6/10 ✗ déjà publiée « GTA VI Devs "Spooked" By Rockstar As They Reveal Reasons Behind Failed »
+   8/10 ✗ déjà publiée « GTA VI’s Cut Third Protagonist Uncovered in Leaked Files!  »
+   7/10 ✓ « NEW GTA Online Event Week is LIVE! »
+   2/10 ✗ pas une news « How to Get Vapid Red Hot Hustler in GTA 6 »
+   2/10 ✗ pas une news « GTA 6 – Comment avoir la Jeep de Jurassic Park avec une belle envelopp »
+   5/10 ✗ trop faible (mini 6) « Il se fracture la colonne vertébrale en jouant à «GTA 6» »
+   7/10 ✓ « GTA 6’s Music Will Take Center Stage At The Game Awards »
+   4/10 ✗ trop faible (mini 6) « Agenda - GeForce Now : Rayman Legends Retold et Dawn of War IV lancent »
+   6/10 ✓ « Forget the Heists: GTA 6 Is Secretly the Best Birdwatching Game Ever M »
+   5/10 ✗ trop faible (mini 6) « ACS completes Grand Theft Auto VI mission »
+   2/10 ✗ pas une news « GTA 6 Robbery Opportunity Safe Codes and Locations »
+   7/10 ✓ « Rockstar wanted GTA 6 "to be funny," but had to work out "how to find  »
+   7/10 ✗ déjà publiée « GTA 6 music licensing costs: Rockstar reportedly spent over $16 millio »
+   9/10 ✓ « GTA 6 sur PC : l’éditeur du jeu vend la mèche par accident en traquant »
+   7/10 ✓ « GTA 6 : un moddeur révèle un quartier caché de la ville – les fans esp »
+   8/10 ✓ « Rob Nelson de Rockstar explique pourquoi le système d'argent de GTA 6  »
+   3/10 ✗ trop faible (mini 9) « Genshin Impact : Tout ce qu’il faut savoir sur la version 7.3 du jeu ( »
+   6/10 ✗ trop faible (mini 9) « Divinity nous donnera tellement de choix que Baldur’s Gate 3 apparaitr »
+   4/10 ✗ trop faible (mini 9) « Petit Planet, le dernier jeu de HoYoverse, est désormais disponible et »
+GAMING · 11 infos retenues, meilleure : « GTA VI PC Port Mentioned by Take-Two In Legal Filing » (9/10)
+  photo · échec : image trop petite (48x48)
+  photo · 1 image(s) : 1200x675
+  contexte · 3 complément(s) : @ROCKSTARINTEL, ROCKSTAR INTEL
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · trouvée sur X « GTA VI PC port Take Two » (1760 likes) : the gta 6 pc port saga just went completely off the rails.
+
+everyone a
+  vidéo · téléchargée (20 s, 3 Mo)
+  vidéo · 20 images analysées, texte incrusté sur 20
+  couverture · photo1 · zoom 1.12 · propre
+  carrousel prêt : « Take-Two mentionne un portage PC de GTA VI » (4 slides)
+  voix · contrôle OK (95%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (6.7 s)
+  vidéo · 10 images analysées, texte incrusté sur 10
+  vidéo · temps forts : 5 passages (5s, 7s, 10s, 12s, 14s) sur 20 s
+  reel · 8.4 s · 5 plans dont 5 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgiCaq3DSxv/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgiCe2zBsuW/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : réponse en 6 s
