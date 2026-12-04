@@ -1,1 +1,70 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (20 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 11 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 7 infos
+Web · IGN FRANCE → 6 infos
+Web · JEUXVIDEO.COM → 11 infos
+Web · INSIDER GAMING → 1 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 3 tweets lus, 3 gardés (ce mois : 431 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 441 / 10000)
+250 infos fraîches et jamais traitées (sur 455 lues)
+   9/10 ✓ « Grand Theft Auto VI has advanced to Round 2 of The Game Awards Players »
+   8/10 ✓ « GTA VI Becomes 2026's Best-Selling Physical Game In Just 1 Week! »
+   7/10 ✓ « GTA VI Devs "Spooked" By Rockstar As They Reveal Reasons Behind Failed »
+   8/10 ✗ déjà publiée « GTA VI’s Cut Third Protagonist Uncovered in Leaked Files!  »
+   6/10 ✓ « NEW GTA Online Event Week is LIVE! »
+   7/10 ✗ déjà publiée « GTA VI Brings Back Vice City's Top Fun With a New Trophy Challenge!  »
+   8/10 ✓ « Rockstar reveals popular GTA 6 storyline was almost cut before launch »
+   3/10 ✗ pas une news « Niko Bellic dans GTA 6 : où trouver le héros de GTA 4 dans le jeu ? »
+   8/10 ✓ « Il joue treize heures à GTA 6 et finit aux urgences avec une colonne b »
+   2/10 ✗ pas une news « When to sell Audacity coin in GTA 6 »
+   5/10 ✗ trop faible (mini 6) « Jeu vidéo : GTA VI braque la BnF... et les droits des consommateurs ? »
+   7/10 ✓ « Justice enflamme Paris avec un DJ set exceptionnel pour célébrer le su »
+   5/10 ✗ trop faible (mini 6) « GTA VI social engagement: LOUD leads with 555,700 »
+   4/10 ✗ trop faible (mini 6) « Grand Theft Auto VI Captures the South Better than Any Artwork I’ve Se »
+   5/10 ✗ trop faible (mini 6) « How women are making 'GTA 6' their own »
+   9/10 ✓ « GTA 6 fait chuter Pornhub : les recherches sur Lucia explosent »
+   2/10 ✗ pas une news « GTA 6: How to Start the Secret Corrupt Cop Mission in Capri »
+   4/10 ✗ pas une news « GTA 6: The 54 best Easter eggs and secrets found so far in Leonida »
+   7/10 ✓ « “J’aimerais un geste de leur part”: un Français découvre que le héros  »
+   6/10 ✓ « La carte graphique GeForce RTX 5090 a rendu GTA 6 en temps réel grâce  »
+   3/10 ✗ pas une news « Apomo District, Inari: The Seven Daughters, North Shore… Voici les 6 j »
+   7/10 ✗ trop faible (mini 9) « 10 Best Video Games of 2026: G.T.A. 6 and More »
+   6/10 ✗ trop faible (mini 9) « Dispatch : La saison 2 est officialisée et reprendra vos choix effectu »
+   8/10 ✗ trop faible (mini 9) « Activision rachète le studio Methodical Games pour lui confier le proc »
+GAMING · 10 infos retenues, meilleure : « Grand Theft Auto VI has advanced to Round 2 of The Game Awards Players' Voice aw » (9/10)
+  photo · échec : image trop petite (48x48)
+  photo · 2 image(s) : 1200x675, 1200x675
+  contexte · 3 complément(s) : @ROCKSTARGAMES, ACTUGAMING
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · trouvée sur X « Grand Theft Auto VI Game Awards » (8094 likes) : really don’t mind at all if grand theft auto vi sweeps at the game awa
+  vidéo · téléchargée (31 s, 5 Mo)
+  vidéo · 31 images analysées, texte incrusté sur 31
+  couverture · photo1 · zoom 1.12 · propre
+  carrousel prêt : « Grand Theft Auto VI avance au tour 2 des Game Awards » (4 slides)
+  voix · ⚠️ refaite, texte différent (64%) : « Grand Theft Auto 6 avance autour de The Game Awards. Les votes pour cette étape sont ouvert jusqu'au 6 décembre. T'as voté pour cette compétition ? Grand Theft  »
+  voix · ⚠️ refaite, texte différent (65%) : « Grand Theft Auto 6 avance autour de des Game Awards. Les votes pour cette étape sont ouvert jusqu'au 6 décembre. T'as voté pour cette compétition ? Grand Theft  »
+  voix · contrôle OK (98%, essai 3, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (6.5 s)
+  vidéo · 10 images analysées, texte incrusté sur 10
+  vidéo · temps forts : 5 passages (6s, 10s, 14s, 19s, 21s) sur 31 s
+  reel · 8.1 s · 5 plans dont 5 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DghgAlVmvcP/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DghgC6qqQYq/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 10 s · gemini-flash-lite-latest : réponse en 9 s
