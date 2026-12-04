@@ -1,1 +1,55 @@
-Pas de post : dernier post il y a 179 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (16 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → 10 tweets lus, 1 gardés (ce mois : 322 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 7 gardés (ce mois : 332 / 9000)
+X · @Rapunchline → 1 tweets lus, 1 gardés (ce mois : 333 / 9000)
+X · @SpotifyFrance → 10 tweets lus, 10 gardés (ce mois : 343 / 9000)
+21 infos fraîches et jamais traitées (sur 55 lues)
+   4/10 ✗ trop faible (mini 6) « 🚨HIMRA x MAUVAIS DJO  »
+   0/10 ✗ pas une news « 🚨 ALERTE !  »
+   0/10 ✗ pas une news « 🚨 MAIS DOOMSDAY N’EST MÊME PAS ENCORE SORTI !?  »
+   7/10 ✓ « 🚨 WHAT THE FUCK !?  »
+   5/10 ✗ trop faible (mini 6) « 🚨 INO CASABLANCA S'EXPRIME SUR L'ALBUM DE LAYLOW »
+   0/10 ✗ pas une news « Le début d’un chapitre ✨ Gagnante de la Star Ac 2026, @amberjadah prés »
+   0/10 ✗ pas une news « T’as pas encore partagé ton Wrapped ? Voici 4 bonnes raisons de le fai »
+   0/10 ✗ pas une news « Vous écoutez qui en premier cette semaine ? ➡️ https://t.co/TX3a9FoNVn »
+   8/10 ✓ « Ce qu’il va se passer de cool en décembre ⬇️ »
+   2/10 ✗ pas une news « Trois soirées, trois lauréats, un même lieu : le Studio III. »
+   5/10 ✗ trop faible (mini 6) « Bon anniversaire à Tiakola qui fête ses 27 ans 🎂 »
+   4/10 ✗ trop faible (mini 6) « 🤝🏾 Gazo, Sherko et Tiakola ont débloqué un nouveau niveau de check. 😭  »
+   0/10 ✗ pas une news « 🏀 Timothée Chalamet a choisi son MVP »
+   7/10 ✓ « Les actualités de la semaine 🗞️ »
+   6/10 ✓ « Booba réagit au pet de Squeezie sur SDM 😂 »
+   9/10 ✓ « 🎮 Drake s’apprête à transformer Fortnite en scène de concert.  »
+   4/10 ✗ déjà publiée « 🚨HIMRA x MAUVAIS DJO  »
+  10/10 ✓ « Après cinq ans d’absence, Laylow est de retour avec son nouveau projet »
+   7/10 ✓ « Laylow performe un extrait inédit de son nouvel album reprenant Oasis  »
+   8/10 ✓ « 🚨Les sorties de la semaine et à minuit (C’est une dinguerie 😱) »
+   6/10 ✓ « “Jefe” de Ninho fête ses 5 ans aujourd’hui 🎂 »
+RAP FR · 9 infos retenues, meilleure : « Après cinq ans d’absence, Laylow est de retour avec son nouveau projet "Intense" » (10/10)
+  photo · 1 image(s) : 720x1280
+  contexte · 2 complément(s) : @FRENCHRAPUS, Deezer (officiel)
+  visuels · deezer « Laylow » → 6 image(s)
+  vidéo · trouvée sur X « Laylow Intense live Twitch » (835 likes) : 🚨 alerte
+
+laylow annonce un live twitch quelques heures avant son nouv
+  vidéo · téléchargée (36 s, 1 Mo)
+  vidéo · 35 images analysées, texte incrusté sur 15
+  couverture LE BRUIT · video@0s · haut
+  carrousel prêt : « Laylow est de retour avec son nouvel album Intense » (5 slides)
+  voix · ⚠️ refaite, mots en trop (125%) : « Synthétise la nouvelle album de Lelo. Lelo est de retour après 50 absences. Il dévoile son nouvel album, intense, de 18 titres présentés en live Twitch. Tu vas  »
+  voix · contrôle OK (98%, essai 2, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.4 s)
+  vidéo · 14 images analysées, texte incrusté sur 8
+  vidéo · temps forts : 7 passages (4s, 9s, 16s, 22s, 28s, 31s, 33s) sur 36 s
+  reel LE BRUIT · 12.7 s · 5 plans · vidéo de la source en fond (cadre, 12.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dgh4aAJjnkw/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dgh4cRchnBg/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : réponse en 2 s · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3-flash-preview : surchargé (HTTP 503) · gemini-3-flash-preview : surchargé (HTTP 503) · gemini-3.1-flash-lite : surchargé (HTTP 503) · gemini-3.1-flash-lite : réponse en 7 s
