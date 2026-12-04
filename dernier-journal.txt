@@ -6,7 +6,7 @@ Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 100 infos
+Web · GOOGLE NEWS → HTTP 429
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -15,55 +15,55 @@ Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 6 infos
-Web · IGN FRANCE → 9 infos
-Web · JEUXVIDEO.COM → 7 infos
-Web · INSIDER GAMING → 3 infos
+Web · IGN FRANCE → 10 infos
+Web · JEUXVIDEO.COM → 9 infos
+Web · INSIDER GAMING → 4 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 4 tweets lus, 3 gardés (ce mois : 490 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 500 / 10000)
-261 infos fraîches et jamais traitées (sur 454 lues)
+X · @RockstarGames → 5 tweets lus, 3 gardés (ce mois : 513 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 523 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 7 gardés (ce mois : 531 / 10000)
+186 infos fraîches et jamais traitées (sur 365 lues)
+   3/10 ✗ pas une news « GTA VI Panini Trading Cards Now Available to Pre-Order, Price &amp; Re »
+   8/10 ✗ déjà publiée « GTA VI PC Port Mentioned by Take-Two In Legal Filing  »
+   7/10 ✗ pas une news « GTA Online Holiday Calendar Announced With Free Items And More!  »
+   8/10 ✗ déjà publiée « GTA VI Becomes 2026's Best-Selling Physical Game In Just 1 Week!  »
    6/10 ✓ « GTA VI Devs "Spooked" By Rockstar As They Reveal Reasons Behind Failed »
-   7/10 ✓ « Physical GTA VI Paper Map Is Now Available From Rockstar As A Free Gif »
-   7/10 ✓ « Rockstar Is Giving Away GTA VI Gift Boxes To Fans! »
-   9/10 ✓ « GTA VI PC Port Mentioned by Take-Two In Legal Filing »
+   4/10 ✗ pas une news « Physical GTA VI Paper Map Is Now Available From Rockstar As A Free Gif »
+   5/10 ✗ pas une news « Rockstar Is Giving Away GTA VI Gift Boxes To Fans! »
    6/10 ✗ déjà publiée « GTA VI Devs "Spooked" By Rockstar As They Reveal Reasons Behind Failed »
-   8/10 ✗ déjà publiée « GTA VI’s Cut Third Protagonist Uncovered in Leaked Files!  »
-   7/10 ✓ « NEW GTA Online Event Week is LIVE! »
-   2/10 ✗ pas une news « How to Get Vapid Red Hot Hustler in GTA 6 »
-   2/10 ✗ pas une news « GTA 6 – Comment avoir la Jeep de Jurassic Park avec une belle envelopp »
-   5/10 ✗ trop faible (mini 6) « Il se fracture la colonne vertébrale en jouant à «GTA 6» »
-   7/10 ✓ « GTA 6’s Music Will Take Center Stage At The Game Awards »
-   4/10 ✗ trop faible (mini 6) « Agenda - GeForce Now : Rayman Legends Retold et Dawn of War IV lancent »
-   6/10 ✓ « Forget the Heists: GTA 6 Is Secretly the Best Birdwatching Game Ever M »
-   5/10 ✗ trop faible (mini 6) « ACS completes Grand Theft Auto VI mission »
-   2/10 ✗ pas une news « GTA 6 Robbery Opportunity Safe Codes and Locations »
-   7/10 ✓ « Rockstar wanted GTA 6 "to be funny," but had to work out "how to find  »
-   7/10 ✗ déjà publiée « GTA 6 music licensing costs: Rockstar reportedly spent over $16 millio »
-   9/10 ✓ « GTA 6 sur PC : l’éditeur du jeu vend la mèche par accident en traquant »
-   7/10 ✓ « GTA 6 : un moddeur révèle un quartier caché de la ville – les fans esp »
-   8/10 ✓ « Rob Nelson de Rockstar explique pourquoi le système d'argent de GTA 6  »
-   3/10 ✗ trop faible (mini 9) « Genshin Impact : Tout ce qu’il faut savoir sur la version 7.3 du jeu ( »
-   6/10 ✗ trop faible (mini 9) « Divinity nous donnera tellement de choix que Baldur’s Gate 3 apparaitr »
-   4/10 ✗ trop faible (mini 9) « Petit Planet, le dernier jeu de HoYoverse, est désormais disponible et »
-GAMING · 11 infos retenues, meilleure : « GTA VI PC Port Mentioned by Take-Two In Legal Filing » (9/10)
+   2/10 ✗ pas une news « E se GTA 6 fosse dublado no Brasil? 🤩🇧🇷 https://t.co/McUudDNdj1 »
+   3/10 ✗ pas une news « NickEh30 is BACK to his family-friendly Fortnite streams after his wil »
+   6/10 ✓ « Loaded up the Street Trash III minigame map that Jason and Cal play in »
+   7/10 ✓ « GTA VI entre à la Bibliothèque nationale de France : le jeu vidéo gagn »
+   4/10 ✗ pas une news « How to tell which GTA 6 buildings you can enter for hidden loot and mo »
+   4/10 ✗ pas une news « GTA 6 - comment débloquer l'événement secret Scarface et obtenir la ch »
+   5/10 ✗ trop faible (mini 6) « La fièvre GTA 6 envahit Paris, Luis Enrique en minimise les risques :  »
+   3/10 ✗ pas une news « All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Loca »
+   8/10 ✗ déjà publiée « GTA VI : au top des ventes de jeux vidéo, la bande originale est aussi »
+   3/10 ✗ pas une news « Justice au Mia Mao : on était à la soirée GTA VI »
+   0/10 ✗ pas une news « Soluce Chapitre 5 GTA 6 : Liste des missions, comment les finir ? »
+   8/10 ✗ déjà publiée « Oups, la sortie de GTA 6 sur PC évoquée par Take-Two de façon inattend »
+   4/10 ✗ trop faible (mini 9) « Marvel’s Wolverine se met à jour avec de nouveaux défis et un mode de  »
+   4/10 ✗ trop faible (mini 9) « MOUSE: P.I. For Hire s’offre un préquel sous la forme d’un DLC qui sor »
+   5/10 ✗ trop faible (mini 9) « Level-5 vous interdit de poster des images ou des guides concernant un »
+GAMING · 3 infos retenues, meilleure : « GTA VI Devs "Spooked" By Rockstar As They Reveal Reasons Behind Failed Union Vot » (6/10)
   photo · échec : image trop petite (48x48)
   photo · 1 image(s) : 1200x675
-  contexte · 3 complément(s) : @ROCKSTARINTEL, ROCKSTAR INTEL
+  contexte · 3 complément(s) : @ROCKSTARINTEL
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « GTA VI PC port Take Two » (1760 likes) : the gta 6 pc port saga just went completely off the rails.
-
-everyone a
-  vidéo · téléchargée (20 s, 3 Mo)
-  vidéo · 20 images analysées, texte incrusté sur 20
-  couverture · photo1 · zoom 1.12 · propre
-  carrousel prêt : « Take-Two mentionne un portage PC de GTA VI » (4 slides)
-  voix · contrôle OK (95%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (6.7 s)
-  vidéo · 10 images analysées, texte incrusté sur 10
-  vidéo · temps forts : 5 passages (5s, 7s, 10s, 12s, 14s) sur 20 s
-  reel · 8.4 s · 5 plans dont 5 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgiCaq3DSxv/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgiCe2zBsuW/
+  vidéo · trouvée sur X « Rockstar Games office New York GTA 6 » (16452 likes) : rockstar may be planning a liberty city dlc for gta 6, as a modder man
+  vidéo · téléchargée (115 s, 32 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 15
+  couverture · video@1s · zoom 1.12 · propre
+  carrousel prêt : « Les développeurs de GTA 6 effrayés par Rockstar Games » (4 slides)
+  voix · ⚠️ refaite, texte différent (66%) : « Les développeurs de GTA VI ont peur de Rockstar Games. Après l'échec d'un vote syndical, ils dénoncent une ambiance tendue. Tu penses que ça va impacter le jeu  »
+  voix · contrôle OK (99%, essai 2, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (7.4 s)
+  vidéo · 12 images analysées, texte incrusté sur 1
+  vidéo · temps forts : 6 passages (20s, 52s, 60s, 79s, 82s, 86s) sur 115 s
+  reel · 9.1 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgiTw9PDj7n/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgiTzdhi28U/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : réponse en 6 s
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s · texte sans accents ou sans apostrophes : réécriture demandée · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-3-flash-preview : réponse en 22 s

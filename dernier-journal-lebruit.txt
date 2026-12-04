@@ -1,1 +1,55 @@
-Pas de post : dernier post il y a 89 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (16 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → 10 tweets lus, 2 gardés (ce mois : 361 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 4 gardés (ce mois : 371 / 9000)
+X · @Rapunchline → 1 tweets lus, 1 gardés (ce mois : 372 / 9000)
+X · @SpotifyFrance → 10 tweets lus, 10 gardés (ce mois : 382 / 9000)
+22 infos fraîches et jamais traitées (sur 53 lues)
+  10/10 ✓ « 🚨NINHO a SOLD OUT 2 de ses 4 CONCERTS au STADE DE FRANCE en seulement  »
+   0/10 ✗ pas une news « 🇨🇳 ÉNORME SCANDALE EN CHINE !  »
+   0/10 ✗ pas une news « 🚨 EXCELLENTE NOUVELLE POUR LES JOUEURS PC !  »
+   0/10 ✗ pas une news « 🚨 SURRÉALISTE !  »
+   2/10 ✗ pas une news « Ces potes compétitifs pour avoir des goûts niche au moment de la Wrapp »
+   7/10 ✓ « Les albums les plus écoutés de la semaine sur Spotify 📈 »
+   7/10 ✓ « Les morceaux les plus écoutés de la semaine sur Spotify 📈 »
+   0/10 ✗ pas une news « Après avoir été au château de la @StarAcademyTF1, Adèle Castillon nous »
+   8/10 ✓ « Ce qu’il va se passer de cool en décembre ⬇️ »
+   8/10 ✓ « La programmation de Dour s’annonce folle 😯 »
+   5/10 ✗ trop faible (mini 6) « Après un show mémorable à l’Adidas Arena, Kehlani a terminé en beauté  »
+   9/10 ✗ déjà publiée « 🚨Quels sont les RAPPEURS FR qui ont obtenu le plus de CERTIFICATIONS e »
+   0/10 ✗ pas une news « Gagne une FIGURINE d’un rappeur au choix confectionnée par LILO STUDIO »
+   7/10 ✓ « Sur “Pietro”, Jul pose le micro et parle à cœur ouvert 🎙️ »
+   6/10 ✓ « Mous-K x SDM, le featuring est bouillant 🌪️ »
+   0/10 ✗ pas une news « Et si les footeux avaient enfin leur mot à dire dans les décisions qui »
+   4/10 ✗ trop faible (mini 6) « “Nero Nemesis” de Booba fête ses 11 ans aujourd’hui 🎂 »
+   3/10 ✗ pas une news « Les actualités de la semaine 🗞️ »
+   6/10 ✓ « Booba réagit au pet de Squeezie sur SDM 😂 »
+   8/10 ✓ « 🎮 Drake s’apprête à transformer Fortnite en scène de concert.  »
+   5/10 ✗ trop faible (mini 6) « 🚨HIMRA x MAUVAIS DJO  »
+   8/10 ✓ « Laylow performe un extrait inédit de son nouvel album reprenant Oasis  »
+RAP FR · 10 infos retenues, meilleure : « 🚨NINHO a SOLD OUT 2 de ses 4 CONCERTS au STADE DE FRANCE en seulement 3H 😱 » (10/10)
+  photo · 1 image(s) : 664x851
+  contexte · 1 complément(s) : @RAPFRACTUSOFFICIEL
+  visuels · deezer « Ninho » → 4 image(s)
+  vidéo · trouvée sur X « Ninho Stade de France » (247 likes) : 🚨 incroyable !! 🤯
+
+ninho annonce 4 nouveaux concerts au stade de franc
+  vidéo · téléchargée (51 s, 6 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 8
+  couverture LE BRUIT · photo1 · plein
+  carrousel prêt : « Ninho vend 160.000 places pour le Stade de France en 3h » (5 slides)
+  voix · contrôle OK (100%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (7.1 s)
+  vidéo · 14 images analysées, texte incrusté sur 5
+  vidéo · temps forts : 7 passages (2s, 4s, 30s, 32s, 34s, 36s, 38s) sur 51 s
+  reel LE BRUIT · 12.7 s · 4 plans · vidéo de la source en fond (cadre, 12.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgiUUKeDjjO/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgiUWULRvuj/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 3 s
