@@ -1,1 +1,68 @@
-Pas de post : dernier post il y a 58 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 7 infos
+Web · IGN FRANCE → 8 infos
+Web · JEUXVIDEO.COM → 13 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 5 tweets lus, 3 gardés (ce mois : 640 / 10000)
+X · @RockstarIntel → 0 tweets lus, 0 gardés (ce mois : 640 / 10000)
+178 infos fraîches et jamais traitées (sur 451 lues)
+   6/10 ✓ « GTA 6 sur PC : Darner bondit de 30 % et atteint 40 FPS sur RTX 5080 »
+   4/10 ✗ pas une news « Another 99 Incredible Details in GTA 6 »
+   3/10 ✗ pas une news « GTA 6's Biggest Story Spoiler Was Hiding in Plain Sight For Months »
+   5/10 ✗ trop faible (mini 6) « DLSS 5 already works on GTA 6 »
+   7/10 ✓ « Grand Theft Auto 6's Biggest Open World Upgrade + What It Means For GT »
+   4/10 ✗ pas une news « You Have A Secret Private Jet And Speedboat In ‘GTA 6’ »
+   8/10 ✓ « Emmy-winning GTA 6 actor Stephen Root says he recorded 15,000 voice li »
+   2/10 ✗ pas une news « Endgame GTA 6 : Que faire après la fin ? »
+   3/10 ✗ pas une news « I Just Wanted to Play With GTA 6's Photo Mode. Instead, I Got Tased, G »
+   6/10 ✓ « GTA 6's Cut Mechanic Has Been Restored »
+   2/10 ✗ pas une news « GTA 6 sur PS5 ou Xbox Series à 60 images par seconde ? C’est possible  »
+   4/10 ✗ pas une news « How To Break Up Lucia And Jason In ‘GTA 6’ For A Totally Different Gam »
+   6/10 ✓ « GTA 6 Easter Egg has Satanic Human Sacrifice Ritual; Pastor Responds »
+   3/10 ✗ pas une news « GTA 6 is a billion-dollar blockbuster, but its best ideas come from in »
+   5/10 ✗ trop faible (mini 6) « GTA 6 Refunded by Twitch Streamer Over Game’s Mature Content »
+   9/10 ✓ « Ted Lasso Star Jason Sudeikis Has A Secret Role In GTA 6 »
+   5/10 ✗ trop faible (mini 6) « These ‘GTA 6 Online’ Leaks Can’t Be Trusted But Do Raise A Key Questio »
+   8/10 ✗ déjà publiée « Stephen Root, l'acteur de GTA 6, a enregistré 15 000 répliques pour le »
+   3/10 ✗ trop faible (mini 6) « Cal Thomas: Grand Theft Auto VI: Poison for the Mind and Soul »
+   3/10 ✗ déjà publiée « Cal Thomas: Grand Theft Auto VI: Poison for the Mind and Soul »
+GAMING · 6 infos retenues, meilleure : « Ted Lasso Star Jason Sudeikis Has A Secret Role In GTA 6 » (9/10)
+  article · tvline.com
+  article · 2704 caractères lus
+  photo · 1 image(s) : 1600x898
+  visuels · commons_personne « Jason Sudeikis » → 4 image(s)
+  vidéo · recherche X « Jason Sudeikis GTA 6 Richard Bastion » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Jason Sudeikis » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « GTA 6 gameplay » (2537 likes) : jason and lucia rocking their 2022 leak outfits in gta 6.
+
+crazy how l
+  vidéo · téléchargée (28 s, 6 Mo)
+  vidéo · 28 images analysées, texte incrusté sur 21
+  couverture · video@4s · zoom 1.12 · propre
+  carrousel prêt : « Jason Sudeikis incarne Richard Bastion dans GTA 6 » (5 slides)
+  voix · contrôle OK (95%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (9.3 s)
+  vidéo · 12 images analysées, texte incrusté sur 10
+  vidéo · temps forts : 6 passages (2s, 5s, 7s, 9s, 12s, 22s) sur 28 s
+  reel · 10.9 s · 7 plans dont 7 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgklsVsjIDE/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgkluSoAY_-/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s · texte sans accents ou sans apostrophes : réécriture demandée · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-3-flash-preview : réponse en 13 s
