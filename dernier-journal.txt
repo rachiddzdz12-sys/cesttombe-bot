@@ -1,1 +1,68 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 7 infos
+Web · IGN FRANCE → 8 infos
+Web · JEUXVIDEO.COM → 12 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 5 tweets lus, 3 gardés (ce mois : 591 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 601 / 10000)
+197 infos fraîches et jamais traitées (sur 460 lues)
+   8/10 ✗ déjà publiée « GTA VI PC Port Mentioned by Take-Two In Legal Filing  »
+   9/10 ✗ déjà publiée « GTA VI Becomes 2026's Best-Selling Physical Game In Just 1 Week!  »
+   7/10 ✓ « GTA 6 : Rockstar prépare déjà la suite ? »
+   8/10 ✗ déjà publiée « Take-Two DMCA notice hints GTA 6 PC release is coming »
+   2/10 ✗ pas une news « GTA 6 character customisation: Clothes, hair, tattoos and body explain »
+   8/10 ✓ « Le menu caché de GTA 6 permet de jouer avec Sam Houser, patron de Rock »
+   8/10 ✗ déjà publiée « Le menu caché de GTA 6 permet de jouer avec Sam Houser, patron de Rock »
+   7/10 ✗ déjà publiée « Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’ »
+   8/10 ✗ déjà publiée « GTA 6 sur PC : la phrase de Take-Two qui change tout, mais ne donne au »
+   1/10 ✗ pas une news « GTA 6 Chapter 5: All endings explained and what to do beforehand »
+   3/10 ✗ pas une news « GTA 6 : pourquoi vos codes de triche ne marchent pas (et comment les d »
+   8/10 ✓ « GTA 6 Online sortira en mai 2027 et sera vendu séparément au prix de 4 »
+   8/10 ✗ déjà publiée « GTA 6 Online will be released in May 2027 and will be sold separately  »
+   2/10 ✗ pas une news « GTA 6 : vous pouvez acheter la carte officielle de Leonida pour 12 €,  »
+   3/10 ✗ pas une news « GTA 6 : utiliser son smartphone au volant est probablement l'une des a »
+   7/10 ✓ « L'acteur de Brian dans GTA 6 a enregistré 15000 lignes de dialogues ri »
+   7/10 ✗ déjà publiée « L'acteur de Brian dans GTA 6 a enregistré 15000 lignes de dialogues ri »
+   7/10 ✓ « GTA 6 : une carte cachée rappelle Liberty City et intrigue les joueurs »
+   7/10 ✓ « Une fonctionnalité exclusive de tuning automobile a été repérée dans G »
+   7/10 ✗ déjà publiée « An exclusive car tuning feature has been spotted in Grand Theft Auto V »
+GAMING · 6 infos retenues, meilleure : « Le menu caché de GTA 6 permet de jouer avec Sam Houser, patron de Rockstar, ou m » (8/10)
+  article · gamekult.com
+  article · 3258 caractères lus
+  photo · 1 image(s) : 1920x1029
+  contexte · 3 complément(s) : GAMEKULT, GAMESRADAR
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · trouvée sur X « GTA 6 Sam Houser Red Hulk cheat menu » (823 likes) : did you know you can find gta 6's red hulk again after he flies off.
+
+
+  vidéo · téléchargée (42 s, 6 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 38
+  couverture · photo1 · zoom 1.8 · propre
+  carrousel prêt : « Un menu caché de GTA 6 permet d'incarner Sam Houser » (4 slides)
+  voix · ⚠️ refaite, texte différent (66%) : « Tu peux incarner le patron de Rockstar dans GTA VI. Un menu caché permet de jouer avec Sam Houser et même Red Hulk. Tu aimerais tester ce menu secret ? Tu peux  »
+  voix · contrôle OK (98%, essai 2, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (7.7 s)
+  vidéo · 12 images analysées, texte incrusté sur 12
+  vidéo · temps forts : 6 passages (4s, 6s, 9s, 12s, 22s, 34s) sur 42 s
+  reel · 9.3 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgkE685jHd6/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgkFEDotW9q/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : réponse en 7 s
