@@ -1,27 +1,5 @@
 {
  "vus": {
-  "web:google news:CBMirgFBVV95cUxNZXhoZ2JURmxmRV9VZ3hOYjN0b1B0Q29kb1RZelIwWFlFX09EakV0VWxiYW9pV0FrdHBlMnpKNnhsRk5Tdlk5dDZ2QUdiVng0T001dHBOMGFuT3VUTG5vOE9SLVRaVGxkWFdWbV9SRXE5OXBKd2VORWNfSEZtX2dKLWV1OGRGMHhPdnlVb2F1NThINU1QS21USlRLN21XR193eVpsWnlETWo5Z2t4S3c": "2026-11-21T11:01:35.416582+00:00",
-  "web:google actu:CBMiyAFBVV95cUxQTGV4RDBlRm5VRkx3R2xVN2pERWJqSDNRcU9LWjhwMEgxSEZVMGg3OENpYUhSeVEyZnk0WnZ5NGRicWtFQW9sR0xTdkZCd25QVnRraUoyR0kyeG9CdWZYaklRVlZ3OHBuZzQ0eFVOUG9FbEo4SFR1aW9Ba1hBTFR4OXJWT1h1YXZNbzhocFJFbHVqRXpRQVdJTU5DQ1ZMY1M0NURhU3hLSW1ob1V5U2xTZjBUWGJwNTlnVllzN1hBbUdnaEN0WURLMw": "2026-11-21T11:01:35.416582+00:00",
-  "web:google actu:CBMiekFVX3lxTE1SWkJUZWJhQkctdTdQNEs3d3p3bmVxUW4xcXRsaElfYzJPdVlyODJrbDFUVEtYY3BUb1RNdklSVUV3dTFSQkNacVlXNHV5Q3ZPTXNNejd6a0tFcDNqQTZ6QXZMWjZ2WXNpY3VJaWJwTjhoZEoyVEhidmdB": "2026-11-21T11:01:35.416582+00:00",
-  "web:google news:CBMihAFBVV95cUxQODZxNWluLV9HWmFpeHlZUVpId0thQU5INktoaVJaNk4ya29zOTNieWNoTTQ5ZGNjbHEyZktIaVBpYS1Kd3p2Yl9uVVctX1lZeXFWeHM3cm1iN1MtMkt0VGExNm0xd0Vlakc2NE5zSHR6d2F5R2tMdUlrRHFzZnNiOE5VRG0": "2026-11-21T11:01:35.416582+00:00",
-  "web:google news:CBMigAFBVV95cUxPX0lMdDhYSXpib1pOUWVoT0U1OEFsYzBQRjNHNDBVYkRmbk5lRTNuVlhPU2Zwa1FZTVZnQnF1NG5GQWwzckEyUjdxOGZjbXBNcnNjOWVhLUFiS3JweVJ3ZC0zT0xVR1dwcXJDSFFOZVVra016TlVGbVNRYU9RUkdvTA": "2026-11-21T11:01:35.416582+00:00",
-  "web:gamekult:https://www.gamekult.com/actualite/parce-qu-il-n-est-jamais-trop-tard-red-dead-redemption-2-s-offre-un-mod-avec-du-ray-tracing-3050873012.html": "2026-11-21T11:01:35.416582+00:00",
-  "web:google news:CBMihgFBVV95cUxOSjNVd011S2Y2UnFoWUNXTV9yUzg3aTZKR3NUeFBCQjNoMXVZSFQyOTNteG1IUlRfZlNxNFdxQXZSWHF1QURGZkY1eFdLYjVxdHNUQ0dQaUJZSjJubmNpTG1ta0NUT0wxT3Z2STlLckZ1UW1qWUY3eUEyVUc1SVNRaVVxVS13Zw": "2026-11-21T11:01:35.416582+00:00",
-  "web:google news:CBMimgFBVV95cUxOUUUwemNxLWVOZE5LQ3lGbEtxZUljdVg0UmxYWDlXNGZ4Q3cyd3pNczNxSkxrZU1oa0tVN0VZNy1CMzZlX0F0U282ekZxbjJfdjFxaDN2ZElPQm9lVkVINjh3Xy1YOXFtb3NZSC14eTdEWFJrWmxvMWQ4WmJOdmFjMThISkNONlk4UmhzU1BtVlFzS1B0UE9XRXFn": "2026-11-21T11:01:35.416582+00:00",
-  "web:google news:CBMitwFBVV95cUxPM0VvaW05TlBOeE5mMkRsNk5oWmlJclB4ZTU4RjVBc2pWQXktcTVoUDJoSXBTdWJ5eWkzaEdLZVAxd3FXRWJpeWw3WDJoRmhwNjFBSUZ3LWJQTUdKNEpCQ0J6UDB4emczU0NYckNZYjhkSzQycXVtaHpvclIwcTFJTGV3SVQxb0Rja21DeGpONjBqU1RjcmlYX3hOWGx6Z3F5VjVicWd1S1RfTGhNMnFEd29CZ1NWb0k": "2026-11-21T11:01:35.416582+00:00",
-  "web:google news:CBMiowFBVV95cUxQeFRfMDYtaER6cFVISHVTWlFnWjZrVHg0X3B6QkJTLVZkS0otdGdITTdOU0pOUEhqeUk3SVRkZE1FLUQyUDloeG5RR3ZtTVRfb3dEdUhoQ3VLOHFuazJMVUtZMFNyWWpvNTkzd1ZlSmN6UGd1ZWk0RXlVbWlmYnlUdGRIV1dVU3dBbXYzWkxITzg3dWtPR0FFWktJdW5rM3EwZjA4": "2026-11-21T12:02:01.419359+00:00",
-  "web:google news:CBMi2AFBVV95cUxQRDdqY293NktBWGVXUWFWSWNLbzlFeGhvdlBXMDdndkY2RGUxazR2ZHFhWjkyTE1JaDUzdE1tdlU0ZUlOZE5xMmRPWlRvbUZNdFZuYk41REQ1TjlkaWtMTVJHM1liSHZPajl4TTFUbEVnU0JRUmVhX3FHZnpfMUk2UWlEbnM5REpMQ1Q2UXQ0UlRMc0JmNjZkOF9iLTRlbzhDeWpEWFhScTlaZ0JiaVpyYUthZExnMnhldXF0dTNnemFpYnhoSktnZHMtdDhrSjQ0N2hrT3pqWVM": "2026-11-21T12:02:01.419359+00:00",
-  "web:gamesradar:5zgZdSuEkPZQhsnsbMoWa8": "2026-11-21T12:02:01.419359+00:00",
-  "web:gamesradar:EdaHeCHjbd5qkzwwJaduH9": "2026-11-21T12:02:01.419359+00:00",
-  "web:rockstar intel:https://rockstarintel.com/?p=44731": "2026-11-21T12:02:01.419359+00:00",
-  "web:google news:CBMiYEFVX3lxTE1pWDJORThlcHluUUdFVmFRYWhaQmc4X3Vxb0wzMmlyMlJNX201X1pFYlM2ME1uRjhya095b0diMndzSkk0STd6ZzlQUkZzTnFKQndmT2FjVlNDYkk3YnhHeA": "2026-11-21T12:02:01.419359+00:00",
-  "web:jeuxvideo.com:https://www.jeuxvideo.com/news/2115872/gta-6-comment-jouer-en-vue-a-la-premiere-personne.htm": "2026-11-21T12:02:01.419359+00:00",
-  "web:google news:CBMiggFBVV95cUxNZ2djV09jT3ZBdnhkTy1iUFprTW1hSlJLc2ZyWV9yMDNQdGtRT0o5d3pwaFF5S2V1QTNRVnlqdkc1SG9oNndzTFczZ3N3TVBqa0lfR2xzTkx3LVBCWEYwdk5SclJxbFpyQnhfamRXbzV1MUxGLUE3QmJNRVpIVU4zelp3": "2026-11-21T12:02:01.419359+00:00",
-  "web:gamesradar:AzRGnUdbw3R8vy9tLthGbe": "2026-11-21T13:01:54.518537+00:00",
-  "web:google news:CBMivgFBVV95cUxQLUdoYWlyOEpQbkdqR1I4aVlmbEoyRElXUnB0eW9hUWlSVGMxTzlPNGlHelV0LXNaLWp4WVF2Tmsxb1JwYUxhWmYzZ0t5aWc3bEpiM3NSaV9YNV9zWXlqcUhhNFRUMjFmWmN4LWJuQi1yRGNNSUd6VWxWdXE5X29tLUZtZWlxU2Z4RkZraE5FWFpUcTJ4VTlOazlnekxPZ2VKb0hJekNnQkpOdWdMT2J1anFSVEszeHhpV2prSzNR": "2026-11-21T13:01:54.518537+00:00",
-  "web:google news:CBMigAFBVV95cUxOMWZ5ZUpZanZ4V21ETEFleXBkVmNhSXJiQ3dIeWNiZVVZQlhRN1I1LTg3TjBEMEo3WDgxM2c0SHljVjROa3R2Ym9QWUllTmdJRXV4NXNUZEZPN0hVM1JhRE9iQlQ1NDFGSmxjRTVseHRvRFY1MWM3YWloS3lwSjZGbdIBgAFBVV95cUxNc1B1WHBGN01TUnoyc2pEV0VEcnJNdmhwYS1NMmIyQWxvWEhSYTFycy0zVGd2UWNrZk9sTV9CTUhEdmQ5ck5yZXNuM2tUeUJWMklLX05RVzNtMTBGY2hKcXN0STFGd08yaXJPNDFWWklPdHBzUTRMSXNPb2NRMXExeA": "2026-11-21T13:01:54.518537+00:00",
-  "web:google news:CBMiYkFVX3lxTFB5QjdGSERsaHV6Q3lPZ1RvZlBwNFZyZW1hTWhsQ043cDBFZE9NYS1McEVGbjRCZm05UEJzMmN3SEZwMUxhYi1PRHo3eThZRDY3NUdqNmpvTExzN3NGSkRJS19R": "2026-11-21T13:01:54.518537+00:00",
-  "web:google news:CBMijwFBVV95cUxONUlxc0oxOElmWEpjbDR5OGJxdkN1RzJaM2RITHJGNjh1R0lPd1VWbzVsbFRudGVtSi1UN1JpbEtxd1cwWWRyQzFmYnNHQWJVOEoxekJ1emxrVGxWV01VdlFwQlNCQ2YwTjl3SENBSzV1QmhhbmNLc2kwZHpNOTVpaXVkVzNjYzVGYW1XeTNaZw": "2026-11-21T13:01:54.518537+00:00",
   "web:google actu:CBMihwFBVV95cUxPSTJvemN4Z1MwWHpQOG40UHJPQ1piSERmQklSVFozVFh1TmVPRWFzeTNvNDhsN2QxeExsMk5FWmtqd3pqTE1ra0lIcFUyMUE3X1RTUnZscDJMcnJoMnVFcWZJdHVYT3FWMUowY1VhVmFYZGNDSUdTYVpJOHpVNzVrdDRMdFBkNUk": "2026-11-21T14:01:48.076250+00:00",
   "web:google actu:CBMixgFBVV95cUxPM2ZZM2dUb2hRSUdtR3FJMjRpUzZvYS1pZHFKWDJueWpwRnl1RVpTNWpZSzNqc1lfNEFEa2xhTjRZaEpNRjNwZjJwZ0U3bmJjdkdBakY0YURJTm8wMTVDbEhveXBtY2RpS2Faa0VxZ3EyNGZPOWZfR01mNVhLR3RHZk04UFVJMXE0SW5idk8xQl82VXhZRHJqT0VFdUJ1Q3Z4WmlsVHVpcmNPSW5KWWN4U1BKbU81Wkg5bzBCZGlZNmNTNEhrQ1E": "2026-11-21T14:01:48.076250+00:00",
   "web:google actu:CBMifEFVX3lxTFB5R21fYkpLcHVCNWNVTlo1RjNvWDduUlU0TXVsM203MjFfYWphV1ZhZUhHY1hrWWFqdXNuZTUtcE10eGJmWDh0UFpDb3dNWjlveW5pWWFnY21pYXVHa2s1VjZva1JWRHlYc1dfd1ZVX1ZIT2Y1MFBueEZkQWE": "2026-11-21T14:01:48.076250+00:00",
@@ -1430,17 +1408,21 @@
   "web:google actu:CBMi0AFBVV95cUxQVWZtVzlJb0wzZlNDV2VtM3hLOVRWU2kzcDJPQk5HNjh0cWQ2ZzJSWEpZWnBJMW5sbFkycEliRkd2T2hKMXJjYjdlamwzc05La1F5VGRkX0pNSHluUFpkdGZtNnk2YWczVVh2Qm5FR2UybVMxYkJNVnhJVEFZT3pKVkFkSGdCanQ2ZDJ1U2VoR3FIRktXbUxIdzVBTG1xdFk0eGVFNTZpdHV1T0ZzcEgxRkhlSy1Yc1VsZmRqbzcwd0ROM2NYRDdHTFdaRzRQUklT": "2026-12-05T10:31:36.637890+00:00",
   "web:google actu:CBMi6wFBVV95cUxQR1Z5TEhqRm5mOXo0bUNVLUhJYml3cE5aWXE2Y0JXMlJkSDhfeFhfMFhkQTBlSTA5Y1dHNWxvQS1vcEoxSzVJamN3dmxvcDhHak94Vmh0Z0UzT015Zm8xb0I4S1ZzMWRUYTVSc3JLb09xQmlwYlNKeDNaS2JGZFNob1BNVlIyMmZxRi0yV0tLU2VVT1pTUTJIa3lhUFBCTWlzRTYydTBaa19keTdzVjhaeU9HaXRad28xakw3blF6amNBY1VBOTFUamdEOHdNR21Pc1hhN2c3RHBoUWlHamhCMUxzNjJfb2dpczVj": "2026-12-05T10:31:36.637890+00:00",
   "web:google actu:CBMi1gFBVV95cUxPUkZyMVFoQWJuZDdxV1g3SGlCUVRQS1Y2TnFLN0Zzb1l5U2dXbGVnQUNyT2xDRmJxdEVrVDRzajVudU10Q0tyemYxc3BhRUZCeTNjdExneEVpbFljVkpFR2FpbnNZamNTcFNYMUlHX2ZodmFpb2RmRW1WWmxtbFpEMlNOTzJqejZaYkkwcjVkd0NrZmE0WnZaSVNSZXZRblJnYjJRY0otRW43ZkZYTkpVbFZpYmU0Y3BmOEdhTkl6aXB0TTJJY0lIVUF4Q3JwWm5jZHgzdF9n": "2026-12-05T10:31:36.637890+00:00",
-  "web:google actu:CBMi2AFBVV95cUxOaW1UZ1JsOHZvTldPdjVpQWhKRWN5SElzTGsyUHl4eWctX0FXWWl4Y0RrWjdWeTFrUXVjTmliWThIbVRrWjI2dkNfSHVKNmJVemNpekt2RG13RW5jUXdHck1Ga0dMRzJ2QXF6ejM3UERDeTBhUGpWYVJmalVUZkowMnJiLTJkM2tDV1NfOVRqYk9oOTVMeHItT2NZWktaVDVqMlJqYVZFcTZBc0lqQS1oeGg5VXEyRzBKYTdrcGhOck1iQzYtdDZZQ1YzMkRBOXlrNlZUREhKd0c": "2026-12-05T10:31:36.637890+00:00"
+  "web:google actu:CBMi2AFBVV95cUxOaW1UZ1JsOHZvTldPdjVpQWhKRWN5SElzTGsyUHl4eWctX0FXWWl4Y0RrWjdWeTFrUXVjTmliWThIbVRrWjI2dkNfSHVKNmJVemNpekt2RG13RW5jUXdHck1Ga0dMRzJ2QXF6ejM3UERDeTBhUGpWYVJmalVUZkowMnJiLTJkM2tDV1NfOVRqYk9oOTVMeHItT2NZWktaVDVqMlJqYVZFcTZBc0lqQS1oeGg5VXEyRzBKYTdrcGhOck1iQzYtdDZZQ1YzMkRBOXlrNlZUREhKd0c": "2026-12-05T10:31:36.637890+00:00",
+  "x:2129193066590314948": "2026-12-05T13:02:03.102816+00:00",
+  "x:2128879270084673866": "2026-12-05T13:02:03.102816+00:00",
+  "web:jeuxvideo.com:https://www.jeuxvideo.com/news/2118791/declasse-mamba-gt-gta-6-ou-trouver-la-cle-pour-voler-cette-voiture.htm": "2026-12-05T13:02:03.102816+00:00",
+  "web:jeuxvideo.com:https://www.jeuxvideo.com/news/2117886/non-gta-6-n-est-pas-parfait-ce-gta-like-vieux-de-14-ans-fait-mieux-dans-ses-combats.htm": "2026-12-05T13:02:03.102816+00:00",
+  "web:bing actu:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140b5b525a4174ae995c89391256db&url=https%3a%2f%2fwww.msn.com%2ffr-fr%2fgaming%2fjeux-rockstar%2fgta-6-un-joueur-affirme-avoir-d%25C3%25A9couvert-une-voiture-invisible-cach%25C3%25A9e-dans-un-entrep%25C3%25B4t%2far-AA2iUL5x&c=7217170348620622948&mkt=fr-fr": "2026-12-05T13:02:03.102816+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-taking-liberties-walkthrough-64c5": "2026-12-05T13:02:03.102816+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-honest-abe-walkthrough-bbc3": "2026-12-05T13:02:03.102816+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-doggie-bag-walkthrough-28b5": "2026-12-05T13:02:03.102816+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-bird-in-the-hand-walkthrough-2376": "2026-12-05T13:02:03.102816+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-starting-from-zero-walkthrough-38a4": "2026-12-05T13:02:03.102816+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-sunset-walkthrough-2aab": "2026-12-05T13:02:03.102816+00:00",
+  "web:gamesradar:SjKNFbBgsHL9Er6WRmg5Aa": "2026-12-05T13:02:03.102816+00:00"
  },
  "publies": [
-  {
-   "ts": "2026-11-09T12:38:21.680051+00:00",
-   "categorie": "GAMING",
-   "titre": "Nvidia : le PDG visé par un scandale d'espionnage",
-   "source_id": "ag:https://www.actugaming.net/?p=832823",
-   "lien": "https://www.instagram.com/p/DfhWgUdDdrf/",
-   "reel": "https://www.instagram.com/reel/DfhWhm2HJKt/"
-  },
   {
    "ts": "2026-11-09T12:41:00.559208+00:00",
    "categorie": "RAP FR",
@@ -4038,13 +4020,22 @@
    "lien": "https://www.instagram.com/p/DgkE685jHd6/",
    "reel": "https://www.instagram.com/reel/DgkFEDotW9q/",
    "story": "17996778336074544"
+  },
+  {
+   "ts": "2026-12-05T13:02:03.102816+00:00",
+   "categorie": "GAMING",
+   "titre": "GTA 6 : Rockstar était inquiet pour une mission calme",
+   "source_id": "web:gamesradar:SjKNFbBgsHL9Er6WRmg5Aa",
+   "lien": "https://www.instagram.com/p/DgkWIZsDNwo/",
+   "reel": "https://www.instagram.com/reel/DgkWKGNhWJe/",
+   "story": "18099890960675618"
   }
  ],
  "x_mois": {
   "mois": "2026-12",
-  "tweets": 604
+  "tweets": 635
  },
  "x_recherches": {
-  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-05T08:02:01.181982+00:00"
+  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-05T13:02:45.062622+00:00"
  }
 }
