@@ -1,1 +1,68 @@
-Pas de post : dernier post il y a 58 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (20 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 15 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 6 infos
+Web · IGN FRANCE → 6 infos
+Web · JEUXVIDEO.COM → 11 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 1 tweets lus, 1 gardés (ce mois : 860 / 10000)
+X · @RockstarIntel → 6 tweets lus, 6 gardés (ce mois : 866 / 10000)
+178 infos fraîches et jamais traitées (sur 448 lues)
+   6/10 ✓ « The Vice City Blimp, high above Leonida. Thank you @GoodyearBlimp for  »
+   7/10 ✗ déjà publiée « Rockstar Puts GTA VI Early Builds And Design Documents In French Libra »
+   7/10 ✓ « GTA 6 Team Avoided Adding “Boring” Elements to its Realism-Focused Gam »
+   8/10 ✗ déjà publiée « GTA 6 : une performance musicale live aux Game Awards 2026, la BO des  »
+   3/10 ✗ pas une news « Chronique : Le SECRET de GTA 6 que les joueurs n'arrivent pas à résoud »
+   2/10 ✗ pas une news « Chronique : TEST TENEBRAE LUX : le jeu indé de l'année est-il dans GTA »
+   2/10 ✗ pas une news « Is There a Bullet Proof Car in GTA 6? Where to Find the Devil’s Rope G »
+   2/10 ✗ pas une news « GTA 6 - Here’s every way to permanently boost your stats (Health, Stam »
+   7/10 ✓ « GTA 6 Florida inspiration explained as Rockstar Games devs discuss "ma »
+   3/10 ✗ pas une news « Here Is How To Build The Viper Dodge Never Made In GTA 6 »
+   4/10 ✗ pas une news « 15 Songs Like Justice’s “Speedboat Sunset” From GTA 6 for Late-Night L »
+   2/10 ✗ pas une news « How to get all 11 Trucks in GTA 6 »
+   8/10 ✓ « GTA 6 Team Had to Figure Out How to be Funny in a “Post-Satire World”, »
+   8/10 ✓ « Fortnite bat son record de fréquentation grâce à Drake et ouvre une no »
+   3/10 ✗ pas une news « GTA 6 : cette quête annexe pourrait bien remplir votre portefeuille »
+   6/10 ✓ « Grand Theft Access: How GTA VI Became a Lure in a Cybercrime Ecosystem »
+   4/10 ✗ pas une news « Jason and Lucia's improvised night-long robbery spree across Vice City »
+   4/10 ✗ pas une news « Jason and Lucia's improvised night-long robbery spree across Vice City »
+   6/10 ✗ déjà publiée « The Vice City Blimp, high above Leonida. Thank you goodyearblimp for a »
+   6/10 ✓ « When Will GTA 6 Online Come Out? Spring Bets Climb on Polymarket and K »
+   3/10 ✗ pas une news « Le DLC de Star Wars: Galactic Racer est disponible et vous laisse cond »
+   7/10 ✗ trop faible (mini 9) « Tim Sweeney confirme qu’Epic Games « mise tout sur l’IA » après avoir  »
+   6/10 ✗ trop faible (mini 9) « Light No Fire, le prochain jeu des créateurs de No Man’s Sky, est touj »
+GAMING · 7 infos retenues, meilleure : « GTA 6 Team Had to Figure Out How to be Funny in a “Post-Satire World”, Says Co-S » (8/10)
+  article · gamingbolt.com
+  article · 3659 caractères lus
+  photo · 1 image(s) : 1920x1080
+  contexte · 1 complément(s) : GTA BOOM
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · trouvée sur X « Rob Nelson Slant Magazine interview GTA 6 » (247 likes) : we just found out what rockstar's cut 3rd gta 6 protagonist ("player_t
+  vidéo · téléchargée (24 s, 6 Mo)
+  vidéo · 24 images analysées, texte incrusté sur 24
+  couverture · photo1 · zoom 1.25 · propre
+  carrousel prêt : « GTA 6 : Rob Nelson parle de l'humour » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (8.3 s)
+  vidéo · 12 images analysées, texte incrusté sur 10
+  vidéo · temps forts : 6 passages (5s, 8s, 10s, 14s, 16s, 19s) sur 24 s
+  reel · 10.0 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgpxJBIl7pZ/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgpxP_KSuR-/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 8 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s
