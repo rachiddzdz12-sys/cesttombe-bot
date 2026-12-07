@@ -5,8 +5,8 @@ Instagram · @cesttombe.actu (20 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 102 infos
+Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE NEWS → HTTP 429
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 11 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -14,53 +14,52 @@ Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
-Web · GAMEKULT → 7 infos
+Web · GAMEKULT → 6 infos
 Web · IGN FRANCE → 7 infos
-Web · JEUXVIDEO.COM → 8 infos
-Web · INSIDER GAMING → 3 infos
+Web · JEUXVIDEO.COM → 11 infos
+Web · INSIDER GAMING → 1 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 845 / 10000)
-X · @RockstarIntel → 0 tweets lus, 0 gardés (ce mois : 845 / 10000)
-145 infos fraîches et jamais traitées (sur 442 lues)
-   2/10 ✗ pas une news « Pfister Comet S2 GTA 6 : Où trouver cette voiture ? »
-   6/10 ✓ « In 'GTA VI', Mandy is My Lucia »
-   9/10 ✓ « GTA 6 ferait-il baisser la criminalité ? Cette police américaine const »
-   8/10 ✓ « GTA VI: snow has been discovered in the game files »
-   6/10 ✗ déjà publiée « GTA 6 fait reculer Steam en novembre pour la première fois, un manque  »
-   5/10 ✗ trop faible (mini 6) « « GTA VI » : « Comment le soleil à douze rayons de Taïwan a-t-il pu se »
-   7/10 ✗ déjà publiée « Rockstar donates "unique body" of GTA 6 development archive to Nationa »
-   8/10 ✗ déjà publiée « GTA 6 : la neige déjà découverte dans les fichiers du jeu par des modd »
-   7/10 ✗ déjà publiée « Rockstar donates "unique body" of GTA 6 development archive to Nationa »
-   8/10 ✗ déjà publiée « GTA 6 already has snow, modders discover, sparking even more speculati »
-   7/10 ✗ déjà publiée « GTA 6 n’est même pas annoncé sur PC, mais il tourne déjà sur console p »
-   6/10 ✓ « GTA 6 Online Price, Release Date, And Storyline Leaks Go Viral: Here's »
-   8/10 ✗ déjà publiée « Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’ »
-   8/10 ✗ déjà publiée « GTA VI : 33 000 PNJ uniques et 1 000 bâtiments ouverts à Leonida »
-   6/10 ✓ « Des fans recréent la carte de GTA 6, y compris les zones supprimées, d »
-   5/10 ✗ trop faible (mini 6) « Is Grand Theft Auto VI haram for Muslim gamers? »
-   4/10 ✗ pas une news « GTA 6 sur PC : faudra-t-il vraiment changer de carte graphique pour pr »
-   6/10 ✓ « Pourquoi les différences de taille entre les PNJ de GTA 6 ont demandé  »
-   7/10 ✗ déjà publiée « Comment Justice a piraté la bande originale de GTA 6 »
-   6/10 ✓ « ‘We had a lot of fun trying to capture the raw energy and vibrant chao »
-   4/10 ✗ trop faible (mini 9) « Mortal Kombat : Ed Boon dément les rumeurs autour d’un nouveau reboot  »
-   5/10 ✗ trop faible (mini 9) « Geoff Keighley tease la présentation d’une technologie qui va « change »
-   4/10 ✗ trop faible (mini 9) « Le deuxième DLC de Fire Emblem: Fortune’s Weave arrivera ce 16 décembr »
-   7/10 ✗ trop faible (mini 9) « Les sorties jeux vidéo de la semaine du 7 décembre (Professeur Layton, »
-GAMING · 7 infos retenues, meilleure : « GTA 6 ferait-il baisser la criminalité ? Cette police américaine constate jusqu’ » (9/10)
-  article · xboxygen.com
-  article · 1788 caractères lus
+X · @RockstarIntel → 6 tweets lus, 6 gardés (ce mois : 851 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 8 gardés (ce mois : 859 / 10000)
+33 infos fraîches et jamais traitées (sur 254 lues)
+   8/10 ✗ déjà publiée « Rockstar Puts GTA VI Early Builds And Design Documents In French Libra »
+   3/10 ✗ pas une news « C’EST LITTÉRALEMENT LE MEILLEUR CLIP DE GTA 6 DEPUIS LA SORTIE DU JEU  »
+   3/10 ✗ pas une news « Genuinely one of my favorite references in GTA 6. https://t.co/oMUiDMw »
+   6/10 ✓ « GTA VI will be the graphical benchmark for many years to come https:// »
+   7/10 ✓ « Award du jeu de l'année : les cotes des paris en ligne entre GTA 6, Ze »
+   6/10 ✓ « GTA 6 snow weather found in game files as modder reveals what it looks »
+   0/10 ✗ pas une news « Pfister Comet S2 GTA 6 : Où trouver cette voiture ? »
+   2/10 ✗ pas une news « Les trentenaires nostalgiques vont revenir en masse sur le roi des jeu »
+   0/10 ✗ pas une news « GUIDE GTA 6 : comment trouver les deux voitures rares de Jurassic Park »
+   6/10 ✓ « Rockstar fait toujours attendre les joueurs PC, mais GTA 6 se lance dé »
+   0/10 ✗ pas une news « Guide GTA 6 : comment récupérer un garage secret avec la voiture de Ja »
+   0/10 ✗ pas une news « GTA 6 Hometown Heroes Walkthrough: Billy’s Racetrack Heist and $10,000 »
+   0/10 ✗ pas une news « GTA 6 The Impaler Walkthrough From the Ambrosia Impound to the Tunnel »
+   0/10 ✗ pas une news « GTA 6 Mall Rats Walkthrough: Jewelry Store, Safe Code and Escape »
+   6/10 ✗ déjà publiée « GTA 6 Snow Clips Show Tire Tracks in a Modded Vice City »
+   4/10 ✗ pas une news « Bien avant GTA 6, Rockstar avait réalisé une petite prouesse sur PSP : »
+   7/10 ✓ « GTA 6 Is Still GTA, With Higher Stakes, Rockstar Says »
+   0/10 ✗ pas une news « Felipe GTA 6 : Le tuer ou l'épargner, quel choix faire ? »
+   8/10 ✓ « The Music of GTA 6 Is Taking Over The Game Awards Stage on December 10 »
+   5/10 ✗ trop faible (mini 6) « What Fox News Got Right and Wrong About Lucia’s Romance in GTA 6 »
+   5/10 ✗ trop faible (mini 9) « Le réalisateur de Crusader Kings 3 admet avoir lui-même utilisé l’IA p »
+   7/10 ✗ trop faible (mini 9) « Le jeu Iron Man devait être présenté aux Game Awards, mais la fuite a  »
+GAMING · 6 infos retenues, meilleure : « The Music of GTA 6 Is Taking Over The Game Awards Stage on December 10 » (8/10)
+  article · 3084 caractères lus
   photo · 1 image(s) : 1920x1080
+  contexte · 3 complément(s) : ACTUGAMING, CNEWS, ROCKSTAR INTEL
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « GTA 6 police car » : rien qui montre vraiment le sujet
-  vidéo · recherche X « police car » : rien qui montre vraiment le sujet
+  vidéo · recherche X « The Game Awards GTA 6 music announcement » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Awards music » : rien qui montre vraiment le sujet
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.12 · propre
-  carrousel prêt : « La police de Greensboro constate moins d'appels après GTA 6 » (4 slides)
-  voix · contrôle OK (95%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (8.7 s)
-  reel · 10.3 s · 6 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgpOhDtmqUE/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgpOonZxdge/
+  couverture · photo1 · zoom 1.6 · propre
+  carrousel prêt : « GTA 6 en live aux Game Awards le 10 décembre » (5 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (9.0 s)
+  reel · 10.6 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgpfzjJFzoT/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dgpf1_3BKWk/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 2 s
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 10 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3-flash-preview : réponse en 9 s
