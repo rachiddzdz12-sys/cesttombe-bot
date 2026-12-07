@@ -1,1 +1,66 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (20 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 11 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 7 infos
+Web · IGN FRANCE → 7 infos
+Web · JEUXVIDEO.COM → 8 infos
+Web · INSIDER GAMING → 3 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 845 / 10000)
+X · @RockstarIntel → 0 tweets lus, 0 gardés (ce mois : 845 / 10000)
+145 infos fraîches et jamais traitées (sur 442 lues)
+   2/10 ✗ pas une news « Pfister Comet S2 GTA 6 : Où trouver cette voiture ? »
+   6/10 ✓ « In 'GTA VI', Mandy is My Lucia »
+   9/10 ✓ « GTA 6 ferait-il baisser la criminalité ? Cette police américaine const »
+   8/10 ✓ « GTA VI: snow has been discovered in the game files »
+   6/10 ✗ déjà publiée « GTA 6 fait reculer Steam en novembre pour la première fois, un manque  »
+   5/10 ✗ trop faible (mini 6) « « GTA VI » : « Comment le soleil à douze rayons de Taïwan a-t-il pu se »
+   7/10 ✗ déjà publiée « Rockstar donates "unique body" of GTA 6 development archive to Nationa »
+   8/10 ✗ déjà publiée « GTA 6 : la neige déjà découverte dans les fichiers du jeu par des modd »
+   7/10 ✗ déjà publiée « Rockstar donates "unique body" of GTA 6 development archive to Nationa »
+   8/10 ✗ déjà publiée « GTA 6 already has snow, modders discover, sparking even more speculati »
+   7/10 ✗ déjà publiée « GTA 6 n’est même pas annoncé sur PC, mais il tourne déjà sur console p »
+   6/10 ✓ « GTA 6 Online Price, Release Date, And Storyline Leaks Go Viral: Here's »
+   8/10 ✗ déjà publiée « Grand Theft Auto VI Has Made the PlayStation 5 ‘Sold Out Everywhere’ »
+   8/10 ✗ déjà publiée « GTA VI : 33 000 PNJ uniques et 1 000 bâtiments ouverts à Leonida »
+   6/10 ✓ « Des fans recréent la carte de GTA 6, y compris les zones supprimées, d »
+   5/10 ✗ trop faible (mini 6) « Is Grand Theft Auto VI haram for Muslim gamers? »
+   4/10 ✗ pas une news « GTA 6 sur PC : faudra-t-il vraiment changer de carte graphique pour pr »
+   6/10 ✓ « Pourquoi les différences de taille entre les PNJ de GTA 6 ont demandé  »
+   7/10 ✗ déjà publiée « Comment Justice a piraté la bande originale de GTA 6 »
+   6/10 ✓ « ‘We had a lot of fun trying to capture the raw energy and vibrant chao »
+   4/10 ✗ trop faible (mini 9) « Mortal Kombat : Ed Boon dément les rumeurs autour d’un nouveau reboot  »
+   5/10 ✗ trop faible (mini 9) « Geoff Keighley tease la présentation d’une technologie qui va « change »
+   4/10 ✗ trop faible (mini 9) « Le deuxième DLC de Fire Emblem: Fortune’s Weave arrivera ce 16 décembr »
+   7/10 ✗ trop faible (mini 9) « Les sorties jeux vidéo de la semaine du 7 décembre (Professeur Layton, »
+GAMING · 7 infos retenues, meilleure : « GTA 6 ferait-il baisser la criminalité ? Cette police américaine constate jusqu’ » (9/10)
+  article · xboxygen.com
+  article · 1788 caractères lus
+  photo · 1 image(s) : 1920x1080
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 police car » : rien qui montre vraiment le sujet
+  vidéo · recherche X « police car » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.12 · propre
+  carrousel prêt : « La police de Greensboro constate moins d'appels après GTA 6 » (4 slides)
+  voix · contrôle OK (95%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (8.7 s)
+  reel · 10.3 s · 6 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgpOhDtmqUE/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgpOonZxdge/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 2 s
