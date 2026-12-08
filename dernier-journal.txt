@@ -6,7 +6,7 @@ Instagram · posts publiés par l'API sur 24 h : 15 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → HTTP 429
-Web · GOOGLE NEWS → 100 infos
+Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -17,57 +17,52 @@ Web · GTABASE → 30 infos
 Web · GAMEKULT → 6 infos
 Web · IGN FRANCE → 4 infos
 Web · JEUXVIDEO.COM → 12 infos
-Web · INSIDER GAMING → 0 infos
+Web · INSIDER GAMING → 6 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 948 / 10000)
-X · @RockstarIntel → 3 tweets lus, 3 gardés (ce mois : 951 / 10000)
-133 infos fraîches et jamais traitées (sur 343 lues)
-   8/10 ✓ « New GTA VI Update Released, 1.0.3.1 Rollout Details! »
-   9/10 ✗ déjà publiée « New GTA VI Update Released, Full 1.0.3.1 Patch Notes Revealed »
-   8/10 ✗ déjà publiée « GTA 6 Adds New December 8 Update On Xbox, Full Patch Notes Revealed »
-   8/10 ✗ déjà publiée « GTA 6 PS5 Patch 1.003.001 Out Now, Get All the Details Here »
-   8/10 ✗ déjà publiée « New GTA VI Update Released, 1.0.3.1 Rollout Details »
-   7/10 ✓ « Ocarina of Time takes Metacritic’s top spot back from GTA 6 »
-   6/10 ✓ « GTA 6 First Official Post-Launch Release Arrives December 18 »
-   8/10 ✓ « GTA VI is on course to become the best-selling video game of ALL TIME, »
-   7/10 ✓ « Someone already got an unofficial GTA 6 PC port running on their Lenov »
-   5/10 ✗ trop faible (mini 6) « How GTA 6's Driving Mechanics Benefit From Real-World Racing Experienc »
-   7/10 ✓ « Grand Theft Auto VI launched on PC via a new fork GIMZZY LARP with an  »
-   5/10 ✗ déjà publiée « GTA 6 entre à la BnF : Rockstar ouvre exceptionnellement ses coffres-f »
-   2/10 ✗ trop faible (mini 6) « Ananta : Le free-to-play dévoile du gameplay sur PS5 à un mois de sa s »
-   6/10 ✓ « YAHOO POLL: Has your GTA 6 hype faded three weeks after launch? »
-   8/10 ✓ « Des joueurs de GTA 6 ont découvert un étrange message caché sur les on »
-   4/10 ✗ pas une news « Non-Létal GTA 6 : Comment terminer le jeu sans tuer personne ? »
-   2/10 ✗ pas une news « Grand Theft Auto VI advertising »
-   7/10 ✓ « Le succès de GTA 6 est indéniable, mais les joueurs proposent quelques »
-   7/10 ✓ « ‘Grand Theft Auto VI’ Soundtrack Extends Historic Chart Run With Secon »
-   7/10 ✓ « GTA 6 : Quand les joueurs s'habillent de la même manière que Jason et  »
-   3/10 ✗ trop faible (mini 9) « Arkheron : Deux semaines après son lancement en accès anticipé, le jeu »
-   1/10 ✗ pas une news « Le PlayStation Portal se met à jour avec des options pour que vos enfa »
-   3/10 ✗ trop faible (mini 9) « Game Awards : Les 5 nommés dans la catégorie du choix du publics ont é »
-   2/10 ✗ trop faible (mini 9) « Après une édition couronnée de succès, la BlizzCon reviendra… mais en  »
-   4/10 ✗ trop faible (mini 9) « Back 4 Blood 2 apparaît dans un listing et semble être sur le point d’ »
-GAMING · 11 infos retenues, meilleure : « New GTA VI Update Released, 1.0.3.1 Rollout Details! » (8/10)
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 961 / 10000)
+X · @RockstarIntel → 5 tweets lus, 5 gardés (ce mois : 966 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 8 gardés (ce mois : 974 / 10000)
+157 infos fraîches et jamais traitées (sur 361 lues)
+  10/10 ✓ « GTA VI Nears 60 Million Copies Sold As It Dominates Charts 3 Weeks On! »
+   7/10 ✗ déjà publiée « New GTA VI Update Released, Full 1.0.3.1 Patch Notes Revealed! »
+   6/10 ✓ « Ya existe un GTA 6 Online en el port no oficial del juego para PC. htt »
+   2/10 ✗ pas une news « Fontaine secrète à Capri qui boost toutes tes stats gratuitement dans  »
+   6/10 ✓ « This gotta be top 5 gaming moments of all time, a perfect needle drop  »
+   8/10 ✓ « NPC CARS CAN GET STRUCK BY LIGHTNING IN GTA 6 🤯 https://t.co/U1jiqU0Gu »
+   1/10 ✗ pas une news « GTA 6 deal: Official Leonida map for 99 cents or free »
+   3/10 ✗ pas une news « My Boyfriend Is Playing GTA 6 Wrong, And It’s Making Me Want To Commit »
+   7/10 ✗ déjà publiée « New GTA 6 Title Update Fixes Multiple Mission Progression Bugs »
+   1/10 ✗ pas une news « All Bulletproof Car Locations In GTA 6 & Where To Find Them »
+   1/10 ✗ pas une news « All Bulletproof Car Locations In GTA 6 & Where To Find Them »
+   6/10 ✗ déjà publiée « GTA 6 has been patched to update 930.087.001, here are the notes »
+   7/10 ✗ déjà publiée « GTA 6’s New Update Fixes Several Mission-Breaking Bugs And Other Issue »
+   1/10 ✗ pas une news « Where to find One Eyed Willie's Auto Shop in GTA 6 »
+   7/10 ✗ déjà publiée « New GTA 6 update fixes 3 more broken missions, graphical defects, and  »
+   7/10 ✗ déjà publiée « New GTA 6 Update Officially Released With Major Changes And Fixes »
+   2/10 ✗ pas une news « Why 'Grand Theft Auto VI' Might Be the Best Thing for Your Relationshi »
+   8/10 ✗ déjà publiée « GTA 6 Patch Fixes Autosave Bug that Caused Players to Lose Hours of Pr »
+   4/10 ✗ pas une news « GTA 6: All Scarface easter eggs and references »
+   7/10 ✗ déjà publiée « GTA 6 Update Fixes Notorious Wall-Clipping Glitch »
+GAMING · 4 infos retenues, meilleure : « GTA VI Nears 60 Million Copies Sold As It Dominates Charts 3 Weeks On! » (10/10)
   photo · échec : image trop petite (48x48)
   photo · 1 image(s) : 1200x675
-  contexte · 3 complément(s) : GTA BOOM, ROCKSTAR INTEL
+  contexte · 2 complément(s) : @ROCKSTARINTEL, ROCKSTAR INTEL
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche « Grand Theft Auto VI gameplay » trop vague : pas de vidéo
-  vidéo · trouvée sur X « GTA 6 gameplay » (8555 likes) : 🚨 gta 6 fitgirl repack gameplay!
+  vidéo · recherche « Grand Theft Auto VI gameplay trailer » trop vague : pas de vidéo
+  vidéo · trouvée sur X « GTA 6 gameplay » (8556 likes) : 🚨 gta 6 fitgirl repack gameplay!
 
 a streamer is reportedly playing the
   vidéo · téléchargée (66 s, 16 Mo)
   vidéo · 40 images analysées, texte incrusté sur 40
-  couverture · video@44s · zoom 1.12 · propre
-  carrousel prêt : « Nouvelle mise a jour 1.0.3.1 pour GTA 6 » (4 slides)
-  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (13.7 s)
-  voix · 13.7 s → accélérée ×1.22 (11.2 s)
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « GTA 6 s'approche de 60 millions de ventes » (4 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (10.7 s)
   vidéo · 14 images analysées, texte incrusté sur 14
   vidéo · temps forts : 7 passages (15s, 19s, 22s, 31s, 40s, 56s, 60s) sur 66 s
-  reel · 12.9 s · 8 plans dont 8 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/Dgr3EoEEcQb/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dgr3GcXR0rH/
+  reel · 12.3 s · 8 plans dont 8 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgsH8RCjPUx/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgsICbSMikR/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : réponse en 2 s
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 14 s
