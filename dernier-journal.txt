@@ -2,70 +2,69 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @cesttombe.actu (20 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Instagram · posts publiés par l'API sur 24 h : 15 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
 Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
-Web · BING ACTU VI → 11 infos
+Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
-Web · GAMEKULT → 6 infos
+Web · GAMEKULT → 5 infos
 Web · IGN FRANCE → 3 infos
 Web · JEUXVIDEO.COM → 11 infos
-Web · INSIDER GAMING → 3 infos
+Web · INSIDER GAMING → 2 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 916 / 10000)
-X · @RockstarIntel → 2 tweets lus, 2 gardés (ce mois : 918 / 10000)
-X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 8 gardés (ce mois : 926 / 10000)
-202 infos fraîches et jamais traitées (sur 452 lues)
-   9/10 ✓ « Grand Theft Auto VI has advanced to the final round of @thegameawards  »
-   2/10 ✗ pas une news « Gta traffic doesn't believe in second chances https://t.co/e176QtRR5w »
-   3/10 ✗ pas une news « Forklift Olympics 🤣 #gta6 https://t.co/jfnQOSsYwS »
-   6/10 ✓ « Someone found a hidden message buried in one of GTA 6's radio broadcas »
-   1/10 ✗ pas une news « How to get the glowing TRON car style in GTA 6 💜 #GTA6 #GTAVI https:// »
-   2/10 ✗ pas une news « GTA 6 NPC’s when you walk past them https://t.co/A5GqOY9IKa »
-   7/10 ✓ « Rockstar Games added another RDR2 easter egg in GTA VI, this time its  »
-   6/10 ✓ « A reference to the 1995 film *Heat* in *GTA 6* https://t.co/eWutFYvSc0 »
-   4/10 ✗ pas une news « Le plus gros secret de GTA 6 était sous nos yeux depuis des mois »
-   8/10 ✓ « Jeu vidéo : avec 9 nominations, "GTA VI" vise un braquage aux Game Awa »
-   1/10 ✗ pas une news « Même les plus grands fans de GTA 6 n’arrivent pas à avoir 5/10 à ce qu »
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 936 / 10000)
+X · @RockstarIntel → 2 tweets lus, 2 gardés (ce mois : 938 / 10000)
+195 infos fraîches et jamais traitées (sur 443 lues)
+   7/10 ✓ « ‘Grand Theft Auto VI’ Soundtrack Extends Historic Chart Run With Secon »
+   6/10 ✓ « GTA 6 : Quand les joueurs s'habillent de la même manière que Jason et  »
+   8/10 ✓ « GTA 6 | Rockstar pourrait-il teaser le retour de Liberty City, pour un »
+   3/10 ✗ pas une news « GTA 6-Obsessed Boyfriend Gets Real-Life Side Quests From Girlfriend's  »
+   5/10 ✗ trop faible (mini 6) « GTA VI ne m’intéressait pas, puis j'ai vu les looks de Lucia »
    8/10 ✓ « Leaks point to a USD 40 standalone GTA 6 Online launching May 1, 2027 »
    6/10 ✓ « GTA 6 PC : le portage CNF à 11,3 Go de VRAM et 55 FPS RTX 5070 »
-  10/10 ✓ « GameDiscoverCo: GTA 6 s'est vendu à 58,5 millions d'exemplaires et a r »
-   9/10 ✗ déjà publiée « Players’ Voice 2026 : GTA 6 et quatre autres finalistes »
-   3/10 ✗ pas une news « Everything We Know About GTA 6 Online: Expected Launch Date and Rumore »
-   5/10 ✗ déjà publiée « GTA 6 : pourquoi les archives du jeu vidéo événement sont conservées e »
-   7/10 ✓ « Rockstar Rewrote GTA VI Vehicle Physics With a Gran Turismo Driver »
-   6/10 ✓ « GTA VI Records: Big Launch, Unproven Industry Shift »
-  10/10 ✗ déjà publiée « GTA 6 is approaching 60 million sales and $5 billion in revenue, with  »
-   2/10 ✗ pas une news « Bing Gordon: 1-Year Game Delays Usually Made Games Worse »
-GAMING · 10 infos retenues, meilleure : « Grand Theft Auto VI has advanced to the final round of @thegameawards Players' V » (9/10)
-  photo · échec : image trop petite (48x48)
-  photo · 1 image(s) : 1200x675
-  contexte · 2 complément(s) : @ROCKSTARGAMES, GTABASE
-  visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « Grand Theft Auto VI The Game Awards » (19201 likes) : announcing the final 5 nominees for players' voice at #thegameawards:
-
-  vidéo · téléchargée (36 s, 3 Mo)
-  vidéo · 36 images analysées, texte incrusté sur 27
-  couverture · photo1 · zoom 1.0 · propre
-  carrousel prêt : « GTA 6 en finale du Players' Voice award » (4 slides)
-  voix · contrôle OK (96%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (6.5 s)
-  vidéo · 10 images analysées, texte incrusté sur 6
-  vidéo · temps forts : 5 passages (0s, 4s, 6s, 10s, 24s) sur 36 s
-  reel · 8.1 s · 5 plans dont 5 extraits vidéo · voix + musique
-  ⏭️ déjà publié sur le compte (https://www.instagram.com/p/DgpfzjJFzoT/) : on passe
-  article · fr.egw.news
+   7/10 ✗ déjà publiée « Players’ Voice 2026 : GTA 6 et quatre autres finalistes »
+   6/10 ✗ déjà publiée « GTA 6 : pourquoi les archives du jeu vidéo événement sont conservées e »
+   8/10 ✓ « Rockstar Rewrote GTA VI Vehicle Physics With a Gran Turismo Driver »
+   4/10 ✗ pas une news « GTA VI Records: Big Launch, Unproven Industry Shift »
+  10/10 ✓ « GTA 6 is approaching 60 million sales and $5 billion in revenue, with  »
+   7/10 ✓ « GTA 6 User Score 5.6/10 vs 99 Metascore: 30FPS Cap »
+   5/10 ✗ déjà publiée « GTA 6 Development Archive Joins the National Library of France »
+   7/10 ✗ déjà publiée « À elles seules, les musiques de GTA 6 ont coûté 2 fois le budget de Cl »
+   7/10 ✗ déjà publiée « À elles seules, les musiques de GTA 6 ont coûté 2 fois le budget de Cl »
+   2/10 ✗ pas une news « GTA VI, Grand Frais, Ciao Energy : les leçons à tirer des dernières ca »
+   7/10 ✓ « Grand Theft Auto VI helps drive UK card spending to next level »
+   6/10 ✓ « GTA 6’s Lamborghini Diablo Lookalike Saw Searches Jump 371%, Led by We »
+   3/10 ✗ pas une news « GTA VI Web App Turns Real Chores Into Lucia-Style Missions »
+GAMING · 10 infos retenues, meilleure : « GTA 6 is approaching 60 million sales and $5 billion in revenue, with PS5 drivin » (10/10)
+  article · tweaktown.com
   article · 0 caractères lus
-  ⏭️ article illisible, info écartée : « GameDiscoverCo: GTA 6 s'est vendu à 58,5 millions d'exemplai »
-  article · france24.com
-  article · 173 caractères lus
-  ⏭️ article illisible, info écartée : « Jeu vidéo : avec 9 nominations, "GTA VI" vise un braquage au »
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
+  ⏭️ article illisible, info écartée : « GTA 6 is approaching 60 million sales and $5 billion in reve »
+  article · rockstarmag.fr
+  article · 3985 caractères lus
+  photo · 1 image(s) : 1024x576
+  contexte · 2 complément(s) : GAMESRADAR, ROCKSTAR INTEL
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · trouvée sur X « GTA 6 Liberty City motel postcard zombies minigame » (14090 likes) : first potential gta 7 hint.
+
+in the motel reception in gta 6 chapter 2
+  vidéo · téléchargée (24 s, 3 Mo)
+  vidéo · 24 images analysées, texte incrusté sur 24
+  couverture · video@4s · zoom 1.0 · propre
+  carrousel prêt : « Liberty City tease par Rockstar dans GTA 6 et GTA 7 » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (6.1 s)
+  vidéo · 10 images analysées, texte incrusté sur 10
+  vidéo · temps forts : 5 passages (1s, 3s, 6s, 8s, 10s) sur 24 s
+  reel · 7.7 s · 5 plans dont 5 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgrlcScD0CQ/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgrleWhyAs8/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 3 s
