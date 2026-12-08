@@ -1,1 +1,58 @@
-Pas de post : dernier post il y a 29 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 15 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 7 infos
+Web · IGN FRANCE → 4 infos
+Web · JEUXVIDEO.COM → 13 infos
+Web · INSIDER GAMING → 6 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 984 / 10000)
+X · @RockstarIntel → 6 tweets lus, 6 gardés (ce mois : 990 / 10000)
+246 infos fraîches et jamais traitées (sur 456 lues)
+   2/10 ✗ pas une news « How to Create Iconic Scarface Outfits in GTA VI!  »
+   6/10 ✗ déjà publiée « New GTA VI Update Released, Full 1.0.3.1 Patch Notes Revealed! »
+   5/10 ✗ trop faible (mini 6) « GTA VI DLSS 5 Port Test: 10 FPS Cost, 25-36 FPS »
+   1/10 ✗ pas une news « Where to get a GTA 6 Gallivanter Baller ST-D »
+   4/10 ✗ trop faible (mini 6) « Grammy-Nominated Metal Band Wants to Take a Break and Play GTA 6 »
+   7/10 ✓ « Pourquoi GTA 6 a une nomination de plus pour les Game Awards, juste av »
+   6/10 ✓ « Twitch publie son récap 2026 après une année dominée par GTA VI et l’I »
+   5/10 ✗ trop faible (mini 6) « These Limited Edition GTA 6-Themed Smartphones Are Ridiculously Expens »
+   7/10 ✓ « GTA 6 Infinite Money Glitch Seemingly Removed in Latest Update »
+   6/10 ✗ déjà publiée « Rockstar rolls out third GTA 6 update to smooth out story progress and »
+   7/10 ✓ « GTA 6’s unofficial PC port is now running on handhelds despite Take-Tw »
+   6/10 ✗ déjà publiée « GTA 6: une nouvelle mise à jour s’attaque (encore) aux problèmes de sa »
+   1/10 ✗ pas une news « How to get the Pfister Gentrifier Comet in GTA 6 »
+   7/10 ✓ « Justice sur le succès de la B.O. de « GTA 6 » : « C’était peut-être le »
+   8/10 ✓ « Research shows Grand Theft Auto VI impacted NFL viewership »
+   1/10 ✗ pas une news « How to Get Dye Pack Jammer in GTA 6—Location Guide »
+   3/10 ✗ pas une news « Playing "GTA VI" as a Miamian made me feel insane »
+   2/10 ✗ pas une news « GTA VI’s Lucia Makes Me Love Parts Of Myself I’ve Been Told To Hate »
+   5/10 ✗ trop faible (mini 6) « Dev makes GTA 6-inspired app to send her boyfriend on real missions –  »
+   5/10 ✗ déjà publiée « Girlfriend Creates GTA 6 Mission App to Send Her Boyfriend on Real Cho »
+   5/10 ✗ trop faible (mini 9) « Des images du projet de remake de Star Wars KOTOR par Aspyr auraient f »
+   4/10 ✗ trop faible (mini 9) « Onimusha: Way of the Sword passe le cap des deux millions de ventes de »
+   0/10 ✗ pas une news « Jeux vidéo : la sélection pour un noël actif pour les grands »
+GAMING · 6 infos retenues, meilleure : « Research shows Grand Theft Auto VI impacted NFL viewership » (8/10)
+  article · lien Google Actualités non décodé : titre seul
+  ⏭️ article illisible, info écartée : « Research shows Grand Theft Auto VI impacted NFL viewership »
+  article · jeuxvideo.com
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « Pourquoi GTA 6 a une nomination de plus pour les Game Awards »
+  article · ign.com
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « GTA 6 Infinite Money Glitch Seemingly Removed in Latest Upda »
+Gemini : gemini-flash-lite-latest : réponse en 4 s
