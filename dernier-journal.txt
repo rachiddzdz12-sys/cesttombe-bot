@@ -5,7 +5,7 @@ Instagram · @cesttombe.actu (21 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 15 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE ACTU → HTTP 429
 Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
@@ -16,50 +16,53 @@ Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 6 infos
 Web · IGN FRANCE → 5 infos
-Web · JEUXVIDEO.COM → 13 infos
-Web · INSIDER GAMING → 3 infos
+Web · JEUXVIDEO.COM → 12 infos
+Web · INSIDER GAMING → 2 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 992 / 10000)
-X · @RockstarIntel → 7 tweets lus, 7 gardés (ce mois : 999 / 10000)
-X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 8 gardés (ce mois : 1007 / 10000)
-248 infos fraîches et jamais traitées (sur 462 lues)
-   6/10 ✗ déjà publiée « New GTA VI Update Released, Full 1.0.3.1 Patch Notes Revealed!  »
-   6/10 ✗ déjà publiée « New GTA VI Update Released, Full 1.0.3.1 Patch Notes Revealed! »
-   2/10 ✗ pas une news « Gta physics really put me in a difficult position https://t.co/UITIy9h »
-   3/10 ✗ pas une news « This gotta be top 5 gaming moments of all time, a perfect needle drop  »
-   3/10 ✗ pas une news « GTA 6 is absolutely packed with movie references https://t.co/R9LVkQh3 »
-   6/10 ✓ « Someone found a hidden message buried in one of GTA 6's radio broadcas »
-   6/10 ✓ « NPC CARS CAN GET STRUCK BY LIGHTNING IN GTA 6 🤯 https://t.co/U1jiqU0Gu »
-   1/10 ✗ pas une news « GTA VI | Commission for @m4rkimofc https://t.co/n5HT5Z85mE »
-   8/10 ✓ « Samsung Now Lets You Play GTA 6 Without A Console »
-   1/10 ✗ pas une news « Where to get masks in GTA 6 »
-   7/10 ✓ « Grand Theft Auto VI, 007 First Light, And Star Wars: Galactic Racer Le »
-   8/10 ✓ « GTA VI impacted NFL viewership on Thanksgiving »
-   7/10 ✓ « Carly Rae Jepsen’s “Run Away With Me” Finally Charts After GTA VI Bump »
-   6/10 ✗ déjà publiée « Update 1.003.001: Rockstar Finally Fixed the GTA 6 Stash Bag Money Gli »
-   1/10 ✗ pas une news « How to get all 28 Watercraft in GTA 6 »
-   8/10 ✓ « Xbox Unveils GTA 6 For Samsung TVs, And Brings More Rockstar Titles To »
-   2/10 ✗ pas une news « GTA 6: How to Rob an Atm and Get Away With It »
-   3/10 ✗ pas une news « All Character Deaths in GTA 6—Every Death Scene »
-   3/10 ✗ pas une news « All Character Deaths in GTA 6—Every Death Scene »
-   9/10 ✓ « Plus besoin de PS5 ou de Xbox : GTA 6 tourne maintenant sur votre TV S »
-   4/10 ✗ trop faible (mini 9) « South of Midnight : Après être passé près de la fermeture, Compulsion  »
-GAMING · 8 infos retenues, meilleure : « Plus besoin de PS5 ou de Xbox : GTA 6 tourne maintenant sur votre TV Samsung, sa » (9/10)
-  article · frandroid.com
-  article · 3128 caractères lus
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 1007 / 10000)
+X · @RockstarIntel → 0 tweets lus, 0 gardés (ce mois : 1007 / 10000)
+165 infos fraîches et jamais traitées (sur 343 lues)
+   6/10 ✓ « ‘GTA 6’ Is Adam Silver’s New Obsession; NBA Commissioner Also Talks Be »
+   2/10 ✗ pas une news « All facial hair magazine locations for Jason in GTA 6 »
+   2/10 ✗ pas une news « How to Find Rita the Psychic in GTA 6 and Get Your Fortune Told »
+   3/10 ✗ pas une news « GTA 6’s Fashion Is Where I Spend All My Money After Robberies »
+   8/10 ✗ déjà publiée « GTA 6 Is Now Playable on Samsung Smart TVs Without a Console: Here’s H »
+   8/10 ✓ « 'GTA 6' is so popular that it's costing the NFL viewership, per new st »
+   4/10 ✗ pas une news « GTA 6 on PS5 vs PS5 Pro: Is Sony's $900 console worth the upgrade? »
+   5/10 ✗ trop faible (mini 6) « Mariah Carey, ‘Grand Theft Auto VI,’ Jimmy Fallon & More: Highlights o »
+   7/10 ✓ « 'GTA 6' illegal PC port now reportedly runs on handheld systems »
+   2/10 ✗ pas une news « 'GTA 6' fans: Here's why stealing Peggy's scooter was the right move »
+   8/10 ✗ déjà publiée « GTA VI comes to Samsung Smart TVs before its official PC release »
+   8/10 ✗ déjà publiée « GTA 6 playable without console via Xbox cloud gaming on Samsung TVs »
+   8/10 ✗ déjà publiée « No Xbox or PS5 console? GTA 6 gets a new way to play, opening game of  »
+   9/10 ✓ « Xbox makes GTA 6 playable without a console or Game Pass subscription »
+   7/10 ✓ « GTA 6 Has a Giant Conspiracy Involving Aliens, Abductions, and a Myste »
+   3/10 ✗ pas une news « GTA 6 hides a rare, free car you can completely miss in Chapter 3 »
+   8/10 ✗ déjà publiée « Play Grand Theft Auto VI on Samsung TVs using Xbox Game Pass »
+   8/10 ✗ déjà publiée « Xbox Streams GTA VI Directly to Samsung Smart TVs, No Console Needed »
+   1/10 ✗ pas une news « GTA 6 Iguana Shooting Challenge Guide and Location by dxvis »
+   3/10 ✗ trop faible (mini 6) « How Grand Theft Auto VI Can Show Students the Road to Future STEM Care »
+   4/10 ✗ pas une news « The PS5 just went on sale at Walmart ahead of Christmas, and it’s sell »
+GAMING · 5 infos retenues, meilleure : « Xbox makes GTA 6 playable without a console or Game Pass subscription » (9/10)
+  article · 1319 caractères lus
   photo · 1 image(s) : 1600x900
-  contexte · 3 complément(s) : GAMEBLOG, GTABASE
+  contexte · 2 complément(s) : CLUBIC VIA MSN, INSIDER GAMING
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « GTA 6 Xbox Cloud Gaming Samsung » : rien qui montre vraiment le sujet
-  vidéo · recherche X « Xbox Cloud » : rien qui montre vraiment le sujet
-  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.12 · propre
-  carrousel prêt : « GTA 6 arrive sur les téléviseurs Samsung sans console » (5 slides)
-  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (9.4 s)
-  reel · 11.0 s · 7 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgstSOBDsKE/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgstTwShC0i/
+  vidéo · recherche X « GTA 6 Samsung Smart TV » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « Samsung Smart » (384 likes) : chamath: nvidia may never be the same, even with jensen back
+
+“you can
+  vidéo · téléchargée (115 s, 9 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 40
+  couverture · photo1 · zoom 1.6 · propre
+  carrousel prêt : « GTA 6 jouable sur Samsung TV sans console » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (6.6 s)
+  vidéo · 10 images analysées, texte incrusté sur 10
+  vidéo · temps forts : 5 passages (4s, 13s, 54s, 72s, 78s) sur 115 s
+  reel · 8.2 s · 5 plans dont 5 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dgs7a4CmrA8/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dgs7cz2tclV/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : réponse en 59 s · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : réponse en 2 s · texte sans accents ou sans apostrophes : réécriture demandée · gemini-3-flash-preview : réponse en 20 s
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 6 s · gemini-flash-lite-latest : réponse en 6 s
