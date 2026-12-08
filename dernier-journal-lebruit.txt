@@ -1,1 +1,45 @@
-Pas de post : dernier post il y a 209 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (15 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → 10 tweets lus, 1 gardés (ce mois : 694 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 6 gardés (ce mois : 704 / 9000)
+X · @Rapunchline → 0 tweets lus, 0 gardés (ce mois : 704 / 9000)
+X · @SpotifyFrance → 0 tweets lus, 0 gardés (ce mois : 704 / 9000)
+15 infos fraîches et jamais traitées (sur 43 lues)
+   9/10 ✓ « 🚨NOUVELLE COUPE DE CHEVEUX, NOUVEL ALBUM »
+   0/10 ✗ pas une news « 🚨 UN DÉBAT SUR MESSI ET RONALDO TOURNE AU MEURTRE CETTE SEMAINE ! »
+   0/10 ✗ pas une news « 🚨 ROCKSTAR COMPTE FAIRE VIVRE GTA 6 PENDANT DES ANNÉES AVEC DU CONTENU »
+   0/10 ✗ pas une news « Les Soprano s’offre une nouvelle jeunesse.  »
+   2/10 ✗ pas une news « Cet artiste fait des animations personnalisées dans l’univers du rap f »
+   8/10 ✓ « 🚨INCROYABLE 🤯 »
+   8/10 ✗ déjà publiée « SCH ouvre un nouveau chapitre avec Souviens-toi demain. »
+   9/10 ✗ déjà publiée « 🚨NOUVELLE COUPE DE CHEVEUX, NOUVEL ALBUM »
+   9/10 ✗ déjà publiée « SCH est de retour 🫨 »
+   0/10 ✗ pas une news « 💸 La veste portée par Michael Jackson dans « Thriller » vaut désormais »
+   6/10 ✓ « Dans le dernier épisode de son Podcast Détails Tiakola dévoile un extr »
+   7/10 ✓ « Booba s’en prend désormais à RnBoi 🥶 »
+   6/10 ✓ « Burna Boy et Tiakola, Timar, Mous-K feat SDM... Toute l'actu du jour e »
+   7/10 ✓ « Lacrim regrette son nom d’artiste 🥶 »
+   8/10 ✗ déjà publiée « 🚨NINHO obtient le 93ème single diamant de sa carrière 👏 »
+RAP FR · 6 infos retenues, meilleure : « 🚨NOUVELLE COUPE DE CHEVEUX, NOUVEL ALBUM » (9/10)
+  photo · 1 image(s) : 1048x720
+  contexte · 3 complément(s) : @RAP.MINUTE, @RAPFRACTUSOFFICIEL
+  visuels · deezer « SCH » → 4 image(s)
+  vidéo · téléchargée (54 s, 3 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 7
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « SCH annonce son nouvel album Souviens-toi demain » (5 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.2 s)
+  vidéo · 14 images analysées, texte incrusté sur 0
+  vidéo · temps forts : 7 passages (2s, 9s, 12s, 18s, 25s, 30s, 44s) sur 54 s
+  reel LE BRUIT · 12.7 s · 5 plans · vidéo de la source en fond (cadre, 12.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgsLcIeCbMr/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgsLh8PhJoo/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 14 s · gemini-3.5-flash-lite : réponse en 3 s
