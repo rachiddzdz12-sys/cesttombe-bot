@@ -17,42 +17,46 @@ Web · GTABASE → 30 infos
 Web · GAMEKULT → 7 infos
 Web · IGN FRANCE → 4 infos
 Web · JEUXVIDEO.COM → 13 infos
-Web · INSIDER GAMING → 6 infos
+Web · INSIDER GAMING → 5 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 984 / 10000)
-X · @RockstarIntel → 6 tweets lus, 6 gardés (ce mois : 990 / 10000)
-246 infos fraîches et jamais traitées (sur 456 lues)
-   2/10 ✗ pas une news « How to Create Iconic Scarface Outfits in GTA VI!  »
-   6/10 ✗ déjà publiée « New GTA VI Update Released, Full 1.0.3.1 Patch Notes Revealed! »
-   5/10 ✗ trop faible (mini 6) « GTA VI DLSS 5 Port Test: 10 FPS Cost, 25-36 FPS »
-   1/10 ✗ pas une news « Where to get a GTA 6 Gallivanter Baller ST-D »
-   4/10 ✗ trop faible (mini 6) « Grammy-Nominated Metal Band Wants to Take a Break and Play GTA 6 »
-   7/10 ✓ « Pourquoi GTA 6 a une nomination de plus pour les Game Awards, juste av »
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 990 / 10000)
+X · @RockstarIntel → 0 tweets lus, 0 gardés (ce mois : 990 / 10000)
+231 infos fraîches et jamais traitées (sur 447 lues)
+   6/10 ✓ « GTA VI Has A Bird That Can Crash The Entire Game »
+   5/10 ✗ trop faible (mini 6) « The Real Difference Between Professional, Hardened And Psycho In ‘GTA  »
+   8/10 ✓ « Avec son dernier patch, Rockstar a tué le bug qui permettait de farmer »
+   8/10 ✗ déjà publiée « Avec son dernier patch, Rockstar a tué le bug qui permettait de farmer »
+   2/10 ✗ pas une news « Scarface GTA 6 : Où trouver l'arme et la voiture de Tony Montana ? »
+   8/10 ✗ déjà publiée « GTA 6 Money Glitch Removed in Update 1.003.001 »
+   7/10 ✓ « GTA 6 sous la neige : Leonida se couvre de blanc grâce à une météo cac »
+   7/10 ✓ « Grand Theft Auto VI has driven Carly Rae Jepsen’s lost 2015 banger int »
+   1/10 ✗ pas une news « Change Clothes in GTA 6: Getaway Trick »
+   6/10 ✓ « GTA 6 is Still a “Power Fantasy” With a Focus on Persistent Stakes, Sa »
+   2/10 ✗ pas une news « 'GTA 6' Fans Can Stream Mark Wahlberg’s Wildest Crime Thriller for Fre »
+   4/10 ✗ trop faible (mini 6) « Whoooo’s in GTA VI? These Temple Owls were Cast in the Video Game »
+   8/10 ✗ déjà publiée « GTA 6 Infinite Money Glitch Seemingly Removed in Latest Update »
    6/10 ✓ « Twitch publie son récap 2026 après une année dominée par GTA VI et l’I »
-   5/10 ✗ trop faible (mini 6) « These Limited Edition GTA 6-Themed Smartphones Are Ridiculously Expens »
-   7/10 ✓ « GTA 6 Infinite Money Glitch Seemingly Removed in Latest Update »
-   6/10 ✗ déjà publiée « Rockstar rolls out third GTA 6 update to smooth out story progress and »
+   7/10 ✓ « Rockstar rolls out third GTA 6 update to smooth out story progress and »
    7/10 ✓ « GTA 6’s unofficial PC port is now running on handhelds despite Take-Tw »
-   6/10 ✗ déjà publiée « GTA 6: une nouvelle mise à jour s’attaque (encore) aux problèmes de sa »
-   1/10 ✗ pas une news « How to get the Pfister Gentrifier Comet in GTA 6 »
-   7/10 ✓ « Justice sur le succès de la B.O. de « GTA 6 » : « C’était peut-être le »
-   8/10 ✓ « Research shows Grand Theft Auto VI impacted NFL viewership »
-   1/10 ✗ pas une news « How to Get Dye Pack Jammer in GTA 6—Location Guide »
-   3/10 ✗ pas une news « Playing "GTA VI" as a Miamian made me feel insane »
-   2/10 ✗ pas une news « GTA VI’s Lucia Makes Me Love Parts Of Myself I’ve Been Told To Hate »
-   5/10 ✗ trop faible (mini 6) « Dev makes GTA 6-inspired app to send her boyfriend on real missions –  »
-   5/10 ✗ déjà publiée « Girlfriend Creates GTA 6 Mission App to Send Her Boyfriend on Real Cho »
-   5/10 ✗ trop faible (mini 9) « Des images du projet de remake de Star Wars KOTOR par Aspyr auraient f »
-   4/10 ✗ trop faible (mini 9) « Onimusha: Way of the Sword passe le cap des deux millions de ventes de »
-   0/10 ✗ pas une news « Jeux vidéo : la sélection pour un noël actif pour les grands »
-GAMING · 6 infos retenues, meilleure : « Research shows Grand Theft Auto VI impacted NFL viewership » (8/10)
-  article · lien Google Actualités non décodé : titre seul
-  ⏭️ article illisible, info écartée : « Research shows Grand Theft Auto VI impacted NFL viewership »
-  article · jeuxvideo.com
-  article · 0 caractères lus
-  ⏭️ article illisible, info écartée : « Pourquoi GTA 6 a une nomination de plus pour les Game Awards »
-  article · ign.com
-  article · 0 caractères lus
-  ⏭️ article illisible, info écartée : « GTA 6 Infinite Money Glitch Seemingly Removed in Latest Upda »
-Gemini : gemini-flash-lite-latest : réponse en 4 s
+   7/10 ✓ « GTA 6: une nouvelle mise à jour s’attaque (encore) aux problèmes de sa »
+   6/10 ✓ « Justice sur le succès de la B.O. de « GTA 6 » : « C’était peut-être le »
+   7/10 ✓ « Girlfriend Creates GTA 6 Mission App to Send Her Boyfriend on Real Cho »
+   7/10 ✗ déjà publiée « Carly Rae Jepsen’s ‘Run Away With Me’ Reaches Hot 100 at Last, Thanks  »
+   5/10 ✗ trop faible (mini 9) « Dans Rayman Legends Retold, un code caché permet de diffuser un messag »
+GAMING · 11 infos retenues, meilleure : « Avec son dernier patch, Rockstar a tué le bug qui permettait de farmer le fric à » (8/10)
+  article · 6000 caractères lus
+  photo · 1 image(s) : 1200x675
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 money glitch patch » : rien qui montre vraiment le sujet
+  vidéo · recherche X « money glitch » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.12 · propre
+  carrousel prêt : « Rockstar supprimé le bug d'argent infini de GTA 6 » (4 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (9.1 s)
+  reel · 10.7 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgscjpLjvYa/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dgscp56SfSt/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s
