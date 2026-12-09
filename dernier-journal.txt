@@ -5,9 +5,9 @@ Instagram · @cesttombe.actu (20 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 102 infos
-Web · BING ACTU → 12 infos
+Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE NEWS → HTTP 429
+Web · BING ACTU → 10 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
@@ -16,57 +16,56 @@ Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 6 infos
 Web · IGN FRANCE → 8 infos
-Web · JEUXVIDEO.COM → 11 infos
-Web · INSIDER GAMING → 4 infos
+Web · JEUXVIDEO.COM → 10 infos
+Web · INSIDER GAMING → 3 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 1030 / 10000)
-X · @RockstarIntel → 7 tweets lus, 7 gardés (ce mois : 1037 / 10000)
-249 infos fraîches et jamais traitées (sur 456 lues)
-   6/10 ✓ « GTA VI Has A Bird That Can Crash The Entire Game... »
-   9/10 ✗ déjà publiée « GTA VI Nears 60 Million Copies Sold As It Dominates Charts 3 Weeks On! »
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 1041 / 10000)
+X · @RockstarIntel → 8 tweets lus, 8 gardés (ce mois : 1049 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 8 gardés (ce mois : 1057 / 10000)
+86 infos fraîches et jamais traitées (sur 259 lues)
+   6/10 ✓ « Could we see a modern GTA IV next from Rockstar? »
+   7/10 ✓ « GTA VI Has A Bird That Can Crash The Entire Game... »
+   8/10 ✗ déjà publiée « GTA VI Nears 60 Million Copies Sold As It Dominates Charts 3 Weeks On! »
    8/10 ✗ déjà publiée « New GTA VI Update Released, Full 1.0.3.1 Patch Notes Revealed!  »
    8/10 ✗ déjà publiée « New GTA VI Update Released, Full 1.0.3.1 Patch Notes Revealed! »
-   7/10 ✗ déjà publiée « GTA VI désormais jouable sans console sur certains téléviseurs Samsung »
-   8/10 ✓ « Iraq's media regulator bans Grand Theft Auto VI, state media reports »
-   7/10 ✓ « GTA VI Internet Traffic Hits 33.03 Tbps Record »
-   4/10 ✗ pas une news « ANANTA : GAMEPLAY HALLUCINANT 🤯 L'Open World qui mélange GTA 6, SPIDER »
-   7/10 ✗ déjà publiée « Grand Theft Auto VI Now Streams On Samsung Smart TVs Through Xbox Clou »
-   7/10 ✗ déjà publiée « Vous pouvez désormais jouer à GTA 6 sans avoir besoin de console, mais »
-   7/10 ✗ déjà publiée « Vous pouvez désormais jouer à GTA 6 sans avoir besoin de console, mais »
-   6/10 ✓ « GTA 6 took first place on both PS5 download charts in November, and GT »
-   2/10 ✗ pas une news « GTA 6 : quels trophées se débloquent seuls et lesquels préparer dès le »
-   6/10 ✗ déjà publiée « Ce petit détail dans GTA VI est loin d’être passé inaperçu en Chine »
-   5/10 ✗ trop faible (mini 6) « Rockstar Games Launcher Updated Removes Old In-Game Overlay, Patch Not »
-   5/10 ✗ pas une news « J'ai suivi un PNJ pendant 24h dans GTA 6 : Jusqu'où va vraiment l'IA ? »
-   2/10 ✗ pas une news « GTA 6: Should you shoot Mendez in GTA 6? »
-   4/10 ✗ trop faible (mini 6) « Mâcon. La musique du jeu vidéo Grand Theft Auto VI à la Disquerie de M »
-   8/10 ✓ « Leon Kennedy et Lucia Caminos intègrent le top 10 des personnages de j »
-   1/10 ✗ pas une news « Astuces GTA 6 : nos guides et soluces pour avancer à Leonida »
-   4/10 ✗ trop faible (mini 9) « Le studio Camouflaj (Batman Arkham Shadow) renaît de ses cendres après »
-   7/10 ✗ trop faible (mini 9) « PlayStation demande aux éditeurs de passer leurs commandes de disques  »
-GAMING · 5 infos retenues, meilleure : « Iraq's media regulator bans Grand Theft Auto VI, state media reports » (8/10)
-  article · reuters.com
-  article · 43 caractères lus
-  ⏭️ article illisible, info écartée : « Iraq's media regulator bans Grand Theft Auto VI, state media »
-  article · 6000 caractères lus
+   6/10 ✓ « Someone found a hidden message buried in one of GTA 6's radio broadcas »
+   5/10 ✗ trop faible (mini 6) « ADA NPC INDONESIA DI GTA VI 🤯😹 »
+   7/10 ✓ « GTA 6 PC hopium surges as 44 Rockstar ValveTestApps appear on Steam ah »
+   3/10 ✗ pas une news « All The Last of Us Easter Eggs in GTA 6—We Came Together JoySystem Gam »
+   3/10 ✗ pas une news « How to play the GTA 6 SAW challenge »
+   8/10 ✓ « GTA 6 PC Reveal Believed Imminent After Rockstar Steam Updates »
+   2/10 ✗ pas une news « Where to find the coolest GTA 6 Buckingham Windsor Drop »
+   3/10 ✗ pas une news « How to Find and Trigger the Scarface Easter Egg in GTA 6—Little Friend »
+   5/10 ✗ trop faible (mini 6) « Obsession Star Inde Navarrette Played GTA 6 to Calm Down Before Her Go »
+   8/10 ✗ déjà publiée « You Can Now Play GTA VI Without a Console And Here’s How »
+   6/10 ✓ « Rockstar explains why GTA 6 NPCs call police so quickly to report your »
+   8/10 ✗ déjà publiée « GTA 6 est désormais jouable sans console, via les télé connectés Samsu »
+   2/10 ✗ pas une news « Elegy 1990 GTA 6 : Où trouver cette voiture et comment récupérer la ve »
+   6/10 ✓ « On a découvert ce qui ressemble à une grosse théorie du complot dans G »
+   8/10 ✗ déjà publiée « Vous pouvez désormais jouer à GTA 6 sans avoir besoin de console, mais »
+   6/10 ✗ trop faible (mini 9) « CD Projekt Red fait le point sur l’IA et veut embaucher plus de gens,  »
+GAMING · 7 infos retenues, meilleure : « GTA VI Has A Bird That Can Crash The Entire Game... » (7/10)
+  photo · échec : image trop petite (48x48)
   photo · 1 image(s) : 1200x675
-  contexte · 2 complément(s) : GTA BOOM, LA VOIX DU NORD
+  contexte · 3 complément(s) : @ROCKSTARINTEL, ROCKSTAR INTEL
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « GTA 6 Lucia Caminos gameplay » (13510 likes) : you heard gta 6’s lucia in gta online years ago
+  vidéo · recherche X « GTA 6 bird crash Yomo » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « bird crash » (177 likes) : the miniature christmas eve delivery 
 
-that blackjack dealer
-  vidéo · téléchargée (42 s, 8 Mo)
-  vidéo · 40 images analysées, texte incrusté sur 37
-  couverture · video@14s · zoom 1.0 · propre
-  carrousel prêt : « Lucia Caminos intègre le top 5 de Pornhub en 2026 » (3 slides)
-  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (11.7 s)
-  voix · 11.7 s → accélérée ×1.06 (11.0 s)
-  vidéo · 14 images analysées, texte incrusté sur 14
-  vidéo · temps forts : 7 passages (6s, 11s, 16s, 21s, 24s, 28s, 36s) sur 42 s
-  reel · 12.6 s · 8 plans dont 8 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DguYNz1jhEl/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DguYQJsBFwb/
+seedance 2.5 on @tapnow_ai
+
+pro
+  vidéo · téléchargée (30 s, 7 Mo)
+  vidéo · 30 images analysées, texte incrusté sur 4
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Un pigeon plante tout le jeu dans GTA VI » (4 slides)
+  voix · contrôle OK (94%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (8.1 s)
+  vidéo · 12 images analysées, texte incrusté sur 2
+  vidéo · temps forts : 6 passages (9s, 11s, 14s, 18s, 21s, 27s) sur 30 s
+  reel · 9.8 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgupU3VDl8V/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgupW_GiL4W/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 3 s
