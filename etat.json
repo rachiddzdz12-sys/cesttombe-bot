@@ -1,15 +1,5 @@
 {
  "vus": {
-  "x:2125626062629421141": "2026-11-25T17:02:51.764092+00:00",
-  "web:google news:CBMiigFBVV95cUxPRWFQSnBsRnM3aGdFdWpleG9PWWV2Tk83dWxRc0t5bDlHanhCTmlJb18tMHVyeWZ6VGszRml5NS1FN0JtaVFRdUR6QUtLSHk5Rks5MTJPQVNoSUltcURPeHNyWi1nb0o0c190SC1Kc0FPM2wxcUZRV1M3SVE5aUhZSTBqRFgydXNzZUE": "2026-11-25T17:02:51.764092+00:00",
-  "web:insider gaming:https://insider-gaming.com/?p=241866": "2026-11-25T17:02:51.764092+00:00",
-  "web:google actu:CBMiyAFBVV95cUxOS2hqTzExcWt6bkRzalZFUk1WUm1yakl0X2hXR2pGaDBfNFY5UExDMm1KMXkyTjRtUTNpMjBCQXQ1ajVKamJhRmNLdVE5bUpQeGhHVUVjeE1EeGUxMktHbGN1QlFSaFV4TnRwRGtiTEFRU0haX01EZDFSQk5BamlDWUE1elh6RnpwUVlFWGIyOGNuWkRXYXg0S0t5TzdBRGszMTNvWTJ1TG53Y09laG5fZi1BNUVCY2RvWEtGZUdOR1lmSURpS2Z0Mg": "2026-11-25T17:02:51.764092+00:00",
-  "web:gamesradar:mWjFLFYJMEe9uhnFXphNGH": "2026-11-25T17:02:51.764092+00:00",
-  "web:google news:CBMilwFBVV95cUxNUjRFNTVVM0lwZkN6RXZjclFtVGM1cjJpdVFhemtsLVVHNGNsQzAzejFESjFmWnE1VlFzcEgtSWktNFRPOVhOMFdtcnpzZE9jUExyc0E3UXY0WHdYX1pleV9HU0x2RkFaY08ydGFNUzhhZG5FSFBNakoyVzB5WTdpYXJWZXRWa3J2bnhTWFR4WXFYSXFJUHpB": "2026-11-25T17:02:51.764092+00:00",
-  "web:insider gaming:https://insider-gaming.com/?p=241840": "2026-11-25T17:02:51.764092+00:00",
-  "ag:https://www.actugaming.net/?p=836001": "2026-11-25T17:02:51.764092+00:00",
-  "ag:https://www.actugaming.net/?p=835996": "2026-11-25T17:02:51.764092+00:00",
-  "web:google news:CBMipgFBVV95cUxQaWxvS3Q0QVluRW5WN1JseElIRHFjRGhqSkRzRGdsQS1jNllSN0JUa0tmTTR2X0cwUXpyR3R0ZWc0bjVNdktobGdocFJVWG5VT2xMVlNrVEZ6S3pSOXNJRUFIWjZTengxLUJFMUZNOGFqZURhWXVpQzQ5aFJPN2tsbDFHWjZjTmIxVHY2Q3JUWW5vT3d5NEpuR2l0U2dyMWtZbkJjeFN3": "2026-11-25T17:02:51.764092+00:00",
   "web:google news:CBMicEFVX3lxTE5Tb245al9QNzMwUjA4aEMteEcyYm83VDF1ei1kU1pMN01CMXIweUt5ZVpvSmg0YUVUaGxXdFc4QlVTZERKTm9UY1IwX0ZVWnNMbi1MdFBuLW1FaGxLM2o3T0FIMVFzMjZmeWo5LXc2N0s": "2026-11-25T18:31:45.660440+00:00",
   "web:google actu:CBMi0gFBVV95cUxPSnh6UjFuUXJyU0xqcGV2T3doWnZOMnF6aTVTOEpaVnlIcW1QY2pPYkpRVTJJUG1PeG5jaTVyWTB2djVIakRsWEdPRDRIVkRIYVVfeFRyYWJyUVgwZjFmZmlpX3JmcWowcnB3X2JzbEdXRmVLY1J1WkJUNWUxeWlHNWtfaGhzcHAwd3pCRXJOa3FwaEwxMTU1WUpuUFpHYjJueVdtMDVSYXFaWmdzSWhaZHh5WHd1NHY4V2tpSGZVYmVuTDM4Nl9XX3JOMFpKV1dkSXc": "2026-11-25T18:31:45.660440+00:00",
   "web:insider gaming:https://insider-gaming.com/?p=241871": "2026-11-25T18:31:45.660440+00:00",
@@ -1169,17 +1159,30 @@
   "ag:https://www.actugaming.net/?p=841020": "2026-12-09T15:31:36.643654+00:00",
   "ag:https://www.actugaming.net/?p=840966": "2026-12-09T15:31:36.643654+00:00",
   "ag:https://www.actugaming.net/?p=840959": "2026-12-09T15:31:36.643654+00:00",
-  "web:google actu:CBMi1wFBVV95cUxNalNtbG1qM3RqTnpJLTFZVVBGVDlqaU15NS1Zd0p4dDZlVmQzRzRqcEpDUy1pSDVYVzlfZlRHUVdxejhvY0JmS3lJNTV3ZnRQQThRdldhT3lBekUyd0cyTDZTYUxsRXZ4X2d2a3Y5Qms0NEUtX2NtOXFkV0EwT0ZiUkwtaXVVYzVIeXZoaEJ5VGxuVVRqUjV0eWtKdEpVNmlJME1QTk1Sb1QwWjVja1ZsNGV2c05SekljWWc4bUUxNGY0d0xYdkVsaWdpSFhNMW0xbXJuaGl0Yw": "2026-12-09T15:31:36.643654+00:00"
+  "web:google actu:CBMi1wFBVV95cUxNalNtbG1qM3RqTnpJLTFZVVBGVDlqaU15NS1Zd0p4dDZlVmQzRzRqcEpDUy1pSDVYVzlfZlRHUVdxejhvY0JmS3lJNTV3ZnRQQThRdldhT3lBekUyd0cyTDZTYUxsRXZ4X2d2a3Y5Qms0NEUtX2NtOXFkV0EwT0ZiUkwtaXVVYzVIeXZoaEJ5VGxuVVRqUjV0eWtKdEpVNmlJME1QTk1Sb1QwWjVja1ZsNGV2c05SekljWWc4bUUxNGY0d0xYdkVsaWdpSFhNMW0xbXJuaGl0Yw": "2026-12-09T15:31:36.643654+00:00",
+  "x:2130724407220064739": "2026-12-09T18:01:54.737804+00:00",
+  "x:2130709307809210755": "2026-12-09T18:01:54.737804+00:00",
+  "x:2130694208558366915": "2026-12-09T18:01:54.737804+00:00",
+  "x:2130377118723023051": "2026-12-09T18:01:54.737804+00:00",
+  "x:2130362019316748618": "2026-12-09T18:01:54.737804+00:00",
+  "x:2130263623138152673": "2026-12-09T18:01:54.737804+00:00",
+  "x:2130331024228057561": "2026-12-09T18:01:54.737804+00:00",
+  "x:2130212716703015005": "2026-12-09T18:01:54.737804+00:00",
+  "x:2130247258788491293": "2026-12-09T18:01:54.737804+00:00",
+  "x:2130541776725504357": "2026-12-09T18:01:54.737804+00:00",
+  "web:google news:CBMimwFBVV95cUxPMm04clV4NXVUMGt4NkpxdnNxS18xLV9wbFZtUnhLczJNdUdkbnZfalp3eGh4VG94VHRqVTR1a1NfcEs0ai1wZWRKQVRsUHF0VVdqc3V2WVNEWUE5bWM3M19IMnB0aTI4UEVZeGtkNHEzLWpDMkk4MkRfSUNqVkZFeHJ5VmVDeEJHa2t5YUJhdDUxUEFuME9pSHp3UQ": "2026-12-09T18:01:54.737804+00:00",
+  "web:google news:CBMitAFBVV95cUxOUW5Eek1ENzZoWWNybTk2YUI5aEdWeXotck84clItLVJQTTc4U2hoSUk1X3g0TXN6N2RKQThtNjBVRG1KcE1GcVRRMldJbmFCRVFKblFvdkljbk8weFlaYWJiU3EwN1FfTkdURHZ4VGZfVjNkUFJwdTV1U05aanRSNjRfNm9oeWwzYVlHb29KcGU2d0xuOE94RWRELV9iS3pnRGczUFJySDBfQVlWQ2xhUGdwemY": "2026-12-09T18:01:54.737804+00:00",
+  "web:google news:CBMihwFBVV95cUxNUXN4eUl3SnJ3c3VWYkRScXV6bEgwZk1uREVGSUNHOGh4UGV3QzZnVTg2Njlwc0NGVjJZbnp2Sjhuc2lSTzJyUXdrTmR0TkZpYnBScjhUVmhiUElCSzhNVS15X21CSHQtdngybURJdTVteUNLeTlOd2dYdllEdzlIRzBBT0psd0k": "2026-12-09T18:01:54.737804+00:00",
+  "web:rockstar intel:https://rockstarintel.com/?p=45451": "2026-12-09T18:01:54.737804+00:00",
+  "web:google news:CBMiowFBVV95cUxPeFUyR3Fnc05QdkVzOTBKVl9OZ0tLdzZEMl94eWZnRXdKN3lQTjFGSHFnSGtrdHlKVnpDSEdGSG1EZmJyN2dxaVNzblNZNG1DMGVxbW1PdG1UcUU5UG41WFhDM0lXVHM5NGpfakpEeFppWHlsWGpGS2NJYzBGeVEtTFR0azNic21JVy02Q203YUFLeXUtdG5tQVdmaDJZdTlxMGlZ": "2026-12-09T18:01:54.737804+00:00",
+  "ag:https://www.actugaming.net/?p=841237": "2026-12-09T18:01:54.737804+00:00",
+  "ag:https://www.actugaming.net/?p=841230": "2026-12-09T18:01:54.737804+00:00",
+  "ag:https://www.actugaming.net/?p=841031": "2026-12-09T18:01:54.737804+00:00",
+  "x:2130648910230347812": "2026-12-09T18:01:54.737804+00:00",
+  "x:2130451479932678614": "2026-12-09T18:01:54.737804+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-is-already-winning-game-of-the-year-awards-before-the-game-awards-1c09": "2026-12-09T18:01:54.737804+00:00"
  },
  "publies": [
-  {
-   "ts": "2026-11-13T10:31:25.410807+00:00",
-   "categorie": "RAP FR",
-   "titre": "Ninho s'attaque encore à son ancien producteur",
-   "source_id": "ig:18173910106464023",
-   "lien": "https://www.instagram.com/p/DfrbLuHFKuX/",
-   "reel": "https://www.instagram.com/reel/DfrbUsjjLuB/"
-  },
   {
    "ts": "2026-11-13T13:02:19.609318+00:00",
    "categorie": "GAMING",
@@ -3803,13 +3806,22 @@
    "lien": "https://www.instagram.com/p/Dgu6fXRneBA/",
    "reel": "https://www.instagram.com/reel/Dgu6g2DNxep/",
    "story": "18132719612296263"
+  },
+  {
+   "ts": "2026-12-09T18:01:54.737804+00:00",
+   "categorie": "GAMING",
+   "titre": "GTA VI domine déjà les récompenses de l'année 2026",
+   "source_id": "web:gta boom:https://www.gtaboom.com/gta-6-is-already-winning-game-of-the-year-awards-before-the-game-awards-1c09",
+   "lien": "https://www.instagram.com/p/DgvMDrQF6zs/",
+   "reel": "https://www.instagram.com/reel/DgvMFsHsq2F/",
+   "story": "18070211054518207"
   }
  ],
  "x_mois": {
   "mois": "2026-12",
-  "tweets": 1064
+  "tweets": 1092
  },
  "x_recherches": {
-  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-09T13:02:01.416301+00:00"
+  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-09T18:02:20.954109+00:00"
  }
 }
