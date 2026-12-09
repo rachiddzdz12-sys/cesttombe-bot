@@ -1,1 +1,70 @@
-Pas de post : hors horaires (09:01 à Paris)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (15 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → 10 tweets lus, 1 gardés (ce mois : 747 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 9 gardés (ce mois : 757 / 9000)
+X · @Rapunchline → 2 tweets lus, 2 gardés (ce mois : 759 / 9000)
+X · @SpotifyFrance → 3 tweets lus, 3 gardés (ce mois : 762 / 9000)
+22 infos fraîches et jamais traitées (sur 51 lues)
+   8/10 ✓ « 🚨ISK annonce la sortie d’un NOUVEAU PROJET  »
+   0/10 ✗ pas une news « 🚨 ISHOWSPEED A VÉCU LE LIVE LE PLUS ALÉATOIRE DE SA CARRIÈRE EN CHINE  »
+   0/10 ✗ pas une news « 🚨 SURRÉALISTE !  »
+   0/10 ✗ pas une news « 🚨 ISHOWSPEED EST L’HOMME QUI SE RAPPROCHE LE PLUS DE MICHAEL JACKSON ! »
+   0/10 ✗ pas une news « 🚨 ALERTE !  »
+   7/10 ✓ « 🚨 HEUSS L'ENFOIRÉ A QUITTÉ LE PAYS À CAUSE DE CAMBRIOLAGES »
+   6/10 ✓ « 🚨 RÉMY PARLE DE SA DÉPRESSION ET DE SA PERTE DE POIDS DIFFICILE »
+   0/10 ✗ pas une news « On écoute quoi cette semaine comme podcasts ? »
+   7/10 ✓ « Après un weekend d’écoute, voici les cinq morceaux les plus écoutés d’ »
+   6/10 ✓ « Mauvais Djo a offert un show d’exception hier soir au Cirque d’Hiver B »
+   0/10 ✗ pas une news « Kai cenat annonce la diffusion des 15 films »
+   7/10 ✓ « Timar, Josman, Vacra et Gims... Toute l'actu du jour est dans le Flash »
+   6/10 ✓ « STAVO - FREESTYLE BOOSKA-FLEUVE  »
+   9/10 ✓ « 🚨MOMENT HISTORIQUE  »
+   8/10 ✓ « Alpha Wann dévoile la D.A de son projet 🖼️ »
+   9/10 ✗ déjà publiée « MAIS QUI LE PEUT ?! »
+   9/10 ✗ déjà publiée « Ninho marque encore l’histoire 👑 »
+   7/10 ✓ « Kid Cudi et Ye bientôt en studio ? »
+   7/10 ✓ « Lacrim a parfois regretté le nom qui a bâti sa réputation. »
+   8/10 ✓ « 🚨INCROYABLE 🤯 »
+   9/10 ✗ déjà publiée « 🚨NOUVELLE COUPE DE CHEVEUX, NOUVEL ALBUM »
+   9/10 ✓ « SCH est de retour 🫨 »
+RAP FR · 13 infos retenues, meilleure : « 🚨MOMENT HISTORIQUE  » (9/10)
+  photo · 1 image(s) : 1254x1254
+  contexte · 3 complément(s) : @BOOSKA_P, @RAP.MINUTE, @RAPFRACTUSOFFICIEL
+  visuels · deezer « Ninho » → 4 image(s)
+  vidéo · trouvée sur X « Ninho Stade de France concert » (2388 likes) : 🚨🚨 historique 
+
+ninho annonce 2 concerts supplémentaires au stade de f
+  vidéo · téléchargée (20 s, 1 Mo)
+  vidéo · 20 images analysées, texte incrusté sur 7
+  couverture LE BRUIT · video@0s · plein
+  carrousel prêt : « Ninho va réaliser 8 concerts au Stade de France » (4 slides)
+  voix · ⚠️ refaite, texte différent (67%) : « Ninho devient le quatrième artiste à faire 8 concerts au Stade de France. Il rejoint des légendes avec 480 000 places. Tu penses qu'il va remplir toutes les dat »
+  voix · contrôle OK (98%, essai 2, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (8.1 s)
+  reel LE BRUIT · 12.7 s · 4 plans · vidéo de la source en fond (cadre, 12.7 s) · voix + son de la vidéo
+  ⏭️ déjà publié sur le compte (https://www.instagram.com/p/DgsmwfQDgMd/) : on passe
+  photo · 1 image(s) : 1080x1375
+  contexte · 1 complément(s) : @RAPFRACTUSOFFICIEL
+  visuels · deezer « SCH » → 4 image(s)
+  vidéo · recherche X « ['sch rappeur', 'sch interview', 'sch nouveau titre'] » : rien qui montre vraiment le sujet
+  vidéo · recherche X « ['sch rappeur', » : rien qui montre vraiment le sujet
+  vidéo · officielle @sch (https://www.instagram.com/reel/Dgr2yJmoMoi/)
+  vidéo · téléchargée (65 s, 4 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 5
+  couverture LE BRUIT · video@1s · haut
+  carrousel prêt : « SCH annonce son nouvel album Souviens-toi demain » (5 slides)
+  voix · contrôle OK (100%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (9.6 s)
+  vidéo · 14 images analysées, texte incrusté sur 0
+  vidéo · temps forts : 7 passages (4s, 8s, 20s, 29s, 36s, 41s, 54s) sur 65 s
+  reel LE BRUIT · 12.7 s · 5 plans · vidéo de la source en fond (cadre, 12.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/DguVKR4j0Ag/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DguVMaYgI1C/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3-flash-preview : surchargé (HTTP 503) · gemini-3-flash-preview : réponse en 28 s · gemini-3-flash-preview : surchargé (HTTP 503) · gemini-3-flash-preview : surchargé (HTTP 503) · gemini-3.1-flash-lite : réponse en 3 s · gemini-3.1-flash-lite : réponse en 4 s
