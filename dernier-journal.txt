@@ -1,1 +1,66 @@
-Pas de post : dernier post il y a 59 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (20 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 10 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 5 infos
+Web · IGN FRANCE → 7 infos
+Web · JEUXVIDEO.COM → 10 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 1058 / 10000)
+X · @RockstarIntel → 0 tweets lus, 0 gardés (ce mois : 1058 / 10000)
+251 infos fraîches et jamais traitées (sur 438 lues)
+   6/10 ✗ déjà publiée « ‘Grand Theft Auto VI’ Streaming on Samsung Smart TVs via Xbox Cloud Ga »
+   7/10 ✓ « GTA 6 Chapter 2 Originally Started Very Differently, Rockstar Reveals »
+   0/10 ✗ pas une news « Grand Theft Auto VI: Where to find the Ferrari SF90 Stradale clone »
+   8/10 ✗ déjà publiée « Adam Silver Addresses Grand Theft Auto VI Impact on NBA as New Video G »
+   7/10 ✓ « GTA 6's Stephen Root Reflects On Being In The Biggest Game Ever And Wo »
+   6/10 ✗ déjà publiée « Plus besoin de console : on peut jouer à GTA 6 sur un téléviseur Samsu »
+   8/10 ✗ déjà publiée « GTA 6 en approche sur PC ? des signaux sur Steam à la veille des Game  »
+   5/10 ✗ trop faible (mini 6) « GTA 6 Has Plenty Of Crap Going On, But You Can’t Actually Take One »
+   0/10 ✗ pas une news « Full GTA 6 Cellerica questline guide and all choices explained »
+   0/10 ✗ pas une news « GTA 6: Can You Get Addicted to Drugs? »
+   0/10 ✗ pas une news « Meet the Colorado connection to Grand Theft Auto VI »
+   0/10 ✗ pas une news « GTA 6 Trading Cards: What's in a Box »
+   9/10 ✓ « « GTA VI » interdit en Irak pour son contenu « dangereux » et ses « él »
+   0/10 ✗ pas une news « One of the few GTA 6 PS5 bundles we’ve found is now $80 off at Walmart »
+   0/10 ✗ pas une news « Chronique : Vous pouvez finir GTA 6 SANS TUER qui que ce soit »
+   0/10 ✗ pas une news « Chronique : GTA 6 vraiment plus beau sous DLSS 5 »
+   0/10 ✗ pas une news « How to get all 16 Girlypop Standout Vehicles in GTA 6 »
+   6/10 ✗ déjà publiée « GTA VI en streaming sur les télés Samsung : plus besoin de console ! »
+   7/10 ✗ déjà publiée « 12-Team College Football Playoff Snake Draft! + GTA 6 Hurts NFL Rating »
+   9/10 ✗ déjà publiée « GTA VI has been banned in the first country in the world – selling the »
+   6/10 ✗ trop faible (mini 9) « Le film Sonic 4 nous fait voyager dans le temps dans sa première bande »
+   7/10 ✗ trop faible (mini 9) « Injustice 3 est victime d’une nouvelle fuite avec des images qui sembl »
+   6/10 ✗ trop faible (mini 9) « Repoussé à 2028, l’anime Ghost of Tsushima: Legends dévoile un premier »
+GAMING · 3 infos retenues, meilleure : « « GTA VI » interdit en Irak pour son contenu « dangereux » et ses « éléments con » (9/10)
+  article · parismatch.com
+  article · 2019 caractères lus
+  photo · 1 image(s) : 1600x1067
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche « GTA 6 gameplay » trop vague : pas de vidéo
+  vidéo · trouvée sur X « GTA 6 gameplay » (8490 likes) : i analyzed full playthroughs of each gta game's story on a second to s
+  vidéo · téléchargée (7 s, 0 Mo)
+  vidéo · 7 images analysées, texte incrusté sur 7
+  couverture · photo1 · zoom 1.12 · PAS PROPRE
+  carrousel prêt : « GTA VI interdit en Irak pour son contenu dangereux » (4 slides)
+  voix · contrôle OK (100%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.8 s)
+  reel · 11.5 s · 7 plans dont 7 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dgu6fXRneBA/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dgu6g2DNxep/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 15 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 9 s
