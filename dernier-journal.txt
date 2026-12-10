@@ -1,1 +1,64 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → HTTP 429
+Web · BING ACTU → 11 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 3 infos
+Web · IGN FRANCE → 9 infos
+Web · JEUXVIDEO.COM → 12 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 1146 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1156 / 10000)
+155 infos fraîches et jamais traitées (sur 351 lues)
+   9/10 ✓ « Rockstar Games sources claim GTA Online for GTA VI is 6 months away, p »
+   6/10 ✗ déjà publiée « GTA VI has been banned in Iraq »
+   0/10 ✗ pas une news « Invetero Coquette D10 GTA 6 : Où trouver cette voiture pour Randy ? »
+   7/10 ✓ « GTA 6 : le chapitre 2 aurait pu commencer tout autrement, Rockstar exp »
+   9/10 ✗ déjà publiée « GTA 6 Online apparemment à des mois d'écart, Rockstar ne sentant aucun »
+   9/10 ✗ déjà publiée « GTA 6 Online : plusieurs sources indiquent de mauvaises nouvelles pour »
+   7/10 ✓ « GTA 6 : une actrice de The Walking Dead a participé au jeu, mais elle  »
+   9/10 ✗ déjà publiée « Le mode multijoueurs de «GTA VI» devra attendre »
+   0/10 ✗ pas une news « Portail Vice City GTA 6 : comment retourner en 2002 et récupérer la ch »
+   8/10 ✓ « GTA 6 a déjà reçu 67 prix du « Jeu de l'année » »
+   0/10 ✗ pas une news « Immatriculer une voiture dans GTA 6 : prix, Moses, Pay 'n' Spray… comm »
+   9/10 ✗ déjà publiée « GTA 6 Online : vous attendez le mode multijoueur avec impatience ? On  »
+   9/10 ✗ déjà publiée « GTA 6 Online : la mauvaise nouvelle se confirme, les joueurs vont être »
+   6/10 ✓ « Les bugs les plus gênants de GTA 6 disparaissent »
+   6/10 ✓ « 2 500 € pour une PS5 Pro et GTA 6 : jusqu'où ira la folie des revendeu »
+   9/10 ✗ déjà publiée « GTA 6 Online Might Not Arrive Until Summer 2027 Or Later »
+   8/10 ✓ « Travis Scott a été aperçu en train de tourner un clip à Miami avec Man »
+   8/10 ✗ déjà publiée « Travis Scott a été aperçu en train de tourner un clip à Miami avec Man »
+   9/10 ✗ déjà publiée « GTA 6 Online : le mode multijoueur ne sortirait pas avant l’été 2027 »
+   7/10 ✓ « Xbox : 70 consoles vendues en novembre malgré GTA VI ! Une marque à l’ »
+   7/10 ✗ trop faible (mini 9) « Game Awards 2026 : où et quand regarder la cérémonie qui récompense le »
+   5/10 ✗ trop faible (mini 9) « Plusieurs jeux Disney fuitent juste avant les Game Awards, avec quelqu »
+GAMING · 8 infos retenues, meilleure : « Rockstar Games sources claim GTA Online for GTA VI is 6 months away, potentially » (9/10)
+  photo · échec : image trop petite (48x48)
+  photo · 1 image(s) : 1200x675
+  contexte · 3 complément(s) : @ROCKSTARINTEL
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · trouvée sur X « GTA 6 online gameplay trailer » (444 likes) : new gta vi online gameplay detail leaked! https://t.co/biofco503f
+  vidéo · téléchargée (13 s, 2 Mo)
+  vidéo · 13 images analysées, texte incrusté sur 13
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Des sources affirment que GTA Online pour GTA VI serait a six mois » (3 slides)
+  voix · contrôle OK (100%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (6.9 s)
+  reel · 8.6 s · 5 plans dont 5 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dgw8wcJDrZf/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dgw8ylptSjF/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 7 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s
