@@ -1,1 +1,47 @@
-Pas de post : hors horaires (09:01 à Paris)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (15 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → 10 tweets lus, 2 gardés (ce mois : 824 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 10 gardés (ce mois : 834 / 9000)
+X · @Rapunchline → 2 tweets lus, 2 gardés (ce mois : 836 / 9000)
+X · @SpotifyFrance → 0 tweets lus, 0 gardés (ce mois : 836 / 9000)
+18 infos fraîches et jamais traitées (sur 50 lues)
+   2/10 ✗ pas une news « 🚨C’EST PEUT-ÊTRE LE MEILLEUR FESTIVAL À FAIRE CET ÉTÉ 👀 »
+   0/10 ✗ pas une news « 🚨 LE RÉALISME DE GTA 6 A DES LIMITES ! »
+   7/10 ✓ « 🚨 ALERTE GÉNÉRALE !! »
+   0/10 ✗ pas une news « 🚨 C’EST OFFICIELLEMENT LA FIN DU PHYSIQUE !  »
+   0/10 ✗ pas une news « 🚨 J’AI UNE TRÈS MAUVAISE NOUVELLE !!  »
+   0/10 ✗ pas une news « 🚨 TRISTE NOUVELLE !  »
+   0/10 ✗ pas une news « 🚨 ALERTE !  »
+   7/10 ✓ « 🚨 ALPHA WANN FREESTYLE »
+   8/10 ✓ « 🚨 KOBA LAD REJUGÉ AUJOURD'HUI ET DEMAIN »
+   2/10 ✗ pas une news « 🏆 Qui est le plus grand fan de Mauvais Djo ? On a demandé à opaphilo d »
+   6/10 ✓ « VEVO va bientôt tirer sa révérence. »
+   3/10 ✗ pas une news « 👀 Orelsan au milieu de son public à l’Accor Arena, au plus près de ses »
+   6/10 ✓ « Guy2bezbar feat Mauvais Djo, Yamê x Phazz... Toute l'actu du jour est  »
+   8/10 ✓ « SCH s’est confié en story sur son prochain album, « Souviens-toi demai »
+   2/10 ✗ pas une news « Gradur sait comment remplir son zénith 😭 »
+   2/10 ✗ pas une news « 🚨C’EST PEUT-ÊTRE LE MEILLEUR FESTIVAL À FAIRE CET ÉTÉ »
+   0/10 ✗ pas une news « 24H AVEC CÉDRIC DOUMBÉ À DUBAÏ AVANT SON COMBAT FACE À JAKE PAUL ! »
+   9/10 ✗ déjà publiée « Pluie de certifications sur le rap français 💿 »
+RAP FR · 6 infos retenues, meilleure : « 🚨 KOBA LAD REJUGÉ AUJOURD'HUI ET DEMAIN » (8/10)
+  photo · 1 image(s) : 908x908
+  contexte · 1 complément(s) : @BOOSKA_P
+  visuels · deezer « Koba Lad » → 5 image(s)
+  vidéo · recherche X « Koba Lad tribunal Paris » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Koba Lad » : rien qui montre vraiment le sujet
+  vidéo · @kobalad : compte introuvable ou trop petit, pas de vidéo officielle
+  couverture LE BRUIT · photo1 · plein
+  carrousel prêt : « Koba Lad rejugé en appel à Paris » (5 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (6.8 s)
+  reel LE BRUIT · 7.9 s · 4 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dgw5Wo1DpyR/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dgw5YbMxn03/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 3 s
