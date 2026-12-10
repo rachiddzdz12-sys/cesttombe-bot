@@ -1,1 +1,55 @@
-Pas de post : dernier post il y a 89 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (15 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → 10 tweets lus, 2 gardés (ce mois : 878 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 5 gardés (ce mois : 888 / 9000)
+X · @Rapunchline → 4 tweets lus, 4 gardés (ce mois : 892 / 9000)
+X · @SpotifyFrance → 4 tweets lus, 4 gardés (ce mois : 896 / 9000)
+25 infos fraîches et jamais traitées (sur 51 lues)
+   0/10 ✗ pas une news « 🚨 INCROYABLE !!  »
+   0/10 ✗ pas une news « 🚨 ROCKSTAR GAMES A RÉVÈLÉ DE NOUVEAUX HALLUCINANTS SUR LA CRÉATION DE  »
+   0/10 ✗ pas une news « 🚨 ISHOWSPEED A RÉALISÉ UN RÊVE DE GOSSE AUJOURD’HUI ! »
+   0/10 ✗ pas une news « 🚨 UN JOUEUR GAY DE GTA 6 AFFIRME AVOIR CONSTATÉ UNE DIMINUTION DE SON  »
+   5/10 ✗ trop faible (mini 6) « 🚨 PNL &amp; LA PALESTINE »
+   6/10 ✓ « 🚨 RK S'EXPRIME SUR LES TENTATIVES DE RACKET QU'IL A SUBIES »
+   7/10 ✓ « 🚨 ALPHA WANN FREESTYLE »
+   8/10 ✓ « Boss Lady ✨ »
+   8/10 ✓ « Après un weekend d’écoute, voici les cinq morceaux les plus écoutés d’ »
+   4/10 ✗ trop faible (mini 6) « Quand Gims improvisait dans la rue avec un guitariste, même Loris a ch »
+   8/10 ✓ « Le SCH d’A7 est bel et bien de retour 🤯 »
+   7/10 ✓ « SCH est de retour avec un nouveau titre extrait de son nouvel album  »
+   3/10 ✗ pas une news « Le deuxième épisode d’Alive avec Ronisia, c’est maintenant disponible  »
+   0/10 ✗ pas une news « Les aventures de Dunk et Egg continue »
+   0/10 ✗ pas une news « Gagne une PEINTURE de la cover d’album de ton choix réalisée par ART.E »
+   6/10 ✓ « Theodora fait ses premiers pas dans la fiction. »
+   3/10 ✗ pas une news « 📸 En 2026, les covers digitales ont clairement passé un cap.  »
+   6/10 ✓ « Alpha Wann, ou le seul mec de France à placer et à faire rimer Bérangè »
+   4/10 ✗ trop faible (mini 6) « Nono La Grinta avait déjà une petite personnalité devant les caméras 😭 »
+   3/10 ✗ pas une news « Le 93, meilleur centre de formation du foot et du rap ? »
+   9/10 ✓ « On sait pourquoi la Sexion d’assaut n’est jamais revenue 😕 »
+   8/10 ✓ « 🚨Les sorties de la semaine et à minuit (Encore une semaine de zinzin)  »
+   7/10 ✓ « Un nouvel extrait inédit de Laylow fait déjà surface sur internet 👀 »
+   8/10 ✗ déjà publiée « Koba LaD risque 2 ans de prison ferme 🥶 »
+   8/10 ✓ « 🌴 Travis Scott a tourné un clip à Miami avec Manni L. Perez, l’actrice »
+RAP FR · 12 infos retenues, meilleure : « On sait pourquoi la Sexion d’assaut n’est jamais revenue 😕 » (9/10)
+  photo · 1 image(s) : 1080x1375
+  visuels · deezer « Sexion d'assaut » → 6 image(s)
+  vidéo · trouvée sur X « Sexion d assaut interview Barack Adama » (2616 likes) : barack adama (sexion d’assaut), producteur de tayc, avait un message p
+  vidéo · téléchargée (74 s, 9 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 40
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « Barack Adama explique pourquoi la Sexion d'assaut n'est jamais revenue » (3 slides)
+  voix · contrôle OK (95%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (4.6 s)
+  vidéo · 14 images analysées, texte incrusté sur 14
+  vidéo · temps forts : 7 passages (2s, 30s, 36s, 40s, 44s, 56s, 66s) sur 74 s
+  reel LE BRUIT · 12.7 s · 2 plans · vidéo de la source en fond (cadre, 12.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dgxw7e1Fz9h/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dgxw9kwhi0V/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 9 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s
