@@ -5,9 +5,9 @@ Instagram · @cesttombe.actu (20 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 102 infos
-Web · BING ACTU → 11 infos
+Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE NEWS → HTTP 429
+Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
@@ -15,55 +15,55 @@ Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 4 infos
-Web · IGN FRANCE → 7 infos
-Web · JEUXVIDEO.COM → 10 infos
+Web · IGN FRANCE → 8 infos
+Web · JEUXVIDEO.COM → 14 infos
 Web · INSIDER GAMING → 2 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 1094 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1104 / 10000)
-258 infos fraîches et jamais traitées (sur 452 lues)
-   8/10 ✗ déjà publiée « GTA VI has been banned in Iraq »
-   4/10 ✗ pas une news « Nous avons fait tourner GTA 6 en 60 images par seconde avec le DLSS 5  »
-   7/10 ✓ « GTA 6 Online Is Reportedly Still Pretty Far Away from Releasing, but T »
-   3/10 ✗ pas une news « How Red Dead Redemption 2 Became the Proving Ground for GTA 6 »
-   7/10 ✗ déjà publiée « ‘GTA 6 Lucia’ Nude Searches Drove GTA Up 8,600% on PornHub This Year »
-   7/10 ✓ « GTA VI Online Release Window Is Later Than You Think, Report Claims »
-   4/10 ✗ pas une news « GTA 6 Money Glitch After Patch – How to Duplicate Money »
-   3/10 ✗ pas une news « Here's how much free space GTA 6 needs on PS5 and Xbox Series X|S »
-   8/10 ✓ « GTA 6 Online Reportedly Won’t Release Until At Least Summer 2027 »
-   8/10 ✗ déjà publiée « GTA 6 Online Reportedly Won’t Release Until At Least Summer 2027 »
-   7/10 ✗ déjà publiée « GTA 6 Online reportedly at least 6 months away »
-   6/10 ✓ « Top albums France: la soundtrack de GTA VI #1 pour la 2ème semaine con »
-   7/10 ✓ « Une mystérieuse mise à jour sur Steam pourrait être liée au portage de »
-   7/10 ✗ déjà publiée « Chine. GTA VI : un drapeau de Taïwan visible dans le jeu fait polémiqu »
-   6/10 ✓ « The GTA 6 Relationship System Was Built for Players Who Think "That's  »
-   7/10 ✗ déjà publiée « GTA 6 Online might be further away than fans expected, new report sugg »
-   6/10 ✓ « 'Grand Theft Auto VI': The Festival Review: Cardi B, Travis Scott, and »
-   2/10 ✗ pas une news « What Grand Theft Auto VI says about us »
-   6/10 ✓ « 'Grand Theft Auto VI' Review: 3 Weeks Later, This Is the Greatest Game »
-   5/10 ✗ trop faible (mini 6) « How Michael McDonald Became a Major Part of ‘Grand Theft Auto VI’ »
-   5/10 ✗ trop faible (mini 9) « Day of the Devs (Game Awards 2026) : Le résumé complet de toutes les a »
-   5/10 ✗ trop faible (mini 9) « Demi and the Fractured Dream, l’aventure à la Zelda d’Annapurna, sorti »
-   3/10 ✗ pas une news « EA Sports FC 27 dévoile la treizième Team Of The Week »
-   5/10 ✗ trop faible (mini 9) « Salt and Sacrilege : Cette suite de Salt and Sanctuary revient aux sou »
-   6/10 ✗ trop faible (mini 9) « Twin Peaks revient en jeu vidéo avec une enquête en 32 bits, avec la b »
-GAMING · 8 infos retenues, meilleure : « GTA VI Online Release Window Is Later Than You Think, Report Claims » (7/10)
-  photo · 1 image(s) : 1280x720
-  contexte · 3 complément(s) : GAMESRADAR, GTA BOOM
-  visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « Grand Theft Auto VI online » (953 likes) : gta 6 (gta vi) fully working
-online multiplayer🤩🤩🥳 https://t.co/mltocy
-  vidéo · téléchargée (208 s, 50 Mo)
-  vidéo · 40 images analysées, texte incrusté sur 40
-  couverture · photo1 · zoom 1.0 · propre
-  carrousel prêt : « GTA 6 Online sortira plus tard que prévu » (4 slides)
-  voix · contrôle OK (99%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (10.1 s)
-  vidéo · 14 images analysées, texte incrusté sur 14
-  vidéo · temps forts : 7 passages (36s, 40s, 54s, 116s, 124s, 146s, 178s) sur 208 s
-  reel · 11.8 s · 7 plans dont 7 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DgveCDeGPXy/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgveDjwOGLP/
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 1112 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1122 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 8 gardés (ce mois : 1130 / 10000)
+83 infos fraîches et jamais traitées (sur 262 lues)
+   6/10 ✗ déjà publiée « Rockstar Games sources claim GTA Online for GTA VI is 6 months away, p »
+   5/10 ✗ déjà publiée « GTA VI has been banned in Iraq »
+   2/10 ✗ pas une news « “You can’t be nostalgic for something that happened last month” »
+   6/10 ✓ « An 82-year-old French retiree finds a new passion in GTA VI, as video  »
+   3/10 ✗ pas une news « Basic tip for GTA VI »
+   4/10 ✗ pas une news « Now we have Zombie furries in GTA 6 https://t.co/DcoFLsh0nh »
+   5/10 ✗ pas une news « Un simple lancer de ballon qui déclenche l'apocalypse à Vice Beach la  »
+   5/10 ✗ pas une news « I built a 100% accurate GTA 6 Lucia Dress-Up Studio with 0 generative  »
+   6/10 ✓ « Un joueur passionné a recréé tout GTA 2 en 3D. Voici à quoi cette ress »
+   8/10 ✓ « GTA 6 Lucia Actress and Travis Scott Reportedly Filming Music Video in »
+   1/10 ✗ pas une news « GTA 6 Jason's House Missables: Six Things To Do Before "Tourist Trap"  »
+   1/10 ✗ pas une news « What Happens to Your Money, Guns and Cars When You Die in GTA 6? »
+   1/10 ✗ pas une news « GTA 6 Donnie's H&L .38: Where to Find the Missable Revolver in Chapter »
+   1/10 ✗ pas une news « GTA 6 Over and Out Walkthrough to Finish Pete’s Deliveries Before 8 a. »
+   1/10 ✗ pas une news « GTA 6 Check Out McKittrick Farm Walkthrough: Kyle's Crop Dusting Job »
+   1/10 ✗ pas une news « GTA 6 Cellerica Shamal Location: How to Get Andy's Unique Jet »
+   1/10 ✗ pas une news « How to Complete the Saw Manhunt Easter Egg in GTA 6 and Get the Island »
+   1/10 ✗ pas une news « GTA 6 Steal the Gold Blammer Walkthrough: All 4 Stores and Emilio's Le »
+   1/10 ✗ pas une news « GTA 6 Attend Eddie Acosta's Party Walkthrough: Escape the Roof Without »
+   1/10 ✗ pas une news « How to Get the Free Hunter's Laird 350 Sniper Rifle in GTA 6 »
+GAMING · 3 infos retenues, meilleure : « GTA 6 Lucia Actress and Travis Scott Reportedly Filming Music Video in Miami » (8/10)
+  article · 3838 caractères lus
+  photo · 1 image(s) : 1200x675
+  contexte · 3 complément(s) : DEXERTO, GTA BOOM, INSIDER GAMING
+  visuels · commons_personne « Manni L. Perez » → 0 image(s)
+  visuels · deezer « Travis Scott » → 5 image(s)
+  vidéo · recherche X « Manni L. Perez Travis Scott Miami » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « Manni L. » (1767 likes) : lucia helps jason escape the hospital | gtavi
+
+jason is stuck in a hos
+  vidéo · téléchargée (27 s, 5 Mo)
+  vidéo · 27 images analysées, texte incrusté sur 27
+  couverture · video@14s · zoom 1.25 · propre
+  carrousel prêt : « Lucia de GTA 6 aperçue sur le tournage d'un clip » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (9.3 s)
+  vidéo · 12 images analysées, texte incrusté sur 12
+  vidéo · temps forts : 6 passages (1s, 6s, 14s, 17s, 20s, 22s) sur 27 s
+  reel · 10.9 s · 7 plans dont 7 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgwrsssmHzq/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dgwru_lB1-E/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 7 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
