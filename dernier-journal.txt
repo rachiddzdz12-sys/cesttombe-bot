@@ -1,1 +1,64 @@
-Pas de post : dernier post il y a 59 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → erreur : HTTPSConnectionPool(host='www.gtabase.com', port=443): Read timed out. (read timeout=25)
+Web · GAMEKULT → 3 infos
+Web · IGN FRANCE → 7 infos
+Web · JEUXVIDEO.COM → 13 infos
+Web · INSIDER GAMING → 1 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 1169 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1179 / 10000)
+162 infos fraîches et jamais traitées (sur 320 lues)
+   6/10 ✓ « Rockstar Games Launcher Updated Removes Old In-Game Overlay, Patch Not »
+   7/10 ✗ déjà publiée « Rockstar Games sources claim GTA Online for GTA VI is 6 months away, p »
+   8/10 ✗ déjà publiée « GTA VI, Red Dead Redemption 2 and GTA V are now playable in XBOX Cloud »
+   6/10 ✗ déjà publiée « NEW GTA Online Event Week is LIVE! »
+   7/10 ✗ déjà publiée « GTA VI has been banned in Iraq »
+   0/10 ✗ pas une news « How long does ‘Tie Up Loose Ends’ last in GTA 6? »
+   6/10 ✓ « Miami Dade College Transforms Wolfson Campus Into Vice City For Grand  »
+   0/10 ✗ pas une news « GTA 6: What Do You Lose When You Get Busted? »
+   5/10 ✗ trop faible (mini 6) « GTA 6 on CRT: How Sony's Legendary FW900 Display Suits This Generation »
+   8/10 ✓ « The Game Awards 2026: Live Updates On Winners And Whether GTA 6 Will N »
+   6/10 ✓ « GTA 6 Allows You to Play it Like Older Games But Asks If You Care Abou »
+   0/10 ✗ pas une news « Should you help Mattia in GTA 6? »
+   7/10 ✓ « Grand Theft Auto VI - A Vulgar Display Of Power (Review) »
+   8/10 ✗ déjà publiée « Alinea Analytics now reports that GTA VI has sold 60 million copies »
+   0/10 ✗ pas une news « Where to find a GTA 6 Piccia Furia »
+   0/10 ✗ pas une news « 5 Best GTA 6 YouTube Channels to Watch Between Play Sessions | Read GT »
+   0/10 ✗ pas une news « 'GTA 6': Should you kill or spare Arnold? What to know. »
+   9/10 ✓ « 'GTA VI' blows away entertainment box office sales records, according  »
+   7/10 ✓ « The 'GTA VI' Easter eggs that broke the internet »
+   8/10 ✗ déjà publiée « GTA 6 Is Now Reportedly One Of The Top 10 Best-Selling Games Ever »
+   3/10 ✗ trop faible (mini 9) « Aniimo Saison 2 : nouveau légendaire, nouvelles zones et événements de »
+GAMING · 7 infos retenues, meilleure : « 'GTA VI' blows away entertainment box office sales records, according to Rocksta » (9/10)
+  article · mashable.com
+  article · 2152 caractères lus
+  photo · 1 image(s) : 1200x675
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche « Grand Theft Auto VI gameplay trailer » trop vague : pas de vidéo
+  vidéo · trouvée sur X « GTA 6 gameplay » (8909 likes) : i analyzed full playthroughs of each gta game's story on a second to s
+  vidéo · téléchargée (7 s, 0 Mo)
+  vidéo · 7 images analysées, texte incrusté sur 7
+  couverture · photo1 · zoom 1.12 · propre
+  carrousel prêt : « GTA 6 atteint 3,79 milliards de dollars de ventes » (5 slides)
+  voix · contrôle OK (95%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (8.7 s)
+  reel · 10.3 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DgxfP1vF6X9/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DgxfSEmPWF5/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 3 s
