@@ -1,1 +1,48 @@
-Pas de post : dernier post il y a 179 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (15 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → 10 tweets lus, 1 gardés (ce mois : 946 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 6 gardés (ce mois : 956 / 9000)
+X · @Rapunchline → 5 tweets lus, 5 gardés (ce mois : 961 / 9000)
+X · @SpotifyFrance → 6 tweets lus, 6 gardés (ce mois : 967 / 9000)
+18 infos fraîches et jamais traitées (sur 54 lues)
+   0/10 ✗ pas une news « 🚨 L’IRAK INTERDIT OFFICIELLEMENT GTA 6 ! »
+   0/10 ✗ pas une news « 🚨 CE TWEET DOIT ÊTRE IMPÉRATIVEMENT LU !  »
+   6/10 ✓ « 🚨 RK S'EXPRIME SUR LES TENTATIVES DE RACKET QU'IL A SUBIES »
+   7/10 ✓ « 🚨 ALPHA WANN FREESTYLE »
+   0/10 ✗ pas une news « Retour à Vice City 🌴 @JusticePourTous présente Grand Theft Auto VI: Or »
+   7/10 ✓ « Vous écoutez qui en premier cette semaine ? ➡️ https://t.co/TX3a9FoNVn »
+   8/10 ✓ « Boss Lady ✨ »
+   9/10 ✓ « Alpha Wann s’est complètement lâché en story 😭 »
+   5/10 ✗ trop faible (mini 6) « Dans le morceau « Tout est bon », issu de son dernier album « J’peux p »
+   3/10 ✗ pas une news « Les gestes techniques de Ninho 😂 »
+   8/10 ✓ « Les actualités de la semaine 🗞️ »
+   3/10 ✗ pas une news « 🥇 C’était qui votre top 1 sur Spotify cette année ? »
+   7/10 ✓ « RK vient d’envoyer 11 clips sur YouTube pour les 11 morceaux de son no »
+   0/10 ✗ pas une news « 🎤 Manni L. Perez, l’interprète de Lucia Caminos dans Grand Theft Auto  »
+   7/10 ✓ « Genezio, Zkr, Timar... Toute l'actu du jour est dans le Flash Rap ⚡️ »
+   9/10 ✓ « Le SCH d’A7 est bel et bien de retour 🤯 »
+   9/10 ✓ « SCH est de retour avec un nouveau titre extrait de son nouvel album  »
+   7/10 ✓ « Theodora fait ses premiers pas dans la fiction. »
+RAP FR · 11 infos retenues, meilleure : « Alpha Wann s’est complètement lâché en story 😭 » (9/10)
+  photo · 1 image(s) : 1080x1375
+  contexte · 3 complément(s) : @RAPUNCHLINE, Deezer (officiel)
+  visuels · deezer « Alpha Wann » → 6 image(s)
+  vidéo · recherche X « Alpha Wann story Instagram » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « Alpha Wann » (1293 likes) : alpha wann qui cache les feats pr pas qu’on voit nekfeu https://t.co/u
+  vidéo · téléchargée (6 s, 1 Mo)
+  vidéo · 6 images analysées, texte incrusté sur 0
+  couverture LE BRUIT · video@0s · plein
+  carrousel prêt : « Alpha Wann s'exprime sur Instagram avant son album » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (8.7 s)
+  reel LE BRUIT · 9.8 s · 5 plans · vidéo de la source en fond (plein, 6.2 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dgz5soXDG03/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dgz5vJWBNVp/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 4 s · gemini-flash-lite-latest : réponse en 21 s
