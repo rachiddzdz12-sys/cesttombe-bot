@@ -1,1 +1,66 @@
-Pas de post : dernier post il y a 59 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 2 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 2 infos
+Web · JEUXVIDEO.COM → 6 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 1305 / 10000)
+X · @RockstarIntel → 10 tweets lus, 9 gardés (ce mois : 1315 / 10000)
+240 infos fraîches et jamais traitées (sur 429 lues)
+   9/10 ✓ « GTAVI: Original Score Album Out Now »
+   7/10 ✗ déjà publiée « GTA VI has sold 60 million copies according to latest estimates! »
+   8/10 ✓ « GTA+ Month 57: Rewards Expand To GTA VI - December 2026  »
+   4/10 ✗ déjà publiée « NEW GTA Online Event Week is LIVE!  »
+   6/10 ✗ déjà publiée « Rockstar Games sources claim GTA Online for GTA VI is 6 months away, p »
+   5/10 ✗ déjà publiée « GTA VI, Red Dead Redemption 2 and GTA V are now playable in XBOX Cloud »
+   4/10 ✗ déjà publiée « NEW GTA Online Event Week is LIVE! »
+   6/10 ✓ « GTA 6 : le mod Pocket-iOS fait tourner iOS 27 et Vice City »
+   0/10 ✗ pas une news « GTA 6: All Cellerica missions (How to get the Cellerica jet) »
+   7/10 ✓ « GTA 6 players put Jason in a fursuit and cops call him ‘extremely dang »
+   0/10 ✗ pas une news « GTA 6: How to get a perfect Cartel Heist and save Nicole »
+   6/10 ✓ « Sur les 32 versions PC de GTA VI, seules 5 ont satisfait aux nouvelles »
+   6/10 ✗ déjà publiée « "GTA 6" a été l'une des grandes vedettes des Game Awards ! »
+   6/10 ✓ « ClickFix Campaign uses GTA VI as a Lure to Target PC Users »
+   7/10 ✓ « « Je pensais acheter GTA VI, pas réserver mes prochaines vacances » :  »
+   8/10 ✓ « Manni Perez, the Latina behind GTA 6’s Lucia, wins big at The Game Awa »
+   8/10 ✓ « GTA 6 New Infinite Money Glitch Found After Update Fixed The Last One »
+   8/10 ✓ « Le jeu français Clair Obscur Expedition 33 est meilleur que GTA 6 : le »
+   0/10 ✗ pas une news « GTA 6 : la méthode pour vider le Kalaga Reservoir et récupérer son but »
+   0/10 ✗ pas une news « How To Get GTA 6’s Most Disturbing Side Quest: By Invitation Only »
+   3/10 ✗ trop faible (mini 9) « Clair Obscur: Expedition 33 annonce une ultime date pour son concert s »
+   4/10 ✗ trop faible (mini 9) « Until Dawn 2 donne des nouvelles à quelques semaines de sa sortie avan »
+GAMING · 10 infos retenues, meilleure : « GTAVI: Original Score Album Out Now » (9/10)
+  photo · échec : image trop petite (48x48)
+  photo · 1 image(s) : 1200x1200
+  contexte · 2 complément(s) : @ROCKSTARGAMES
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · trouvée sur X « GTA 6 Justice Game Awards » (46625 likes) : watch a special presentation of the music of grand theft auto vi from 
+  vidéo · téléchargée (339 s, 55 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 40
+  couverture · photo1 · zoom 1.4 · propre
+  carrousel prêt : « Rockstar Games sort l'album officiel de GTA 6 » (5 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (10.1 s)
+  vidéo · 14 images analysées, texte incrusté sur 13
+  vidéo · temps forts : 7 passages (167s, 170s, 176s, 178s, 246s, 294s, 302s) sur 339 s
+  reel · 11.8 s · 7 plans dont 7 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg0EbwrGtG2/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg0EhEiTbJd/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : réponse en 22 s · gemini-flash-latest : réponse en 11 s
