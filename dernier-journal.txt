@@ -6,8 +6,8 @@ Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 102 infos
-Web · BING ACTU → 2 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
@@ -15,52 +15,56 @@ Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 2 infos
-Web · IGN FRANCE → 2 infos
-Web · JEUXVIDEO.COM → 6 infos
+Web · IGN FRANCE → 3 infos
+Web · JEUXVIDEO.COM → 8 infos
 Web · INSIDER GAMING → 0 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 1305 / 10000)
-X · @RockstarIntel → 10 tweets lus, 9 gardés (ce mois : 1315 / 10000)
-240 infos fraîches et jamais traitées (sur 429 lues)
-   9/10 ✓ « GTAVI: Original Score Album Out Now »
-   7/10 ✗ déjà publiée « GTA VI has sold 60 million copies according to latest estimates! »
-   8/10 ✓ « GTA+ Month 57: Rewards Expand To GTA VI - December 2026  »
-   4/10 ✗ déjà publiée « NEW GTA Online Event Week is LIVE!  »
-   6/10 ✗ déjà publiée « Rockstar Games sources claim GTA Online for GTA VI is 6 months away, p »
-   5/10 ✗ déjà publiée « GTA VI, Red Dead Redemption 2 and GTA V are now playable in XBOX Cloud »
-   4/10 ✗ déjà publiée « NEW GTA Online Event Week is LIVE! »
-   6/10 ✓ « GTA 6 : le mod Pocket-iOS fait tourner iOS 27 et Vice City »
-   0/10 ✗ pas une news « GTA 6: All Cellerica missions (How to get the Cellerica jet) »
-   7/10 ✓ « GTA 6 players put Jason in a fursuit and cops call him ‘extremely dang »
-   0/10 ✗ pas une news « GTA 6: How to get a perfect Cartel Heist and save Nicole »
-   6/10 ✓ « Sur les 32 versions PC de GTA VI, seules 5 ont satisfait aux nouvelles »
-   6/10 ✗ déjà publiée « "GTA 6" a été l'une des grandes vedettes des Game Awards ! »
-   6/10 ✓ « ClickFix Campaign uses GTA VI as a Lure to Target PC Users »
-   7/10 ✓ « « Je pensais acheter GTA VI, pas réserver mes prochaines vacances » :  »
-   8/10 ✓ « Manni Perez, the Latina behind GTA 6’s Lucia, wins big at The Game Awa »
-   8/10 ✓ « GTA 6 New Infinite Money Glitch Found After Update Fixed The Last One »
-   8/10 ✓ « Le jeu français Clair Obscur Expedition 33 est meilleur que GTA 6 : le »
-   0/10 ✗ pas une news « GTA 6 : la méthode pour vider le Kalaga Reservoir et récupérer son but »
-   0/10 ✗ pas une news « How To Get GTA 6’s Most Disturbing Side Quest: By Invitation Only »
-   3/10 ✗ trop faible (mini 9) « Clair Obscur: Expedition 33 annonce une ultime date pour son concert s »
-   4/10 ✗ trop faible (mini 9) « Until Dawn 2 donne des nouvelles à quelques semaines de sa sortie avan »
-GAMING · 10 infos retenues, meilleure : « GTAVI: Original Score Album Out Now » (9/10)
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 1325 / 10000)
+X · @RockstarIntel → 10 tweets lus, 9 gardés (ce mois : 1335 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 0 tweets lus, 0 gardés (ce mois : 1335 / 10000)
+257 infos fraîches et jamais traitées (sur 440 lues)
+   9/10 ✓ « GTA VI has sold 60 million copies according to latest estimates! »
+   3/10 ✗ pas une news « GTA+ Month 57: Rewards Expand To GTA VI - December 2026 »
+   9/10 ✗ déjà publiée « GTA VI has sold 60 million copies according to latest estimates! »
+   3/10 ✗ pas une news « GTA+ Month 57: Rewards Expand To GTA VI - December 2026  »
+   6/10 ✓ « NEW GTA Online Event Week is LIVE!  »
+   7/10 ✗ déjà publiée « Rockstar Games sources claim GTA Online for GTA VI is 6 months away, p »
+   8/10 ✗ déjà publiée « GTA VI, Red Dead Redemption 2 and GTA V are now playable in XBOX Cloud »
+   8/10 ✗ déjà publiée « GTA 6 devient techniquement le jeu le plus titré des Game Awards, mais »
+   8/10 ✗ déjà publiée « GTA 6 devient techniquement le jeu le plus titré des Game Awards, mais »
+   8/10 ✗ déjà publiée « Tech Bytes: GTA 6 wins big at the Game Awards »
+   7/10 ✓ « After rejecting Rockstar, a GTA 6 radio host took the role once he cou »
+   9/10 ✗ déjà publiée « GTA 6 wins Game of the Year, breaks record with 10 trophies at The Gam »
+   8/10 ✗ déjà publiée « GTA 6 Is No Longer the Highest-Rated Game of All Time, Despite Winning »
+   8/10 ✗ déjà publiée « GTA VI Wins GOTY as Game Awards Drops 70+ Trailers »
+   7/10 ✓ « Hear the Weeknd and Justice’s ‘GTA VI’ Song ‘My Only Vice’ Outside of  »
+   9/10 ✗ déjà publiée « Grand Theft Auto VI snags record for most decorated game in Game Award »
+   8/10 ✗ déjà publiée « Grand Theft Auto VI banned in Iraq. Here’s why »
+   2/10 ✗ pas une news « How to get all 17 Street Racer Standout Vehicles in GTA 6 »
+   8/10 ✓ « Justice Talks Producing Their Award-Winning 'GTA VI' Score »
+   3/10 ✗ pas une news « Débrief : UFC 6 PRIDE FC, Ace Combat 8 à -30 %, GTA VI »
+   7/10 ✗ trop faible (mini 9) « Avec le premier trailer de BioShock Memento Mori, son studio Lightkeep »
+   4/10 ✗ pas une news « BioWare est peut-être mort, mais son ombre était partout sur les Game  »
+   5/10 ✗ trop faible (mini 9) « Honkai Star Rail : Tout ce qu’il faut savoir sur la version 4.8 et sur »
+GAMING · 5 infos retenues, meilleure : « GTA VI has sold 60 million copies according to latest estimates! » (9/10)
   photo · échec : image trop petite (48x48)
-  photo · 1 image(s) : 1200x1200
-  contexte · 2 complément(s) : @ROCKSTARGAMES
+  photo · 1 image(s) : 1200x675
+  contexte · 3 complément(s) : @ROCKSTARINTEL
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « GTA 6 Justice Game Awards » (46625 likes) : watch a special presentation of the music of grand theft auto vi from 
-  vidéo · téléchargée (339 s, 55 Mo)
-  vidéo · 40 images analysées, texte incrusté sur 40
-  couverture · photo1 · zoom 1.4 · propre
-  carrousel prêt : « Rockstar Games sort l'album officiel de GTA 6 » (5 slides)
-  voix · contrôle OK (99%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (10.1 s)
-  vidéo · 14 images analysées, texte incrusté sur 13
-  vidéo · temps forts : 7 passages (167s, 170s, 176s, 178s, 246s, 294s, 302s) sur 339 s
-  reel · 11.8 s · 7 plans dont 7 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/Dg0EbwrGtG2/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg0EhEiTbJd/
+  vidéo · recherche X « GTA VI sales Rockstar Games » : rien qui montre vraiment le sujet
+  vidéo · recherche X « sales » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « GTA 6 gameplay » (22279 likes) : gta vi gameplay - you need to make the tourist drop their camera from 
+  vidéo · téléchargée (46 s, 12 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 36
+  couverture · video@1s · zoom 1.0 · propre
+  carrousel prêt : « GTA VI aurait vendu soixante millions de copies » (4 slides)
+  voix · contrôle OK (100%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (10.9 s)
+  vidéo · 14 images analysées, texte incrusté sur 12
+  vidéo · temps forts : 7 passages (2s, 6s, 10s, 14s, 20s, 30s, 32s) sur 46 s
+  reel · 12.5 s · 8 plans dont 8 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg0VN66EWsG/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg0VP5LOA1u/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : réponse en 22 s · gemini-flash-latest : réponse en 11 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 4 s
