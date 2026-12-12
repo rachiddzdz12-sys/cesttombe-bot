@@ -5,7 +5,7 @@ Instagram · @cesttombe.actu (21 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE ACTU → 102 infos
 Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
@@ -15,58 +15,59 @@ Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 2 infos
-Web · IGN FRANCE → 3 infos
-Web · JEUXVIDEO.COM → 8 infos
-Web · INSIDER GAMING → 0 infos
+Web · IGN FRANCE → 2 infos
+Web · JEUXVIDEO.COM → 10 infos
+Web · INSIDER GAMING → 1 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 1349 / 10000)
-X · @RockstarIntel → 10 tweets lus, 9 gardés (ce mois : 1359 / 10000)
-250 infos fraîches et jamais traitées (sur 442 lues)
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 1367 / 10000)
+X · @RockstarIntel → 10 tweets lus, 9 gardés (ce mois : 1377 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 0 tweets lus, 0 gardés (ce mois : 1377 / 10000)
+224 infos fraîches et jamais traitées (sur 444 lues)
    9/10 ✗ déjà publiée « GTA VI has sold 60 million copies according to latest estimates! »
-   7/10 ✗ déjà publiée « NEW GTA Online Event Week is LIVE!  »
+   8/10 ✗ déjà publiée « NEW GTA Online Event Week is LIVE!  »
    8/10 ✗ déjà publiée « Rockstar Games sources claim GTA Online for GTA VI is 6 months away, p »
-   8/10 ✗ déjà publiée « GTA VI, Red Dead Redemption 2 and GTA V are now playable in XBOX Cloud »
-   6/10 ✓ « A Developer Opens the First Test Invites for a GTA 6 Inspired Fitness  »
-   6/10 ✓ « A Developer Is Testing a Real-World Version of the GTA 6 Fitness App »
-   4/10 ✗ pas une news « GTA 6 Players Can Officially Get a DSLR Camera In-Game, Here's How »
-   5/10 ✗ trop faible (mini 6) « Retirees bond playing Grand Theft Auto VI together in retirement home »
-   8/10 ✗ déjà publiée « The 'Grand Theft Auto VI: Original Score' is out now: Start streaming »
-  10/10 ✗ déjà publiée « The Game Awards 2026: ‘GTA 6’ Rules The Night With 10 Wins, & Everythi »
-   9/10 ✓ « France Inter. . Le cinquième album de Justice, composé pour pour GTA V »
-   2/10 ✗ pas une news « Best Console for GTA 6: PS5 $649.99 vs Pro $899.99 »
-   9/10 ✗ déjà publiée « The Weeknd & Michael McDonald Team Up For Incredible "GTA VI" Medley A »
-   8/10 ✓ « Sans le savoir, les développeurs de GTA 6 ont rendu un hommage vibrant »
-   8/10 ✗ déjà publiée « Sans le savoir, les développeurs de GTA 6 ont rendu un hommage vibrant »
-   8/10 ✗ déjà publiée « The GTA 6 online mode is likely a lot further away than people think »
-   4/10 ✗ pas une news « I tried playing GTA 6 on the Xbox cloud gaming app on a Samsung TV — h »
-   5/10 ✗ pas une news « GTA 6 Updates – 15 Biggest Improvements Rockstar Has Made So Far »
-   4/10 ✗ pas une news « GTA 6: Abandoned Corvette Is Hiding A Mistake In Plain Sight »
-   3/10 ✗ pas une news « GTA 6: Could video games be helping to normalize steroid use? »
-   4/10 ✗ pas une news « Final Fantasy VII Revelation : Voici le matos dont vous aurez besoin p »
-GAMING · 4 infos retenues, meilleure : « France Inter. . Le cinquième album de Justice, composé pour pour GTA VI, est dis » (9/10)
-  article · facebook.com
+   8/10 ✗ déjà publiée « NEW GTA Online Event Week is LIVE! »
+   8/10 ✓ « GTA 6 Score by Justice: Full 51-Track Soundtrack Details »
+   2/10 ✗ pas une news « GTA 6 : voici comment gagner de l'argent facilement en doublant vos ga »
+   7/10 ✓ « GTA 6 : on a classé les feats de la bande originale signée Justice, du »
+   7/10 ✗ déjà publiée « GTA VI’s big win at The Game Awards 2026 comes as no surprise »
+   3/10 ✗ pas une news « I Couldn't Finish GTA V. GTA VI Has Kept Me Playing for 200 Hours. »
+   1/10 ✗ pas une news « De GTA VI au "relationship-maxing" : pourquoi cherchons-nous désormais »
+   6/10 ✓ « GTA 6 : Rhea Ripley brise le silence sur cette étrange ressemblance »
+   7/10 ✗ déjà publiée « GTA VI rafle tous les prix au games Award 2026…sauf celui qu'on imagin »
+   6/10 ✓ « GTA VI : un mod fait tourner iOS 27 sur le téléphone du jeu »
+   7/10 ✓ « The Weeknd Teams Up With Justice On Collaborative New Single “My Only  »
+   6/10 ✗ déjà publiée « GTA 6 : avoir iOS 27 sur le smartphone du jeu est possible »
+   0/10 ✗ pas une news « GTA 6 Leak Recap: 90 Videos, 1 Rockstar Statement »
+   7/10 ✓ « UK card spending surges on Black Friday and GTA VI launch »
+   6/10 ✓ « Six-Seven, lunettes de Macron, Coupe du monde de football, GTA VI : le »
+   7/10 ✓ « GTA 6 possède un nouveau glitch d'argent qui permet de braquer les ban »
+   3/10 ✗ pas une news « Developer Opens Invites for Real-Life GTA VI Fitness App Test »
+   5/10 ✗ trop faible (mini 9) « Tales of the Abyss Reprise : Malgré l’annonce d’un remake inespéré, le »
+GAMING · 8 infos retenues, meilleure : « GTA 6 Score by Justice: Full 51-Track Soundtrack Details » (8/10)
+  article · fanboydestroy.com
   article · 0 caractères lus
-  ⏭️ article illisible, info écartée : « France Inter. . Le cinquième album de Justice, composé pour  »
-  article · jeuxvideo.com
+  ⏭️ article illisible, info écartée : « GTA 6 Score by Justice: Full 51-Track Soundtrack Details »
+  article · purebreak.com
   article · 0 caractères lus
-  ⏭️ article illisible, info écartée : « Sans le savoir, les développeurs de GTA 6 ont rendu un homma »
-  article · gtaboom.com
-  article · 3289 caractères lus
-  photo · 1 image(s) : 1920x1080
-  contexte · 1 complément(s) : GTA BOOM
-  visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « Grand Theft Auto VI fitness app » (2013 likes) : 🚘 grand theft auto: san andreas — native ps2 recompilation released fo
-  vidéo · téléchargée (304 s, 41 Mo)
+  ⏭️ article illisible, info écartée : « GTA 6 : on a classé les feats de la bande originale signée J »
+  article · music.mxdwn.com
+  article · 3555 caractères lus
+  photo · 1 image(s) : 667x1000
+  contexte · 2 complément(s) : @ROCKSTARGAMES
+  visuels · deezer « The Weeknd » → 4 image(s)
+  vidéo · trouvée sur X « The Weeknd Justice My Only Vice GTA 6 » (53405 likes) : watch a special presentation of the music of grand theft auto vi from 
+  vidéo · téléchargée (339 s, 55 Mo)
   vidéo · 40 images analysées, texte incrusté sur 40
-  couverture · photo1 · zoom 1.12 · propre
-  carrousel prêt : « Une application de fitness inspirée de GTA 6 » (4 slides)
-  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (7.9 s)
-  vidéo · 12 images analysées, texte incrusté sur 12
-  vidéo · temps forts : 6 passages (36s, 138s, 164s, 220s, 236s, 251s) sur 304 s
-  reel · 9.5 s · 6 plans dont 6 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/Dg0mczhlt6T/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg0mfE7MS9d/
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « The Weeknd et Justice dévoilent le morceau My Only Vice » (4 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (9.7 s)
+  vidéo · 14 images analysées, texte incrusté sur 13
+  vidéo · temps forts : 7 passages (167s, 170s, 176s, 178s, 246s, 294s, 302s) sur 339 s
+  reel · 11.3 s · 7 plans dont 7 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg11XAqDRla/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg11ZHQgvvq/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : réponse en 2 s
