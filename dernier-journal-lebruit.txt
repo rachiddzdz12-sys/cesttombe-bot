@@ -1,1 +1,56 @@
-Pas de post : hors horaires (09:01 à Paris)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (15 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → 10 tweets lus, 2 gardés (ce mois : 1007 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 8 gardés (ce mois : 1017 / 9000)
+X · @Rapunchline → 5 tweets lus, 5 gardés (ce mois : 1022 / 9000)
+X · @SpotifyFrance → 7 tweets lus, 7 gardés (ce mois : 1029 / 9000)
+23 infos fraîches et jamais traitées (sur 58 lues)
+   7/10 ✓ « 🚨TRIANGLE DES BERMUDES ramène les ultras et les fumigènes au Parc des  »
+   0/10 ✗ pas une news « 🚨 SCÈNE IMPROBABLE !  »
+   0/10 ✗ pas une news « 🚨 APRÈS BIENTÔT 1 MOIS DE JEU, VOICI LES PRINCIPAUX DÉFAUTS QUE LES JO »
+   0/10 ✗ pas une news « 🚨 WHAT THE FUCK !!!??? »
+   0/10 ✗ pas une news « 🚨 L’arbitre perd patience et recadre sèchement Tyson Fury et Anthony J »
+   0/10 ✗ pas une news « 🚨 DES IMAGES QUI FONT FROID DANS LE DOS…  »
+   0/10 ✗ pas une news « 🚨 SURRÉALISTE !  »
+   0/10 ✗ pas une news « 🚨 La doyenne de l’humanité, Ethel Caterham, est décédée aujourd’hui à  »
+   0/10 ✗ pas une news « 🚨 ALERTE !  »
+   5/10 ✗ trop faible (mini 6) « 🚨 LA BF RÉAGIT AUX PROPOS SUR LA NOUVELLE GÉNÉRATION DE RAPPEURS »
+   6/10 ✓ « 🚨 LUCAS OMIRI S'EXPRIME SUR L'IDÉE D'UN DOCUMENTAIRE SUR PNL »
+   6/10 ✓ « 🚨 RK S'EXPRIME SUR LES TENTATIVES DE RACKET QU'IL A SUBIES »
+   8/10 ✓ « Les albums les plus écoutés de la semaine sur Spotify 📈 »
+   8/10 ✓ « Les morceaux les plus écoutés de la semaine sur Spotify 📈 »
+   9/10 ✓ « Connexion de rêve 🇳🇬🇫🇷 @Tiakola_Meloo et @burnaboy s’associent pour la »
+   0/10 ✗ pas une news « "Je faisais une petite prière pour me réveiller le lendemain avec les  »
+   0/10 ✗ pas une news « 🥊 Après plus de dix ans d’attente, Anthony Joshua remporte la «Bataill »
+   7/10 ✓ « Zamdane, Tiakola x Burna Boy, Dosseh... Toute l'actu du jour est dans  »
+   5/10 ✗ trop faible (mini 6) « Le casting XXL sur l’album de Boubson 😎 »
+   6/10 ✓ « Triangle des Bermudes aura vraiment tout pris cette année, leur nouvea »
+   6/10 ✓ « ⚽️ SDM rejoint Félix Rouah et Pierre Bouby pour commenter le multiplex »
+   7/10 ✗ déjà publiée « 🚨TRIANGLE DES BERMUDES ramène les ultras et les fumigènes au Parc des  »
+   7/10 ✓ « RK vient d’envoyer 11 clips sur YouTube pour les 11 morceaux de son no »
+RAP FR · 10 infos retenues, meilleure : « Connexion de rêve 🇳🇬🇫🇷 @Tiakola_Meloo et @burnaboy s’associent pour la première  » (9/10)
+  photo · 1 image(s) : 900x1200
+  contexte · 1 complément(s) : @SPOTIFYFRANCE
+  visuels · deezer « Tiakola » → 5 image(s)
+  vidéo · trouvée sur X « Tiakola Burnaboy Hello » (2210 likes) : 🚨 no limit, burna boy, tiakola &amp; skread — hello
+
+out tonight 😀 htt
+  vidéo · téléchargée (26 s, 5 Mo)
+  vidéo · 26 images analysées, texte incrusté sur 2
+  couverture LE BRUIT · photo1 · plein
+  carrousel prêt : « Tiakola et Burnaboy sortent le morceau Hello » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.9 s)
+  vidéo · 14 images analysées, texte incrusté sur 2
+  vidéo · temps forts : 7 passages (2s, 4s, 6s, 9s, 18s, 20s, 23s) sur 26 s
+  reel LE BRUIT · 12.7 s · 6 plans · vidéo de la source en fond (cadre, 12.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg2DJSZmcfR/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg2DQowBVRR/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 8 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s
