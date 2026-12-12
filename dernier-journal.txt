@@ -1,1 +1,67 @@
-Pas de post : dernier post il y a 59 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 2 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 1 infos
+Web · JEUXVIDEO.COM → 12 infos
+Web · INSIDER GAMING → 3 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 1427 / 10000)
+X · @RockstarIntel → 10 tweets lus, 9 gardés (ce mois : 1437 / 10000)
+194 infos fraîches et jamais traitées (sur 437 lues)
+   9/10 ✗ déjà publiée « GTA VI has sold 60 million copies according to latest estimates! »
+   8/10 ✓ « NEW GTA Online Event Week is LIVE!  »
+   7/10 ✗ déjà publiée « Rockstar Games sources claim GTA Online for GTA VI is 6 months away, p »
+   8/10 ✗ déjà publiée « GTA VI, Red Dead Redemption 2 and GTA V are now playable in XBOX Cloud »
+   8/10 ✗ déjà publiée « GTA VI Game of the Year: $3.79B Launch, 8 Wins »
+   7/10 ✓ « Ce faux GTA 6 pour PC vole vos mots de passe et vos sessions Steam »
+   4/10 ✗ pas une news « GTA 6 Is Nothing Like GTA 5 – and I Love It for That »
+   2/10 ✗ pas une news « Where To Find All Space Debris For The GTA 6 Powdered Sugar Cheat »
+   5/10 ✗ pas une news « GTA 6 transforme Jason et Lucia en Mario et Luigi »
+   6/10 ✗ pas une news « Ils me rendent fou ! Les PNJ de GTA 6 ne se laissent plus faire, et ça »
+   2/10 ✗ pas une news « All Fences In GTA 6 And What To Sell Them »
+   2/10 ✗ pas une news « GTA 6 Permanent Stat Boosts for Both Characters – How to Upgrade Jason »
+   8/10 ✗ déjà publiée « GTA 6 devient le jeu le plus récompensé de l'histoire des Game Awards, »
+   6/10 ✓ « GTA 6 : une légende du metal provoque la colère de milliers de joueurs »
+   3/10 ✗ pas une news « ‘GTA 6’ Needs To Let Jason And Lucia Rest, Literally »
+   7/10 ✗ déjà publiée « GTA 6 Online : le multijoueur pourrait attendre 2027 »
+   4/10 ✗ pas une news « GTA 6's Bugatti Has A Problem, And It's An $850 Sedan »
+   6/10 ✓ « GTA 6 left Rob Nelson "frustrated" during 100-hour playthroughs as he  »
+   7/10 ✗ déjà publiée « 'Grand Theft Auto VI: Original Score' is Justice’s biggest triumph »
+   7/10 ✓ « Fake GTA VI PC installers seen distributing infostealers and backdoors »
+   8/10 ✗ déjà publiée « TGA – Le bilan des récompenses de la cérémonie des The Game Awards »
+GAMING · 5 infos retenues, meilleure : « NEW GTA Online Event Week is LIVE!  » (8/10)
+  photo · échec : image trop petite (48x48)
+  photo · 1 image(s) : 1200x675
+  contexte · 2 complément(s) : GTABASE, ROCKSTAR INTEL
+  visuels · steam « Grand Theft Auto Online » → 0 image(s)
+  vidéo · recherche X « GTA Online gameplay event week » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « Online event » (371 likes) : this week’s paper club is all about robotics.
+
+at our first event in c
+  vidéo · échec : vidéo trop lourde
+  vidéo · échec : vidéo trop lourde
+  couverture · photo1 · zoom 1.0 · PAS PROPRE
+  slide 2 · photo1 : pas de zone parfaitement propre
+  carrousel prêt : « Nouvelle semaine d'événements sur GTA Online » (4 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (8.1 s)
+  reel · 9.8 s · 6 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg2opwmFeUE/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg2orgtRKIV/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
