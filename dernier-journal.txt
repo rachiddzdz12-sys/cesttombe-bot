@@ -6,7 +6,7 @@ Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 102 infos
+Web · GOOGLE NEWS → HTTP 429
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -16,59 +16,53 @@ Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 2 infos
 Web · IGN FRANCE → 1 infos
-Web · JEUXVIDEO.COM → 12 infos
+Web · JEUXVIDEO.COM → 11 infos
 Web · INSIDER GAMING → 4 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 1447 / 10000)
-X · @RockstarIntel → 10 tweets lus, 9 gardés (ce mois : 1457 / 10000)
-X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 6 gardés (ce mois : 1465 / 10000)
-184 infos fraîches et jamais traitées (sur 454 lues)
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 1475 / 10000)
+X · @RockstarIntel → 10 tweets lus, 9 gardés (ce mois : 1485 / 10000)
+97 infos fraîches et jamais traitées (sur 345 lues)
    9/10 ✗ déjà publiée « GTA VI has sold 60 million copies according to latest estimates! »
-   7/10 ✗ déjà publiée « Rockstar Games sources claim GTA Online for GTA VI is 6 months away, p »
-   8/10 ✗ déjà publiée « GTA VI, Red Dead Redemption 2 and GTA V are now playable in XBOX Cloud »
-   2/10 ✗ pas une news « “GTA 6 MUSIC SUCKS. ZELDA BETTER!” »
-   2/10 ✗ pas une news « Everyone knows that Gerudo Valley is better than the entire soundtrack »
-   0/10 ✗ pas une news « How to save $5 in GTA 6: »
-   8/10 ✗ déjà publiée « GTA 6 Metacritic Score Falls to 98 After a Single Mixed Review »
-   4/10 ✗ trop faible (mini 6) « Crossfire's Kurosaki on GTA 6 and Naughty Dog Design »
-   0/10 ✗ pas une news « 5 Best Lucia Hairstyles In GTA 6, Ranked »
-   5/10 ✗ trop faible (mini 6) « Who is Jim Sterling, the Jimquisition critic who gave GTA 6 a 7/10? A  »
-   0/10 ✗ pas une news « GTA 6 Carter Mining Boathouse walkthrough »
-   0/10 ✗ pas une news « GTA 6 Walker Farm walkthrough »
-   6/10 ✓ « First PC gamers report finishing GTA VI before official GTA VI on PC »
-   6/10 ✓ « Grand Theft Auto VI’s Satire Even Targets Video Games »
-   0/10 ✗ pas une news « GTA 6 Ocean Beach Lab walkthrough »
-   8/10 ✗ déjà publiée « GTA 6 Metacritic Score Drops Following New Review As Game Loses Top Sp »
-   0/10 ✗ pas une news « How to complete the Cigar Import Front in GTA 6 »
-   0/10 ✗ pas une news « GTA 6 Eating Up Your PS5's Storage? Try This Affordable Amazon Find »
-   8/10 ✓ « GTA VI star Manni L. Perez wins 2026 Game Award »
-   6/10 ✓ « WWE’s Rhea Ripley Reacts to Her ‘GTA 6’ Lookalike: ‘I Don’t Think It’s »
-   7/10 ✗ déjà publiée « TGA – Le bilan des récompenses de la cérémonie des The Game Awards »
-   5/10 ✗ trop faible (mini 9) « The 10 best video games of 2026, a historic year for gaming »
-GAMING · 4 infos retenues, meilleure : « GTA VI star Manni L. Perez wins 2026 Game Award » (8/10)
-  article · foxla.com
+   8/10 ✗ déjà publiée « Rockstar Games sources claim GTA Online for GTA VI is 6 months away, p »
+   7/10 ✗ déjà publiée « GTA VI, Red Dead Redemption 2 and GTA V are now playable in XBOX Cloud »
+   6/10 ✓ « Un moddeur lance Vice City sur le téléphone de GTA 6, mais la fluidité »
+   2/10 ✗ pas une news « GTA 6 : du bateau de Jason à la quête de Kirk, comment trouver le Skun »
+   6/10 ✓ « Grand Theft Auto VI a été lancé sur le marché du peuple. GeForce RTX 3 »
+   5/10 ✗ trop faible (mini 6) « RX 7900 XTX Avec la version modifiée vodka-RDNA, il a atteint 41 FPS d »
+   1/10 ✗ pas une news « Guide GTA 6 : peut-on avoir un animal de compagnie (tigre, chien, chat »
+   1/10 ✗ pas une news « Crotale diamantin de l'Est GTA 6 : Où trouver cet animal à chasser pou »
+   6/10 ✓ « Et si GTA 6 était finalement un excellent jeu d’horreur ? »
+   1/10 ✗ pas une news « Things to Do Before the Last Mission of Chapter 4 in GTA 6 »
+   8/10 ✓ « Quel est cet étrange journal découvert par les joueurs dans GTA 6 ? Le »
+   8/10 ✗ déjà publiée « Quel est cet étrange journal découvert par les joueurs dans GTA 6 ? Le »
+   1/10 ✗ pas une news « Guide GTA 6 : où trouver les 3 débris spatiaux C0-B8 pour débloquer le »
+   1/10 ✗ pas une news « How to Catch the Candy Fish in GTA 6—Candy Cane Lure & Fishing Spot Lo »
+   7/10 ✓ « GTA 6 : ce mod PS5 incroyable permet de remplacer Lucia par Mandy Russ »
+   8/10 ✓ « Ce faux GTA 6 pour PC vole vos mots de passe et vos sessions Steam »
+   7/10 ✓ « Ils me rendent fou ! Les PNJ de GTA 6 ne se laissent plus faire, et ça »
+   8/10 ✗ déjà publiée « GTA 6 devient le jeu le plus récompensé de l'histoire des Game Awards, »
+   7/10 ✓ « GTA 6 : une légende du metal provoque la colère de milliers de joueurs »
+GAMING · 8 infos retenues, meilleure : « Quel est cet étrange journal découvert par les joueurs dans GTA 6 ? Le mystère s » (8/10)
+  article · jeuxvideo.com
   article · 0 caractères lus
-  ⏭️ article illisible, info écartée : « GTA VI star Manni L. Perez wins 2026 Game Award »
-  article · videocardz.com
-  article · 1638 caractères lus
-  photo · 1 image(s) : 2000x1040
-  visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « GTA VI PC port gameplay » (9823 likes) : i ran gta 6 on my potato pc.
-
-- gtx 1660, 6 gb
-- a xeon from 2014
-- 16
-  vidéo · téléchargée (80 s, 20 Mo)
+  ⏭️ article illisible, info écartée : « Quel est cet étrange journal découvert par les joueurs dans  »
+  article · clubic.com
+  article · 5200 caractères lus
+  photo · 1 image(s) : 1600x900
+  visuels · steam « Grand Theft Auto VI » → 3 image(s)
+  vidéo · recherche X « GTA 6 PC download malware fake » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « PC download » (2961 likes) : 🚘 grand theft auto: san andreas — native ps2 recompilation released fo
+  vidéo · téléchargée (304 s, 41 Mo)
   vidéo · 40 images analysées, texte incrusté sur 40
-  couverture · video@41s · zoom 1.25 · propre
-  carrousel prêt : « Des joueurs finissent GTA 6 sur PC » (4 slides)
-  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (7.4 s)
-  vidéo · 12 images analysées, texte incrusté sur 12
-  vidéo · temps forts : 6 passages (4s, 34s, 37s, 52s, 60s, 76s) sur 80 s
-  reel · 9.1 s · 6 plans dont 6 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/Dg259Scn9gQ/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg25_h4isbQ/
+  couverture · video@201s · zoom 1.12 · propre
+  carrousel prêt : « De faux GTA 6 pour PC volent vos mots de passe » (4 slides)
+  voix · contrôle OK (88%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (5.3 s)
+  vidéo · 8 images analysées, texte incrusté sur 8
+  vidéo · temps forts : 4 passages (138s, 220s, 236s, 251s) sur 304 s
+  reel · 7.0 s · 4 plans dont 4 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg3LF45Gazj/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg3LI-zAKRt/
   ✅ STORY PUBLIÉE (vidéo)
 Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
