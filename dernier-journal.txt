@@ -1,1 +1,69 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 11 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 1 infos
+Web · JEUXVIDEO.COM → 10 infos
+Web · INSIDER GAMING → 1 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 1516 / 10000)
+X · @RockstarIntel → 3 tweets lus, 3 gardés (ce mois : 1519 / 10000)
+96 infos fraîches et jamais traitées (sur 436 lues)
+   8/10 ✗ déjà publiée « GTA VI has sold 60 million copies according to latest estimates! »
+   0/10 ✗ pas une news « Scooter Bros GTA 6 : Comment réparer gratuitement sa voiture ? »
+   7/10 ✓ « GTA 6 : Eddie Martínez révèle son rôle après cinq ans »
+   7/10 ✗ déjà publiée « GTA 6: Eddie Martínez reveals his role after five years »
+   3/10 ✗ pas une news « PERSPECTIVE: Christmas shopping in attention economy, era of GTA 6 »
+   6/10 ✓ « La version Tequila a surpassé la précédente version Vodka et a considé »
+   7/10 ✓ « GTA 6 Xbox Players Face Bans Over Vulgar Story Achievement Name »
+   5/10 ✗ pas une news « Les prochains mondes ouverts risquent d'être fades... Face à GTA 6, l' »
+   4/10 ✗ pas une news « GTA VI vs Ocarina of Time: A Launch-Year Comparison »
+  10/10 ✗ déjà publiée « CONGRATS, LUCIA! 🏆 Actress Manni Perez won Best Performance for her ro »
+   7/10 ✓ « GTA 6 perd son record sur Metacritic après un test à 7/10 »
+   2/10 ✗ pas une news « Pourquoi je vais recommencer GTA 6 depuis le début »
+   4/10 ✗ pas une news « A Nintendo YouTuber Says GTA 6 in 2026 Did What Ocarina of Time Did in »
+   4/10 ✗ pas une news « A Nintendo YouTuber Says GTA 6 in 2026 Did What Ocarina of Time Did in »
+   5/10 ✗ pas une news « Grand Theft Auto VI : les développeurs de jeux vidéo sont unanimes, c' »
+   6/10 ✓ « Des pièces exclusives de GTA VI exposées au cinéma Mk2 bibliothèque à  »
+   6/10 ✓ « Justice's GTA VI Score Brings The Weeknd, SZA and Tame Impala »
+   0/10 ✗ pas une news « Trois débris spatiaux à retrouver dans GTA 6 pour obtenir le surprenan »
+   6/10 ✓ « GTA 6 : Justice signe une bande originale de plus de trois heures »
+   6/10 ✓ « GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loade »
+GAMING · 8 infos retenues, meilleure : « GTA 6 : Eddie Martínez révèle son rôle après cinq ans » (7/10)
+  article · lien Google Actualités non décodé : titre seul
+  ⏭️ article illisible, info écartée : « GTA 6 : Eddie Martínez révèle son rôle après cinq ans »
+  article · mp1st.com
+  article · 2457 caractères lus
+  photo · 1 image(s) : 2560x1440
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · trouvée sur X « GTA 6 Xbox achievement ban » (221 likes) : 🚨gta 6 on rtx 3060 is actually playable now 
+
+xbox series s graphics
+1
+  vidéo · téléchargée (81 s, 20 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 40
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Des joueurs de GTA 6 bannis sur Xbox pour le succès "T**s’Ass Drug » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (5.6 s)
+  vidéo · 10 images analysées, texte incrusté sur 10
+  vidéo · temps forts : 5 passages (20s, 22s, 24s, 28s, 32s) sur 81 s
+  reel · 7.2 s · 5 plans dont 5 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg4rYJrmipM/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg4rZyXsgtX/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s · texte sans accents ou sans apostrophes : réécriture demandée · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3-flash-preview : réponse en 12 s
