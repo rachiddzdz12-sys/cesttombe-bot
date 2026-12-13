@@ -6,11 +6,9 @@ Instagram · posts publiés par l'API sur 24 h : 9 / 100
 Rap · @rap.minute → 12 posts lus
 Rap · @rapfractusofficiel → 12 posts lus
 Rap · @booska_p → 12 posts lus
-X · @RapFrActus → 10 tweets lus, 1 gardés (ce mois : 1362 / 9000)
-X · @FrenchRapUS → 10 tweets lus, 5 gardés (ce mois : 1372 / 9000)
-X · @Rapunchline → 2 tweets lus, 2 gardés (ce mois : 1374 / 9000)
-X · @SpotifyFrance → 7 tweets lus, 7 gardés (ce mois : 1381 / 9000)
-1 infos fraîches et jamais traitées (sur 51 lues)
-   0/10 ✗ pas une news « 🚨 INCROYABLE !  »
-RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : réponse en 1 s
+X · @RapFrActus → 10 tweets lus, 1 gardés (ce mois : 1391 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 5 gardés (ce mois : 1401 / 9000)
+X · @Rapunchline → 2 tweets lus, 2 gardés (ce mois : 1403 / 9000)
+X · @SpotifyFrance → 7 tweets lus, 7 gardés (ce mois : 1410 / 9000)
+0 infos fraîches et jamais traitées (sur 51 lues)
+RAP FR · aucune info fraîche
