@@ -7,8 +7,8 @@ Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
 Web · GOOGLE NEWS → 102 infos
-Web · BING ACTU → 11 infos
-Web · BING ACTU VI → 12 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 2 infos
 Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
@@ -16,52 +16,49 @@ Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 2 infos
 Web · IGN FRANCE → 1 infos
-Web · JEUXVIDEO.COM → 11 infos
+Web · JEUXVIDEO.COM → 12 infos
 Web · INSIDER GAMING → 2 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 1543 / 10000)
-X · @RockstarIntel → 3 tweets lus, 3 gardés (ce mois : 1546 / 10000)
-122 infos fraîches et jamais traitées (sur 438 lues)
-   6/10 ✗ déjà publiée « GTA VI has sold 60 million copies according to latest estimates! »
-   6/10 ✓ « Grand Theft Auto VI a été lancé sur iPhone via l'émulateur PC Madeira. »
-   7/10 ✓ « GTA 6's earnest love story is "actually very Grand Theft Auto," Rockst »
-   0/10 ✗ pas une news « 5 Tips For Exploring The Open World Of ‘Grand Theft Auto VI’ »
-   8/10 ✓ « En jouant à GTA 6, il découvre que sa femme a participé au jeu : elle  »
-   0/10 ✗ pas une news « When Can You Rob Vaults in GTA 6? How to Unlock Bank Vault Robberies »
-   5/10 ✗ déjà publiée « Shafaq News..CMC urges media to explain GTA VI ban »
-   0/10 ✗ pas une news « Send Him GTA Missions transforme vos corvées en missions de GTA 6 »
-   5/10 ✗ trop faible (mini 6) « GTA VI Malware: Two Lures, One Backdoor »
-   6/10 ✓ « GTA 6 : tenue de Johnny Silverhand et sa Porsche 911 »
-   0/10 ✗ pas une news « GTA 6: This Free Nissan GT-R Has A Catch Every Project Car Owner Knows »
-   7/10 ✗ déjà publiée « Un moddeur détourne le smartphone de GTA 6 pour y faire tourner GTA Vi »
-   0/10 ✗ pas une news « 6 of the Creepiest GTA 6 Easter Eggs We’ve Found So Far »
-   0/10 ✗ pas une news « Should You Help Mattia in GTA 6? VC Baby Mission, Explained »
-   0/10 ✗ pas une news « Should You Help Mattia in GTA 6? VC Baby Mission, Explained »
-   5/10 ✗ déjà publiée « GTA VI Malware: A Fake Emulator, A Real gVim Copy, And An AutoIt Loade »
-   0/10 ✗ pas une news « Une développeuse transforme les corvées en missions de GTA 6 »
-   0/10 ✗ pas une news « Should You Shoot Mendez in GTA 6? ‘Protective Custody’ Mission, Explai »
-   0/10 ✗ pas une news « Should You Shoot Mendez in GTA 6? ‘Protective Custody’ Mission, Explai »
-   8/10 ✓ « GTA 6 face à Ocarina of Time sur Metacritic ! #gta6 #zelda »
-   0/10 ✗ pas une news « 4 Huge Driving Changes That Transform the Biggest Game of 2026 »
-GAMING · 5 infos retenues, meilleure : « En jouant à GTA 6, il découvre que sa femme a participé au jeu : elle lui a cach » (8/10)
-  article · jeuxvideo.com
-  article · 3180 caractères lus
+X · @RockstarGames → 2 tweets lus, 2 gardés (ce mois : 1554 / 10000)
+X · @RockstarIntel → 3 tweets lus, 3 gardés (ce mois : 1557 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 8 gardés (ce mois : 1565 / 10000)
+132 infos fraîches et jamais traitées (sur 438 lues)
+   8/10 ✗ déjà publiée « GTA VI has sold 60 million copies according to latest estimates! »
+   6/10 ✓ « Come Down To Vice City (From GTA VI) »
+   5/10 ✗ trop faible (mini 6) « O modder Sword PDF conseguiu fazer o emulador de PS2 PS6SX2 rodar dent »
+   1/10 ✗ pas une news « GTA 6 VS UMAMUSUME https://t.co/BveyRDtOwe »
+   6/10 ✓ « GTA 6 WAS DROPPED LAST MINUTE  »
+   9/10 ✓ « 😭 UN JOUEUR DE GTA 6 FAIT FUIR TOUT LE PERSONNEL ET LES VIGILES D’UNE  »
+   8/10 ✓ « A Doja Cat tendo que entregar o prêmio de Melhor Trilha Sonora pra “GT »
+   2/10 ✗ pas une news « GTA 6 Mini-Games Ranked: The Best Side Activities »
+   3/10 ✗ pas une news « Et si GTA 6 était sorti sur Amstrad CPC 464 ? #shorts »
+   5/10 ✗ trop faible (mini 6) « List of Movie References Found in GTA VI Achievements »
+   5/10 ✗ déjà publiée « List of Movie References Found in GTA VI Achievements »
+   4/10 ✗ trop faible (mini 6) « Xbox Cloud Gaming Adds 2 Rockstar Hits: GTA V & RDR2 »
+   7/10 ✓ « GTA 6 : frustré même après 100 heures de jeu, le co-directeur de Rocks »
+   7/10 ✗ déjà publiée « GTA 6 Left Rockstar Boss “Slightly Frustrated” After 100 Hours as He C »
+   6/10 ✓ « GTA VI Players Think Rockstar Referenced a Real-Life Airport Shooting »
+   9/10 ✓ « GTA VI entre à la BnF : "les traces de sa conception" conservées aux c »
+   2/10 ✗ pas une news « 5 Best GTA 6 Mini-Games, Ranked »
+   6/10 ✗ déjà publiée « GTA VI Has Found an Unexpected Audience at a French Retirement Home »
+   6/10 ✗ déjà publiée « GTA VI Has Found an Unexpected Audience at a French Retirement Home »
+   7/10 ✓ « GTA VI Is No Longer The Highest-Rated Game But Is That Fair? »
+GAMING · 8 infos retenues, meilleure : « 😭 UN JOUEUR DE GTA 6 FAIT FUIR TOUT LE PERSONNEL ET LES VIGILES D’UNE BIJOUTERIE » (9/10)
+  photo · échec : image trop petite (48x48)
+  photo · échec : image trop petite (48x48)
   photo · 1 image(s) : 1200x675
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « Amber Wallin GTA 6 » : rien qui montre vraiment le sujet
-  vidéo · recherche X « Amber Wallin » : rien qui montre vraiment le sujet
-  vidéo · trouvée sur X « GTA 6 gameplay » (24980 likes) : gta vi gameplay - you need to make the tourist drop their camera from 
-  vidéo · téléchargée (46 s, 12 Mo)
-  vidéo · 40 images analysées, texte incrusté sur 36
-  couverture · video@1s · zoom 1.0 · propre
-  carrousel prêt : « Elle caché sa participation à GTA 6 à son mari » (4 slides)
-  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (8.1 s)
+  vidéo · téléchargée (180 s, 25 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 38
+  couverture · video@61s · zoom 1.25 · propre
+  carrousel prêt : « Un joueur de GTA 6 fait fuir une bijouterie » (4 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (8.9 s)
   vidéo · 12 images analysées, texte incrusté sur 10
-  vidéo · temps forts : 6 passages (2s, 6s, 14s, 20s, 30s, 32s) sur 46 s
-  reel · 9.8 s · 6 plans dont 6 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/Dg5Nk3Nj-i5/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg5NpoUhxAO/
+  vidéo · temps forts : 6 passages (5s, 8s, 10s, 18s, 64s, 70s) sur 180 s
+  reel · 10.6 s · 7 plans dont 7 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg5eyBiD2zF/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg5ezwFB2JK/
   ✅ STORY PUBLIÉE (vidéo)
 Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
