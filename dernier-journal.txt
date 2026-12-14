@@ -1,1 +1,63 @@
-Pas de post : dernier post il y a 89 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 3 infos
+Web · IGN FRANCE → 3 infos
+Web · JEUXVIDEO.COM → 5 infos
+Web · INSIDER GAMING → 1 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 1666 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1676 / 10000)
+226 infos fraîches et jamais traitées (sur 440 lues)
+   6/10 ✓ « GTA VI Players Discover a New Glitch That Sends Them Flying Across the »
+   6/10 ✓ « GTA VI Atlantis Discovery Excites Fans! »
+   8/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement »
+   7/10 ✓ « GTA VI Players Think Rockstar Referenced a Real-Life Airport Shooting  »
+   8/10 ✓ « Travis Scott Spotted Shooting Music Video in Miami With 'GTA 6' Lucia  »
+   5/10 ✗ trop faible (mini 6) « GTA VI: The ‘Grand Theft Auto’ franchise’s deep ties to the music indu »
+   0/10 ✗ pas une news « How To Use A Cheat Code To Turn GTA 6 Into A Chaos Simulator »
+   0/10 ✗ pas une news « 'GTA 6' finally gets a true price drop on PS5 — save $10 now at Woot »
+   5/10 ✗ trop faible (mini 6) « Take-Two taking a hit despite record-breaking GTA VI debut »
+   8/10 ✗ déjà publiée « XBOX Confirms Accounts Being Banned Due To ‘GTA 6’ Achievement »
+   4/10 ✗ trop faible (mini 6) « Who’s making nine figures in health care, and the hospital scene in GT »
+   0/10 ✗ pas une news « GTA 6 Just Got Its First Discount Before Christmas »
+   6/10 ✓ « GTA 6’s Mandy on Becoming the Internet’s Favorite Ex-Girlfriend: ‘I Ca »
+   7/10 ✓ « The PS5 has faced shortages since 2020, and GTA 6 sold it out again »
+   6/10 ✓ « GTA VI sur PC : VODKA passe les 40 images par seconde et fait mieux qu »
+   7/10 ✓ « Trashed would-be carjacker told cops he ‘wanted to reenact’ GTA 6: cop »
+   8/10 ✗ déjà publiée « Des comptes Xbox suspendus… à cause d’un succès de GTA 6 »
+   6/10 ✓ « This Android Auto user figured out how to play GTA 6 on their car’s di »
+   8/10 ✗ déjà publiée « GTA 6 got Xbox gamers suspended from online accounts and I swear you w »
+   7/10 ✓ « GTA 6 Modder Builds Working PS2 Emulator That Lets You Play Classic Ga »
+   4/10 ✗ trop faible (mini 9) « Sword & Fairy: The Twin Blades, le remake de Sword and Fairy 4, sortir »
+GAMING · 10 infos retenues, meilleure : « GTA VI Players Think Rockstar Referenced a Real-Life Airport Shooting In The Gam » (7/10)
+  photo · échec : image trop petite (48x48)
+  photo · 1 image(s) : 1200x675
+  contexte · 3 complément(s) : @ROCKSTARINTEL, ROCKSTAR INTEL
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · trouvée sur X « GTA 6 airport NPC Gary Plauche » (1654 likes) : most peaceful npc in gta 6: https://t.co/j6ka9kwn7i
+  vidéo · téléchargée (16 s, 1 Mo)
+  vidéo · 16 images analysées, texte incrusté sur 16
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Un braquage réel caché dans GTA 6 » (4 slides)
+  voix · contrôle OK (94%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.7 s)
+  reel · 10.3 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg8UtB4jam2/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg8UuxKhRj6/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : réponse en 2 s
