@@ -6,7 +6,7 @@ Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 102 infos
+Web · GOOGLE NEWS → HTTP 429
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 2 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -15,54 +15,54 @@ Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 3 infos
-Web · IGN FRANCE → 2 infos
-Web · JEUXVIDEO.COM → 7 infos
+Web · IGN FRANCE → 3 infos
+Web · JEUXVIDEO.COM → 6 infos
 Web · INSIDER GAMING → 2 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 1629 / 10000)
-X · @RockstarIntel → 7 tweets lus, 6 gardés (ce mois : 1636 / 10000)
-198 infos fraîches et jamais traitées (sur 428 lues)
-   6/10 ✓ « List of Movie References Found in GTA VI Achievements »
-   5/10 ✗ déjà publiée « GTA VI Has Found an Unexpected Audience at a French Retirement Home! »
-   7/10 ✓ « GTA VI Is No Longer The Highest-Rated Game But Is That Fair? »
-   9/10 ✗ déjà publiée « GTA VI Wins Game of the Year At The Game Awards »
-   8/10 ✗ déjà publiée « A Taiwanese Flag in GTA VI Has Angered Chinese Players »
-   6/10 ✗ déjà publiée « GTA VI Players Discover a Hidden Message in a Radio Song, But What Doe »
-   4/10 ✗ pas une news « What lessons should the games industry take from GTA 6? | Year in Revi »
-   7/10 ✗ déjà publiée « Why did Xbox ban players over a GTA 6 achievement? Profiles were repor »
-   3/10 ✗ pas une news « Yacht vide GTA 6 : où trouver l'Undaunted, le yacht abandonné à l'oues »
-   6/10 ✓ « When Will GTA 6 Online Come Out? Polymarket Odds on the GTA 6 Online R »
-   6/10 ✓ « LarpCity v1.4 rc 1 pour Grand Theft Auto VI corrige les gels de plusie »
-   2/10 ✗ pas une news « When And How Do You Get The Key Cloner In GTA 6 So You Can Start Steal »
-   4/10 ✗ pas une news « GTA 6 feels like a blend of my beloved Watch Dogs 2 and Yakuza, juggli »
-   2/10 ✗ pas une news « GTA 6 Mushroom Trip: How to Escape the Maze and Permanently Boost Stam »
-   6/10 ✓ « Did Kerry King Block Avenged Sevenfold from Appearing on GTA 6? »
-   6/10 ✓ « Le portage non officiel sur PC de GTA VI VODKA v0.7.2 a bénéficié d'un »
-   7/10 ✗ déjà publiée « GTA VI’s Grossest Heist Yet: Player Blasts Jewelry Store With Manure,  »
-   7/10 ✗ déjà publiée « GTA 6: des joueurs Xbox suspendus à cause du titre d'un Succès »
-   3/10 ✗ pas une news « Driving In GTA 6 »
-   7/10 ✗ déjà publiée « GTA 6 n’est plus le jeu le mieux noté de l’histoire »
-   4/10 ✗ trop faible (mini 9) « Un Nioh 4 est-il possible ? Team Ninja voudrait créer un nouvel épisod »
-   6/10 ✗ trop faible (mini 9) « Divinity : Larian présentera du gameplay en avril 2027, et publie une  »
-   5/10 ✗ trop faible (mini 9) « Le studio derrière Power Rangers: Battle of the Grid ferme ses portes, »
-   6/10 ✗ trop faible (mini 9) « Spyro: A Realm Beyond : Une game-key card sur Switch 2, la jaquette dé »
-GAMING · 6 infos retenues, meilleure : « GTA VI Is No Longer The Highest-Rated Game But Is That Fair? » (7/10)
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 1638 / 10000)
+X · @RockstarIntel → 10 tweets lus, 9 gardés (ce mois : 1648 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 8 gardés (ce mois : 1656 / 10000)
+150 infos fraîches et jamais traitées (sur 337 lues)
+   3/10 ✗ pas une news « This Is A Psychological Effect GTA VI Is Having on Players »
+   7/10 ✓ « A Taiwanese Flag in GTA VI Has Angered Chinese Players  »
+   2/10 ✗ pas une news « How to Create Tommy Vercetti's Iconic Outfits in GTA VI »
+   6/10 ✓ « GTA VI Players Think Rockstar Referenced a Real-Life Airport Shooting  »
+   3/10 ✗ pas une news « List of Movie References Found in GTA VI Achievements »
+   0/10 ✗ pas une news « GTA VI Has Found an Unexpected Audience at a French Retirement Home! »
+   0/10 ✗ pas une news « GTA VI Players Discover a Hidden Message in a Radio Song, But What Doe »
+   7/10 ✗ déjà publiée « A Taiwanese Flag in GTA VI Has Angered Chinese Players »
+   4/10 ✗ pas une news « vous êtes tellement occupés à suivre l’histoire de gta 6 que vous oubl »
+   5/10 ✗ pas une news « Rainy weather in GTA VI looks like real world. »
+   4/10 ✗ pas une news « The way the Game Awards orchestra transitioned from Control to GTA 6 w »
+   3/10 ✗ pas une news « “GTA 6 MUSIC IS TRASH” »
+   6/10 ✓ « GTA VI Players Discover a New Glitch That Sends Them Flying Across the »
+   4/10 ✗ pas une news « Top 10 des meilleurs jeux 2026 : GTA 6, Zelda et pépites »
+   8/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement »
+   8/10 ✗ déjà publiée « Jouer à GTA 6 peut vous faire bannir votre compte ! Une IA de bannisse »
+   7/10 ✓ « GTA 6 boss says it's "harder to know where to stop" with complexity in »
+   0/10 ✗ pas une news « Pêche à la drogue mais respect des feux rouges : Jacqueline, 82 ans et »
+   8/10 ✓ « Des joueurs ont ajouté la compatibilité VR à GTA 6 avant même l'annonc »
+   3/10 ✗ pas une news « Our Early GTA 6 Predictions, Graded: What We Got Right and Wrong »
+   5/10 ✗ trop faible (mini 9) « Le remake de Star Wars: Knights of the Old Republic changera beaucoup  »
+GAMING · 5 infos retenues, meilleure : « A Taiwanese Flag in GTA VI Has Angered Chinese Players  » (7/10)
   photo · échec : image trop petite (48x48)
   photo · 1 image(s) : 1200x675
-  contexte · 3 complément(s) : @ROCKSTARINTEL, GTA BOOM, ROCKSTAR INTEL
+  contexte · 3 complément(s) : @ROCKSTARINTEL
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « GTA VI Metacritic score 98 » (2997 likes) : gta vi has fallen to a 98 score on metacritic
-
-the legend of zelda: oc
-  vidéo · téléchargée (5 s, 0 Mo)
-  vidéo · 5 images analysées, texte incrusté sur 0
-  couverture · photo1 · zoom 1.0 · propre
-  carrousel prêt : « GTA VI n'est plus le jeu le mieux noté » (4 slides)
-  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
+  vidéo · recherche X « GTA VI Taiwanese flag » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Taiwanese flag » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « GTA 6 gameplay » (24994 likes) : gta vi gameplay - you need to make the tourist drop their camera from 
+  vidéo · téléchargée (46 s, 12 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 36
+  couverture · video@1s · zoom 1.0 · propre
+  carrousel prêt : « Un drapeau de Taïwan dans GTA VI irrite des joueurs » (3 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.8-flash-tts)
   voix · Gemini (Aoede) (8.4 s)
-  reel · 10.0 s · 6 plans dont 6 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/Dg7yTmrIaRs/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg7yVS4hzz8/
+  vidéo · 12 images analysées, texte incrusté sur 10
+  vidéo · temps forts : 6 passages (2s, 6s, 14s, 20s, 30s, 32s) sur 46 s
+  reel · 10.1 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg8DiiHAE3C/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg8DkK-SSj1/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 12 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 3 s
+Gemini : gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : réponse en 3 s
