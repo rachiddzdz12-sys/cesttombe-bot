@@ -2,17 +2,15 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @le.bruit.rap (15 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 6 / 100
+Instagram · posts publiés par l'API sur 24 h : 3 / 100
 Rap · @rap.minute → 12 posts lus
 Rap · @rapfractusofficiel → 12 posts lus
 Rap · @booska_p → 12 posts lus
-X · @RapFrActus → 0 tweets lus, 0 gardés (ce mois : 1439 / 9000)
-X · @FrenchRapUS → 10 tweets lus, 2 gardés (ce mois : 1449 / 9000)
+X · @RapFrActus → 0 tweets lus, 0 gardés (ce mois : 1449 / 9000)
+X · @FrenchRapUS → 0 tweets lus, 0 gardés (ce mois : 1449 / 9000)
 X · @Rapunchline → 0 tweets lus, 0 gardés (ce mois : 1449 / 9000)
 X · @SpotifyFrance → 0 tweets lus, 0 gardés (ce mois : 1449 / 9000)
-3 infos fraîches et jamais traitées (sur 38 lues)
-   0/10 ✗ pas une news « 🚨 ROCKSTAR GAMES A EXPLIQUÉ LES NOUVEAUX NIVEAUX DE RECHERCHE DE GTA V »
-   4/10 ✗ trop faible (mini 6) « Ronisia est dans Alive pour une performance live inédite, à retrouver  »
-   0/10 ✗ pas une news « Après avoir démocratisé l’univers de l’alpinisme, notamment grâce à so »
+1 infos fraîches et jamais traitées (sur 36 lues)
+   2/10 ✗ pas une news « On va bien manger ce mercredi 🍿 »
 RAP FR · 0 infos retenues
 Gemini : gemini-flash-lite-latest : réponse en 1 s

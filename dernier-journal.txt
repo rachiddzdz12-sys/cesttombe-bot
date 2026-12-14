@@ -1,1 +1,68 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 2 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 3 infos
+Web · IGN FRANCE → 2 infos
+Web · JEUXVIDEO.COM → 8 infos
+Web · INSIDER GAMING → 1 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 1598 / 10000)
+X · @RockstarIntel → 1 tweets lus, 1 gardés (ce mois : 1599 / 10000)
+164 infos fraîches et jamais traitées (sur 423 lues)
+  10/10 ✗ déjà publiée « GTA VI Wins Game of the Year At The Game Awards »
+   8/10 ✓ « GTA 6 Official Post-Launch Release Lands December 18 »
+   2/10 ✗ pas une news « GTA 6 : où trouver les 17 magazines de tatouage pour Jason et Lucia »
+   6/10 ✓ « Enthusiast runs ‘GTA: Vice City’ on a virtual smartphone in ‘GTA VI’ »
+   3/10 ✗ pas une news « Elle transforme les corvées de son copain en missions GTA 6 : voici co »
+   2/10 ✗ pas une news « Tatouages GTA 6 : où trouver les 17 magazines (Jason et Lucia) ? »
+   7/10 ✓ « De faux installateurs GTA 6 sur GitHub volent les comptes Steam »
+   7/10 ✗ déjà publiée « Fake GTA 6 GitHub Projects Steal Steam Accounts and Crypto Wallets Thr »
+   9/10 ✗ déjà publiée « Des joueurs Xbox débloquent un succès grossier sur GTA 6 et se font ba »
+   9/10 ✗ déjà publiée « Xbox says players are being ‘incorrectly suspended’ after earning GTA  »
+   9/10 ✗ déjà publiée « How GTA 6′ s ‘Tits Ass Drug Money’ Achievement Led AI To Issue Multipl »
+   9/10 ✗ déjà publiée « Des joueurs Xbox débloquent un succès grossier sur GTA 6 et se font ba »
+   9/10 ✗ déjà publiée « GTA 6 Xbox players banned for unlocking basic achievement: Here's how  »
+   5/10 ✗ trop faible (mini 6) « M. Shadows suggests Kerry King was behind Avenged Sevenfold's GTA VI s »
+   7/10 ✓ « The 5 biggest 'GTA 6' moments of 2026 »
+   2/10 ✗ pas une news « How to Create Tommy Vercetti’s Iconic Outfits in GTA VI »
+   2/10 ✗ pas une news « How to Create Tommy Vercetti’s Iconic Outfits in GTA VI »
+   9/10 ✗ déjà publiée « XBOX has suspended certain accounts... because of the achievement for  »
+   7/10 ✗ déjà publiée « GTA 6 sur PC : de faux projets GitHub gonflés aux étoiles pillent vos  »
+   6/10 ✓ « The Psychological Effect GTA VI Is Having on Players »
+   5/10 ✗ trop faible (mini 9) « 007 First Light atteint les 5 millions de ventes avant même sa sortie  »
+   7/10 ✗ trop faible (mini 9) « « Les romans sont notre Bible » : CD Projekt Red veut rester fidèle à  »
+   4/10 ✗ trop faible (mini 9) « Chez Xbox, la confiance des employés envers la direction est en déclin »
+   6/10 ✗ trop faible (mini 9) « La version 1.0 de Path of Exile 2 démarre en trombe avec des chiffres  »
+   7/10 ✗ trop faible (mini 9) « Les sorties jeux vidéo de la semaine du 14 décembre (Silver Palace, Yo »
+GAMING · 5 infos retenues, meilleure : « GTA 6 Official Post-Launch Release Lands December 18 » (8/10)
+  article · screenrant.com
+  article · 2771 caractères lus
+  photo · 1 image(s) : 1600x900
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 in game trading cards » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « in trading » (1386 likes) : mfs still trading memecoins in 2026 https://t.co/mosdahmwzl
+  vidéo · téléchargée (19 s, 2 Mo)
+  vidéo · 19 images analysées, texte incrusté sur 1
+  couverture · video@12s · zoom 1.0 · propre
+  carrousel prêt : « Des cartes GTA 6 prévues pour décembre 2026 » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (9.6 s)
+  reel · 11.2 s · 7 plans dont 7 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg7QCzADwKQ/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg7QFaiK5cd/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
