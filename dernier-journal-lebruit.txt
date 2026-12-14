@@ -1,14 +1,1 @@
-Mode : auto
-Meta · token valide (utilisateur : cesttombe-bot)
-Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
-Instagram · @le.bruit.rap (15 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 9 / 100
-Rap · @rap.minute → 12 posts lus
-Rap · @rapfractusofficiel → 12 posts lus
-Rap · @booska_p → 12 posts lus
-X · @RapFrActus → 10 tweets lus, 1 gardés (ce mois : 1420 / 9000)
-X · @FrenchRapUS → 10 tweets lus, 4 gardés (ce mois : 1430 / 9000)
-X · @Rapunchline → 2 tweets lus, 2 gardés (ce mois : 1432 / 9000)
-X · @SpotifyFrance → 7 tweets lus, 7 gardés (ce mois : 1439 / 9000)
-0 infos fraîches et jamais traitées (sur 50 lues)
-RAP FR · aucune info fraîche
+Pas de post : hors horaires (09:01 à Paris)
