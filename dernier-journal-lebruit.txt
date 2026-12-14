@@ -6,11 +6,12 @@ Instagram · posts publiés par l'API sur 24 h : 3 / 100
 Rap · @rap.minute → 12 posts lus
 Rap · @rapfractusofficiel → 12 posts lus
 Rap · @booska_p → 12 posts lus
-X · @RapFrActus → 0 tweets lus, 0 gardés (ce mois : 1449 / 9000)
-X · @FrenchRapUS → 0 tweets lus, 0 gardés (ce mois : 1449 / 9000)
-X · @Rapunchline → 0 tweets lus, 0 gardés (ce mois : 1449 / 9000)
-X · @SpotifyFrance → 0 tweets lus, 0 gardés (ce mois : 1449 / 9000)
-1 infos fraîches et jamais traitées (sur 36 lues)
-   2/10 ✗ pas une news « On va bien manger ce mercredi 🍿 »
+X · @RapFrActus → 10 tweets lus, 1 gardés (ce mois : 1459 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 9 gardés (ce mois : 1469 / 9000)
+X · @Rapunchline → 1 tweets lus, 1 gardés (ce mois : 1470 / 9000)
+X · @SpotifyFrance → 1 tweets lus, 1 gardés (ce mois : 1471 / 9000)
+2 infos fraîches et jamais traitées (sur 48 lues)
+   4/10 ✗ trop faible (mini 6) « 🚨 AKHENATON ET LA LONGÉVITÉ DANS LE RAP »
+   3/10 ✗ pas une news « CORTEIZ, C’EST BIEN PLUS QUE DU STREETWEAR.  »
 RAP FR · 0 infos retenues
 Gemini : gemini-flash-lite-latest : réponse en 1 s
