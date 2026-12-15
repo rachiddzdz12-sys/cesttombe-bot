@@ -1,1 +1,40 @@
-Pas de post : dernier post il y a 179 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (15 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → 10 tweets lus, 0 gardés (ce mois : 1588 / 9000)
+X · @FrenchRapUS → 10 tweets lus, 9 gardés (ce mois : 1598 / 9000)
+X · @Rapunchline → 3 tweets lus, 3 gardés (ce mois : 1601 / 9000)
+X · @SpotifyFrance → 1 tweets lus, 1 gardés (ce mois : 1602 / 9000)
+12 infos fraîches et jamais traitées (sur 49 lues)
+   0/10 ✗ pas une news « 🚨 ALERTE !  »
+   0/10 ✗ pas une news « 🚨 SURRÉALISTE !  »
+   8/10 ✓ « 🚨 BOOBA RACONTE LES COULISSES DE SON FEAT AVEC FUTURE »
+   6/10 ✓ « Infinit réagit aux critiques sur sa proximité avec MC Pao 🥶 »
+   2/10 ✗ pas une news « Cet artiste réalise des posters personnalisés dans l’univers du rap fr »
+   3/10 ✗ pas une news « La scénographie d’Orelsan à Bercy 😂 »
+   7/10 ✓ « Travis Scott a inspiré l’Odyssée de Christopher Nolan »
+   8/10 ✓ « Ninho lance JUICY, sa marque de boisson 🥤 »
+   7/10 ✓ « Tiakola et Theodora, Timar et Rislène, TVLM feat OG Plugging... Toute  »
+   7/10 ✓ « 🚨ROHFF vient de sortir un NOUVEAU CLIP  »
+   7/10 ✓ « 🚨GUIZMO & HEUSS L’ENFOIRÉ sur le même morceau ! BOUBSON les a réunis p »
+   8/10 ✓ « L’influence monstrueuse de Kylian Mbappé 📈 »
+RAP FR · 8 infos retenues, meilleure : « 🚨 BOOBA RACONTE LES COULISSES DE SON FEAT AVEC FUTURE » (8/10)
+  photo · 1 image(s) : 1200x1200
+  visuels · deezer « Booba » → 6 image(s)
+  vidéo · recherche X « Booba Future interview » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Booba Future » : rien qui montre vraiment le sujet
+  vidéo · @boobaofficial : compte introuvable ou trop petit, pas de vidéo officielle
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « Booba raconte les coulisses de son featuring avec Future » (5 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (8.3 s)
+  reel LE BRUIT · 9.4 s · 5 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg-NSdTjXSj/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg-NUysINfl/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3-flash-preview : réponse en 11 s · gemini-3-flash-preview : ReadTimeout après 60 s · gemini-3-flash-preview : ReadTimeout après 60 s · gemini-3.1-flash-lite : réponse en 3 s
