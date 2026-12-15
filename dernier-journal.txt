@@ -6,9 +6,9 @@ Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 100 infos
+Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
-Web · BING ACTU VI → 2 infos
+Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
@@ -16,51 +16,54 @@ Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 1 infos
 Web · IGN FRANCE → 4 infos
-Web · JEUXVIDEO.COM → 6 infos
+Web · JEUXVIDEO.COM → 7 infos
 Web · INSIDER GAMING → 2 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 1708 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1718 / 10000)
-220 infos fraîches et jamais traitées (sur 429 lues)
-   6/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement  »
-   6/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement »
-   5/10 ✗ trop faible (mini 6) « The Strangest Sidequests in ‘GTA VI’ »
-   7/10 ✓ « GTA 6 fans get a major surprise as Rockstar announces 'Vice City Dream »
-   8/10 ✓ « GTA VI Launch Event Breaks Records, Earns Miami Heat $5 Million In 1 N »
-   2/10 ✗ pas une news « Varan du Nil GTA 6 : Où trouver cet animal à chasser pour Bret ? »
-   7/10 ✓ « Un dirigeant d'Epic Games estime que quelques mois suffisent à l'IA po »
-   4/10 ✗ pas une news « GTA 6 : Toutes les radios et leurs playlists, la liste complète des mu »
-   7/10 ✗ déjà publiée « Epic Games : recréer GTA 6 en quelques mois avec l'IA ? »
-   5/10 ✗ trop faible (mini 6) « Final Fantasy VII Revelation sera encore plus lourd que GTA 6 »
-   1/10 ✗ pas une news « Voiture la plus chère à revendre dans GTA 6 : Emerus, Zorrusso, Furia… »
-   7/10 ✗ déjà publiée « Refaire GTA 6 en quelques mois : pour le n°2 d’Epic Games, « aucune de »
-   6/10 ✓ « GTA 6 March 2027 Release: It's a Vice City Soundtrack Album, Not the P »
-   5/10 ✗ déjà publiée « À 82 ans, elle découvre GTA 6 après la perte de son mari : ce jeu lui  »
-   7/10 ✗ déjà publiée « Le directeur des opérations d’Epic Games affirme que la création d’un  »
-   7/10 ✗ déjà publiée « Le directeur des opérations d’Epic Games affirme que la création d’un  »
-   5/10 ✗ déjà publiée « GTA 6 : un émulateur PS2 (PS6SX2) tourne sur la télé de Jason »
-   2/10 ✗ pas une news « All 17 GTA 6 SCOOP Container Locations and Their Free Vehicles »
-   8/10 ✓ « Justice révèle avoir enregistré plus de musique pour « GTA VI » que du »
-   8/10 ✗ déjà publiée « Justice Says They Recorded More Music for 'GTA VI' Than They Have Rele »
-   4/10 ✗ trop faible (mini 9) « Les premiers retours sur Pragmata étaient si catastrophiques en intern »
-   3/10 ✗ trop faible (mini 9) « « Nous adorons les droïdes, mais nous n’utilisons pas l’IA » : Saber p »
-   4/10 ✗ trop faible (mini 9) « Saros : L’acteur Rahul Kohli pourrait bien quitter l’industrie suite a »
-GAMING · 5 infos retenues, meilleure : « GTA VI Launch Event Breaks Records, Earns Miami Heat $5 Million In 1 Night » (8/10)
-  photo · 4 image(s) : 1280x720, 1080x1080, 1247x1224, 1280x719
-  contexte · 3 complément(s) : @ROCKSTARGAMES, GTABASE, JEUXVIDEO.COM
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 1726 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1736 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 6 gardés (ce mois : 1744 / 10000)
+224 infos fraîches et jamais traitées (sur 448 lues)
+   6/10 ✓ « GTA VI Atlantis Discovery Excites Fans!  »
+   6/10 ✓ « GTA VI Players Discover a New Glitch That Sends Them Flying Across the »
+   8/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement  »
+   8/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement »
+   7/10 ✓ « The gamers found a way around the gay protected GTA VI dance club zone »
+   7/10 ✗ déjà publiée « Someone figured out a way to kill people in a GTA 6 nightclub by attac »
+   6/10 ✓ « I am convinced the Raymond/Ernesto/Boobie plot is going to be followed »
+   6/10 ✓ « En la base militar del GTA 6 hay un soldado diciendo que en la de san  »
+   0/10 ✗ pas une news « GTA 6: How to Get Lucia and Jason’s 2022 Leak Outfits »
+   7/10 ✓ « Epic Exec Says No ‘GTA 6’ Features Are ‘Out Of Reach Of AI’ »
+   5/10 ✗ trop faible (mini 6) « Bryson City native brings dozens of 'Grand Theft Auto VI' characters t »
+   6/10 ✓ « GTA VI Ships 30 Accessibility Features on PS5 »
+   5/10 ✗ déjà publiée « Bryson City native brings dozens of 'Grand Theft Auto VI' characters t »
+   7/10 ✗ déjà publiée « De la résidence seniors à l’Etat fictif de Leonida, Jacqueline, 82 ans »
+   0/10 ✗ pas une news « GTA 6: The 73 best Easter eggs and secrets found in Leonida so far »
+   0/10 ✗ pas une news « Pour jouer à GTA VI sur une dalle OLED, cet nouvel écran PC QHD de 27  »
+   6/10 ✓ « Modder plays GTA Vice City Stories inside GTA VI, using Jason’s home c »
+   7/10 ✗ déjà publiée « Sick of Running Away From the Cops in GTA 6? Just Spray Everyone With  »
+   7/10 ✓ « Xbox Lifts GTA VI Achievement Bans: 1 Fix, 0 Counts »
+   6/10 ✗ déjà publiée « GTA 6 modder brings 20-year-old Vice City Stories back to life on Jaso »
+   6/10 ✗ déjà publiée « Epic Games COO: Human Validation of Fun Is AI's 1 Gap »
+GAMING · 9 infos retenues, meilleure : « GTA VI Atlantis Discovery Excites Fans!  » (6/10)
+  photo · échec : image trop petite (48x48)
+  photo · 1 image(s) : 1200x675
+  contexte · 1 complément(s) : @ROCKSTARINTEL
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « Miami Heat Vice City event GTA 6 » (349 likes) : begini cara peroleh “ultimate version grotti cheetah” secara gratis di
-  vidéo · téléchargée (25 s, 2 Mo)
-  vidéo · 25 images analysées, texte incrusté sur 25
-  couverture · video@0s · zoom 1.4 · propre
-  carrousel prêt : « Le lancement de GTA 6 rapporté 5 millions de dollars au Miami Heat » (5 slides)
-  voix · contrôle OK (88%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (6.5 s)
-  vidéo · 10 images analysées, texte incrusté sur 10
-  vidéo · temps forts : 5 passages (1s, 4s, 10s, 20s, 22s) sur 25 s
-  reel · 8.1 s · 5 plans dont 5 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/Dg90zA6jz2a/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg90308qNKh/
+  vidéo · recherche X « GTA 6 Atlantis discovery » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Atlantis discovery » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « GTA 6 gameplay » (35482 likes) : another gta 6 online leak showing the liberty city map from gta 4. the
+  vidéo · téléchargée (128 s, 29 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 40
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Découverte sur l'Atlantide dans GTA 6 » (4 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (12.5 s)
+  voix · 12.5 s → accélérée ×1.13 (11.0 s)
+  vidéo · 14 images analysées, texte incrusté sur 14
+  vidéo · temps forts : 7 passages (29s, 38s, 40s, 44s, 116s, 122s, 125s) sur 128 s
+  reel · 12.6 s · 8 plans dont 8 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg-GWnQjyHZ/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg-GZI_TgmE/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : ReadTimeout après 60 s · gemini-flash-lite-latest : réponse en 2 s

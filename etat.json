@@ -1,17 +1,5 @@
 {
  "vus": {
-  "x:2127540996565070246": "2026-12-01T13:01:53.367817+00:00",
-  "x:2127442724924359066": "2026-12-01T13:01:53.367817+00:00",
-  "x:2127615270844031340": "2026-12-01T13:01:53.367817+00:00",
-  "x:2127385236686442716": "2026-12-01T13:01:53.367817+00:00",
-  "x:2127338158669062440": "2026-12-01T13:01:53.367817+00:00",
-  "web:gamesradar:dt2XWs3Ht48fZnfgDRaXgY": "2026-12-01T13:01:53.367817+00:00",
-  "web:insider gaming:https://insider-gaming.com/?p=243281": "2026-12-01T13:01:53.367817+00:00",
-  "web:gta boom:https://www.gtaboom.com/gta-6-mushroom-trip-location-and-rewards-how-to-get-a-permanent-stamina-boost-467c": "2026-12-01T13:01:53.367817+00:00",
-  "web:insider gaming:https://insider-gaming.com/?p=243282": "2026-12-01T13:01:53.367817+00:00",
-  "web:gtabase:https://www.gtabase.com/red-dead-redemption-2/rdr2-news/red-dead-online-monthly-update-december-1-january-4-holidays-season-rewards-discounts": "2026-12-01T13:01:53.367817+00:00",
-  "x:2127533181519696089": "2026-12-01T13:01:53.367817+00:00",
-  "x:2127555274630471830": "2026-12-01T13:01:53.367817+00:00",
   "ig:17883701922554039": "2026-12-01T15:31:35.620595+00:00",
   "web:google news:CBMiYEFVX3lxTE5ma2pvWmdhT01QQUt5LVQwUmt5Zko4WnRRdE80UVNLYzJsYjBYNEhtcHhuQkxNc01Hb3JCcjNWVmdxTUxNVXVUN0V4eWlDTzA4S2VxWUNFbU9mall0ajMwSQ": "2026-12-01T15:31:35.620595+00:00",
   "web:google news:CBMifkFVX3lxTE1Pb2VXbHZIN0NJMDZMTVdBVUVFbEZXQTBXTlRvWDBYNE1Fem9ZSDFDWUE5XzdBMnNoZWYyVDhfRGY4SVRXT3Rxb0xTMHdUVkt5eHRFWlBqaVpCNXBVQkJjQjlncjZ3ZG03a0NKVVlaRHI3VFRYMy02NVJEWXVCdw": "2026-12-01T15:31:35.620595+00:00",
@@ -924,17 +912,14 @@
   "ag:https://www.actugaming.net/?p=842975": "2026-12-15T10:31:57.945260+00:00",
   "ag:https://www.actugaming.net/?p=842943": "2026-12-15T10:31:57.945260+00:00",
   "ag:https://www.actugaming.net/?p=842940": "2026-12-15T10:31:57.945260+00:00",
-  "web:rockstar intel:https://rockstarintel.com/?p=45674": "2026-12-15T10:31:57.945260+00:00"
+  "web:rockstar intel:https://rockstarintel.com/?p=45674": "2026-12-15T10:31:57.945260+00:00",
+  "web:google news:CBMiigFBVV95cUxQZ1B4MEIxYVh6M1h6V1luSUM2N2NXRm5RNGdBRk9yNlpJNnlTcTBQUHdpcGhxSVZUYnNKbHlVTEdWM0tSSXVtV0dyV1FKWHNtMnN6X19rZXN0SldEbkVhX2ZieFhWWkJNV2VSLV85d1A2UXFEYUt5bXVFalNWak54d2VVLTNqdm8xeUE": "2026-12-15T13:02:17.840835+00:00",
+  "web:google news:CBMiwgFBVV95cUxQSXREWDkwVXdnMG5hOUo1RFhKWWFMLWoyUks0VU9qNWoyams3TVZ1MkhnYnd1YVU1RWxYdGU3R3NGOTFzYUZ1WXRQQ0JaTlJuZHprNVdReHRhWlF6UXlBY0xCYUFNUERVODVpVWdTZXRPcndnX0Nval9wampEdjBFYUg0djQyUmRZcEItOVFMMXYzQVJ2OEZHSmw4V0M4TVVObjdvZU9xckpmclJVWHhZb1VMVmtmUFlHVmJ6TUwtVHNzdw": "2026-12-15T13:02:17.840835+00:00",
+  "web:google news:CBMidkFVX3lxTE1fSW95Y215RXFSVThiSWFOdDViMGdtb29CcVhuS3l5eV8tb3h4X2hTaTdDWVlqQ3RnT25yekJfR2dCVXltdTl5SENsR3lmczJVbm9HUmRaaHo4X09WYTJJLVJXSXlQWm5lWHJqRGJJUWwxdUhLY0E": "2026-12-15T13:02:17.840835+00:00",
+  "web:google actu:CBMi2AFBVV95cUxPM3hrRWVTODNnY1lXbHpNdGx0OHdHTDNEaDFzbkpRVFVTSnNaR2lpU3dnMTNZRUtmQWI1MzdjY0lIS3ZzUjBsSzlhc2dTaUs5RllwYnRkb0tPekdaMXQ2UUpFdXc5Q2R6cnBHSTNwdG9mZ0xBbUM3aFAyOGlqVnY4dU9uUWFrcjJXcmItcEYzeFpTLXFoU2NrbWJuSmNMWmRqWF8tLXpDRmQtNDNra2thQ1pDM1ZvcnVDNjNBX0pwTld1TmkwcExlTk5UVlBOYjZRdTV6MW1Wc00": "2026-12-15T13:02:17.840835+00:00",
+  "x:2132808137820324008": "2026-12-15T13:02:17.840835+00:00"
  },
  "publies": [
-  {
-   "ts": "2026-11-17T12:31:57.210780+00:00",
-   "categorie": "GAMING",
-   "titre": "GTA 6 : le point sur la date des tests",
-   "source_id": "web:google news:CBMiakFVX3lxTE9tb2V2ZFkxSmota3pGNkhpSU9pQVFrU3dzS2ZyMGR0cnFqZHZpOE1YamNvR3ZsMEpRS1dUTHhLYXVkTExJVUsxczMwcjNaVHpHNDR1R1ZQQkFUS2lNOUdJdDJKVjJYYURJYkE",
-   "lien": "https://www.instagram.com/p/Df18YcgF3ro/",
-   "reel": "https://www.instagram.com/reel/Df18ayLiIG0/"
-  },
   {
    "ts": "2026-11-17T13:31:37.652841+00:00",
    "categorie": "GAMING",
@@ -3592,13 +3577,22 @@
    "lien": "https://www.instagram.com/p/Dg90zA6jz2a/",
    "reel": "https://www.instagram.com/reel/Dg90308qNKh/",
    "story": "18028678085715682"
+  },
+  {
+   "ts": "2026-12-15T13:02:17.840835+00:00",
+   "categorie": "GAMING",
+   "titre": "Découverte sur l'Atlantide dans GTA 6",
+   "source_id": "x:2132808137820324008",
+   "lien": "https://www.instagram.com/p/Dg-GWnQjyHZ/",
+   "reel": "https://www.instagram.com/reel/Dg-GZI_TgmE/",
+   "story": "18122977637101568"
   }
  ],
  "x_mois": {
   "mois": "2026-12",
-  "tweets": 1726
+  "tweets": 1751
  },
  "x_recherches": {
-  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-15T08:02:08.122559+00:00"
+  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-15T13:02:40.276189+00:00"
  }
 }
