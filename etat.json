@@ -1,15 +1,5 @@
 {
  "vus": {
-  "web:google news:CBMidkFVX3lxTFBQcXhILVkwRnpSWFRnUURSUTVIdjJTUDJfZkJIcmpWVFQ2RnNyTTZVRmRxWDAtaXlDRGdoZTNXODBabjFtN1NNWE9PX0g0NFpxd1BrSkROa2JXdUFjMkNYb2c5S0s1U2tVZ3loTU1qWDRzNTZwcFE": "2026-12-01T10:31:29.363437+00:00",
-  "web:google actu:CBMipwFBVV95cUxOeVZ1R0FEMUFQcXB5VWROT3Y1TW9CVFhMZ281bnktelQ2NFdmSmdYTkxMcGZ1NjlnRmZBSUFmR1FNcWFiQ3ZEOUtwQ3hrdVpuNi1vSUZWeVFCZEpPelVJcHFiM3JSNEw0RW1JRVBCaXp2M2UxN2p5SWZQVFJUdHcteUw3dEFNSlA1WnhacWtoamFqNG01S2RSSktGQUJXZ1RoTGM1OXVhTQ": "2026-12-01T10:31:29.363437+00:00",
-  "web:rockstar intel:https://rockstarintel.com/?p=45177": "2026-12-01T10:31:29.363437+00:00",
-  "web:google actu:CBMiswFBVV95cUxOM0JmZEtBRnVySk9Hekcxb0JKaW15TXVyUlFuRWtkMjByUmV5MDhGd1JQbjZyUElQdGtKMlpxQjZ3U1ZSaDJYTEJJRE80OWxoRkU4OXRhWTBSMF9PYmJCcWxZYVlUN0padUY3ekZpZmItUW92N1h5VUF4emE2NFNVQmpXVjhZbTdJZ3dsSHpnRU9PX0hiQXZZa0FlX2xpWEQ0d004eGg4LTh5QzRtakktZFFqSQ": "2026-12-01T10:31:29.363437+00:00",
-  "web:google news:CBMixwFBVV95cUxQUnRHX0dsUFB4WjZ2ay00ZTBMeEFDRkY1UU5uRzVqRG04SzgxYXE1UFc2blItOW1jSUJOeThnbktlclNBUVFYM0hGUmVtcndOTTk4YjJDX1Zsd3BTcHNDY3N2Vk9VZ1RTLUExU2lMUWZKemViMXhrVWwtbVI4VTl1UVRPSFFGay1FaEpXWWVxUEtfbkR2NEdVMTdVUG5JMmJWdmtXWUVHMWdNNFlHcEEwc1poY1NEYnlYWkluTVBsMlRFU1JDN0Nn": "2026-12-01T10:31:29.363437+00:00",
-  "ag:https://www.actugaming.net/?p=838060": "2026-12-01T10:31:29.363437+00:00",
-  "ag:https://www.actugaming.net/?p=838034": "2026-12-01T10:31:29.363437+00:00",
-  "ag:https://www.actugaming.net/?p=838030": "2026-12-01T10:31:29.363437+00:00",
-  "ag:https://www.actugaming.net/?p=838022": "2026-12-01T10:31:29.363437+00:00",
-  "web:rockstar intel:https://rockstarintel.com/?p=45175": "2026-12-01T10:31:29.363437+00:00",
   "x:2127540996565070246": "2026-12-01T13:01:53.367817+00:00",
   "x:2127442724924359066": "2026-12-01T13:01:53.367817+00:00",
   "x:2127615270844031340": "2026-12-01T13:01:53.367817+00:00",
@@ -924,17 +914,19 @@
   "web:google news:CBMiekFVX3lxTFBCSzRVLS1UQU5UOEZldDdnWkJFN2lrUVI5aU5JWGN5XzBHU0ZiSmNjb1dyNGVDemZhXzJtSVZ6Zng1MDMtaEpLYktJa1lteGlMczhtTUZKa3hxNDUweHB4WkQyWkNORHVtN25uTEU4a2docWJ2c29XUG5R": "2026-12-15T08:01:44.526245+00:00",
   "web:google actu:CBMigAFBVV95cUxNRlZrWkM5eUpxMkktZ3d1OEJ2aHpGdHQ3bE9LaGF0aGxPdDVhSTVUZU54bEd0VjVEOVZYc3dBTmFTMDRhai12c0FOVFlGS3pUdW1KazRjSkJzaGtWLW9MYlJWbjlRdGJqcDlTazJiRlVtVkZvakJfa0RwMlZqWkV0eg": "2026-12-15T08:01:44.526245+00:00",
   "web:google news:CBMiekFVX3lxTE9IeDBKRUNVSmtDQUhfNDRta3BBbk0teVZxcjQ3ek9LRWdROWV0OFVKRThaY3ptcHI3eF9QVS1YOWNUVmFPVEYxY1djeV9maXN3ZUJfWUtSckpPNEJNX0RiLUczR0lFTnZzOHdLaFBnbUh5cmdPMHY3WHFB": "2026-12-15T08:01:44.526245+00:00",
-  "x:2132566299804869078": "2026-12-15T08:01:44.526245+00:00"
+  "x:2132566299804869078": "2026-12-15T08:01:44.526245+00:00",
+  "web:google news:CBMifkFVX3lxTE5QbzRYZW5sYTljMXVXQm5OTnpINmlLTDgyTUR6SVFwb0N0MmhIdnV6NVUwVUdURmhBYWtWdnVFTE92NTkxWmRkdDBVXzkzZ1lLZmR1bE9aZjVSLVdNODFTaHMtU3BiNnAtWVVvRS1vZDVPSTVrSEhWamRFMmoyQdIBgwFBVV95cUxQdUpha0VzTkJkRFJOaFZFLTBlc1Fvb0szd1VhcFlLdG92cGhmb3FzREg2eHlreldoQm05YVpQQ0kxLWhLOENaSlBaWElLWURPRk03djZMMGJyNGxPUFJJdnF2Ulh1cmt1bEh5eGNRaVFGNHc0OFRiR25aM2tmUkltcUtiSQ": "2026-12-15T10:31:57.945260+00:00",
+  "web:google actu:CBMipgFBVV95cUxOYkxCWFhSNVNPRmVDeDlJeXZSUEM0N0l5ZzhQdjJhclBNSlBsaXVEQzdvZEoxamJGZXVIQS11dWgtR0pkVDFRSmdCZmhPTmZPZVNpb3ZZTVVLYk9tZC1QbWRsMHpHVWZKU1UzWFhjSktCeFJiTnBZV0g5UTNsUmh1SDRDTmZsbGpFbFFHUDJ4UzMyWlBTREJ5T2Rmc1JscFFMZndNWVpn": "2026-12-15T10:31:57.945260+00:00",
+  "web:google actu:CBMi1AFBVV95cUxQNVQta0Y1OHVNeWNYR1MzWDJuSFp1OTAwcmp2VHRxd1UtXzNkN0t0OXdjSWtDeERtTUtHNV9DUFJqdUl3VGtXOF94ZVNZaVBuT2p4cm11Ml8xYlA3XzRxbXJvdlpTUHFkd2x4ZTR1bkVYX2lEN05rUEREWXY4aVQ3OXlqdjRDNHFPamRBRHB3TGN1X2Jzc244UzBXV0dzVXJ3NTRzbVAwVGVKQmFSQk9wM0xYT3JRcFdmYmhtdzBFRVJxemZUTWRPempuWDlIWENPdWtQUQ": "2026-12-15T10:31:57.945260+00:00",
+  "web:google actu:CBMisAFBVV95cUxOZTItNVdrRi1RTEZzbDVOQ1drM2JtQ3pONFg4ZUhJWlltbDlXTUhVYVF4YnBxNG93bkU5UV8xMTZPS1NTcEJVRVUycXdtM0xmazNWRDByY0N2RVUtbFk0V29kSHk3d0lhVGtfQTZ1a29mNlozOVNRNGRaMmROSE9aY1ZneHJaSjVMV01VbmFTNVZHZmFFdnQtaXdOTVhWV1ZGczlaMVpYTUVCcGdpSTBWQg": "2026-12-15T10:31:57.945260+00:00",
+  "web:google actu:CBMifEFVX3lxTE9lejA2eC1UQkRnWlVKVFM1SGdVRzBRTXRvel8yUkNUc0d2TDFMX2J4aEd2N1A2QUFUVGVrSzBxbHZQQ1NKSV8xVUlId2ZjbG5ZanhZMVZZMDNJRmdabzhjZGRfY2RRZTFLMlFmaWxPRUgtRHNGVVBYQmpGTHk": "2026-12-15T10:31:57.945260+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-scoop-container-locations-all-17-free-vehicles-b7c6": "2026-12-15T10:31:57.945260+00:00",
+  "ag:https://www.actugaming.net/?p=842975": "2026-12-15T10:31:57.945260+00:00",
+  "ag:https://www.actugaming.net/?p=842943": "2026-12-15T10:31:57.945260+00:00",
+  "ag:https://www.actugaming.net/?p=842940": "2026-12-15T10:31:57.945260+00:00",
+  "web:rockstar intel:https://rockstarintel.com/?p=45674": "2026-12-15T10:31:57.945260+00:00"
  },
  "publies": [
-  {
-   "ts": "2026-11-17T11:01:52.330648+00:00",
-   "categorie": "GAMING",
-   "titre": "Les testeurs recevront GTA 6 le 18 novembre",
-   "source_id": "web:google news:CBMidkFVX3lxTE9fanFINGllZjRsUC1JajE2Y0R1VjFEblNxdkZQRFFmVVlaVzdSX0NVLXlXS0NPRkg2eU5qbXdjUU9zVEFYZDZRY3JlOW9zMjEtZ1VHOHhRbnlfaFNfaTRKYmhzQWRTTTl3VDZ4eFpFYXlXUEIycXc",
-   "lien": "https://www.instagram.com/p/Df1yCQRl6tL/",
-   "reel": "https://www.instagram.com/reel/Df1yFlLocfd/"
-  },
   {
    "ts": "2026-11-17T12:31:57.210780+00:00",
    "categorie": "GAMING",
@@ -3591,11 +3583,20 @@
    "lien": "https://www.instagram.com/p/Dg9jq6yjs5C/",
    "reel": "https://www.instagram.com/reel/Dg9juHkybpx/",
    "story": "18123490388075434"
+  },
+  {
+   "ts": "2026-12-15T10:31:57.945260+00:00",
+   "categorie": "GAMING",
+   "titre": "Le lancement de GTA 6 rapporté 5 millions de dollars au Miami Heat",
+   "source_id": "web:rockstar intel:https://rockstarintel.com/?p=45674",
+   "lien": "https://www.instagram.com/p/Dg90zA6jz2a/",
+   "reel": "https://www.instagram.com/reel/Dg90308qNKh/",
+   "story": "18028678085715682"
   }
  ],
  "x_mois": {
   "mois": "2026-12",
-  "tweets": 1708
+  "tweets": 1726
  },
  "x_recherches": {
   "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-15T08:02:08.122559+00:00"
