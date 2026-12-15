@@ -916,17 +916,22 @@
   "ag:https://www.actugaming.net/?p=842992": "2026-12-15T15:31:48.234217+00:00",
   "ag:https://www.actugaming.net/?p=842989": "2026-12-15T15:31:48.234217+00:00",
   "web:google news:CBMimAFBVV95cUxOZC15dXZVQ2d0NFlnOE1BbWNRTEo3TWhVN21MTUszZUVzd25PdVZxWHdndjhaNWxyNUpRamhDVzM4VU1UZXFWWnc5c0ZKYzFsUGJCZTNiTUlPU1ZwVzI1N1RjMC1mZzEtWGJFM3NWT19sUXhMMlJITTNfX2xBdWZVR1piSnZtTkNHVE5oMTdQanp2Szg4ZWs2dA": "2026-12-15T15:31:48.234217+00:00",
-  "x:2132793038388740510": "2026-12-15T15:31:48.234217+00:00"
+  "x:2132793038388740510": "2026-12-15T15:31:48.234217+00:00",
+  "x:2132580706916184416": "2026-12-15T18:01:57.153875+00:00",
+  "x:2132357165621158322": "2026-12-15T18:01:57.153875+00:00",
+  "web:google actu:CBMigAFBVV95cUxOLUk3ajA5Tlk1LVNXSmU5OTFnZU5fYXc0WVZhUDMtSEZvbVlXMk5GTmhqZjcxa3dyaEdOdUVuMGsydjEyQk8xdU1QUjNXUFF5aWx1YWdYVkFCWVh0aGJadGZzNE5GaDhZNmE2dlhBRHZNeDdRVDZWYkh5T3hmNko2bg": "2026-12-15T18:01:57.153875+00:00",
+  "web:insider gaming:https://insider-gaming.com/?p=242171": "2026-12-15T18:01:57.153875+00:00",
+  "web:google actu:CBMiiwFBVV95cUxPUkhJTFhRNkJ4cTVVWERCRTk0RktUVzFkazRLLU0wbFhqNzd4bjBCamFtTlRCOTlTQnZQMUt4MGxHWDhtNlhacDFvT1BVNTVfWWJuTGpEWDByTnUwRk9vZjRVVlpuSGlMLWc1aHgwNXBrYmFJc3dvVGltbFNlQXN0X1dWTVItUU5feDl3": "2026-12-15T18:01:57.153875+00:00",
+  "web:gamesradar:f8vH8B5x9C2hdxRrso6h9F": "2026-12-15T18:01:57.153875+00:00",
+  "web:insider gaming:https://insider-gaming.com/?p=239361": "2026-12-15T18:01:57.153875+00:00",
+  "web:ign france:https://fr.ign.com/until-dawn-2/94878/until-dawn-2-ne-propose-pas-doptions-graphiques-et-tourne-a-30-fps-a-la-fois-sur-ps5-standard-et-ps5": "2026-12-15T18:01:57.153875+00:00",
+  "ag:https://www.actugaming.net/?p=843025": "2026-12-15T18:01:57.153875+00:00",
+  "ag:https://www.actugaming.net/?p=843012": "2026-12-15T18:01:57.153875+00:00",
+  "ag:https://www.actugaming.net/?p=843002": "2026-12-15T18:01:57.153875+00:00",
+  "ag:https://www.actugaming.net/?p=843009": "2026-12-15T18:01:57.153875+00:00",
+  "x:2132851926576296346": "2026-12-15T18:01:57.153875+00:00"
  },
  "publies": [
-  {
-   "ts": "2026-11-17T14:31:32.895689+00:00",
-   "categorie": "GAMING",
-   "titre": "GTA VI fait exploser les ventes de GTA V",
-   "source_id": "x:2122691476819775933",
-   "lien": "https://www.instagram.com/p/Df2KBSNDZy6/",
-   "reel": "https://www.instagram.com/reel/Df2KFfaD_l_/"
-  },
   {
    "ts": "2026-11-17T15:31:38.158438+00:00",
    "categorie": "GAMING",
@@ -3586,13 +3591,22 @@
    "lien": "https://www.instagram.com/p/Dg-XQ2Fl3_2/",
    "reel": "https://www.instagram.com/reel/Dg-XSQrPdlG/",
    "story": "18002318919023671"
+  },
+  {
+   "ts": "2026-12-15T18:01:57.153875+00:00",
+   "categorie": "GAMING",
+   "titre": "GTA+ offre des bonus dans GTA Online",
+   "source_id": "x:2132851926576296346",
+   "lien": "https://www.instagram.com/p/Dg-oi7aCVTS/",
+   "reel": "https://www.instagram.com/reel/Dg-olMGNRTz/",
+   "story": "18030960332867039"
   }
  ],
  "x_mois": {
   "mois": "2026-12",
-  "tweets": 1770
+  "tweets": 1797
  },
  "x_recherches": {
-  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-15T13:02:40.276189+00:00"
+  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-15T18:03:48.099050+00:00"
  }
 }

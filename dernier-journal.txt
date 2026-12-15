@@ -6,7 +6,7 @@ Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 100 infos
+Web · GOOGLE NEWS → HTTP 429
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 2 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -15,52 +15,58 @@ Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 2 infos
-Web · IGN FRANCE → 5 infos
-Web · JEUXVIDEO.COM → 2 infos
+Web · IGN FRANCE → 6 infos
+Web · JEUXVIDEO.COM → 3 infos
 Web · INSIDER GAMING → 2 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 1 tweets lus, 1 gardés (ce mois : 1752 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1762 / 10000)
-223 infos fraîches et jamais traitées (sur 428 lues)
-   6/10 ✓ « GTA+ Members can now claim the Benefactor LRC GT supercar, festive cos »
-   5/10 ✗ trop faible (mini 6) « This Is A Psychological Effect GTA VI Is Having on Players  »
-   2/10 ✗ pas une news « How to Create Tommy Vercetti's Iconic Outfits in GTA VI  »
-   7/10 ✓ « GTA VI Players Discover a New Glitch That Sends Them Flying Across the »
-   8/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement  »
-   8/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement »
-   7/10 ✓ « Un utilisateur fait tourner GTA VI sur l’écran de sa voiture via Andro »
-   8/10 ✓ « Ex-Rockstar dev says fan made GTA 6 PC ports could speed up official r »
-   6/10 ✓ « Un portage non officiel de GTA 6 Vodka 0.7.3 a montré un gameplay phot »
-   6/10 ✓ « GTA 6 : Kerry King de Slayer a écarté des groupes de la radio metal, d »
-   3/10 ✗ pas une news « GTA 6 Seems To Have Softened The Blow Of Until Dawn 2's Target FPS Ann »
-   2/10 ✗ pas une news « Dodos Rising : la quête secondaire la plus décalée de GTA 6 »
-   3/10 ✗ pas une news « Where To Find The Secret ‘GTA 6’ DSLR Camera, A Permanent Item »
-   8/10 ✗ déjà publiée « GTA 6 Online May Not Launch Until Summer 2027, Report Says »
-   8/10 ✗ déjà publiée « GTA 5 Got GTA Online Two Weeks After Launch, Sources Say GTA 6’s Onlin »
-   2/10 ✗ pas une news « Crushing police cars under my tires in GTA 6, I finally understand the »
-   7/10 ✗ déjà publiée « À 82 ans, elle se lance dans GTA VI, respecte les feux rouges et fait  »
-   6/10 ✓ « GTA 6’s Co-Studio Head Felt Frustrated About Having to Wrap Up Playthr »
-   6/10 ✗ déjà publiée « GTA+ Members can now claim the Benefactor LRC GT supercar, festive cos »
-   4/10 ✗ pas une news « Marre de vous faire courser par la police dans GTA 6 ? On a trouvé la  »
-   5/10 ✗ trop faible (mini 9) « Reanimal : Le jeu des créateurs de Litlle Nightmares reçoit son nouvea »
-   7/10 ✗ trop faible (mini 9) « Metroid Ravenous nous fera bien commencer l’année avec son propre Nint »
-   6/10 ✗ trop faible (mini 9) « Nintendo va renforcer ses règles d’admission sur l’eShop afin d’autori »
-   5/10 ✗ trop faible (mini 9) « Epic Games COO: Human Validation of Fun Is AI's 1 Gap »
-GAMING · 7 infos retenues, meilleure : « GTA VI Players Discover a New Glitch That Sends Them Flying Across the Map  » (7/10)
+X · @RockstarGames → 1 tweets lus, 1 gardés (ce mois : 1771 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1781 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 6 gardés (ce mois : 1789 / 10000)
+158 infos fraîches et jamais traitées (sur 336 lues)
+   7/10 ✓ « GTA+ Members can now claim the Benefactor LRC GT supercar, festive cos »
+   6/10 ✗ déjà publiée « GTA VI Launch Event Breaks Records, Earns Miami Heat $5 Million In 1 N »
+   6/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement  »
+   6/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement »
+   6/10 ✓ « GTA 6 on a GTX 1060. The most popular GPU of all time, 10 years later. »
+   7/10 ✓ « Someone figured out a way to kill people in a GTA 6 nightclub by attac »
+   6/10 ✗ déjà publiée « The gamers found a way around the gay protected GTA VI dance club zone »
+   5/10 ✗ trop faible (mini 6) « "A trilha sonora de GTA 6 é uma bosta" »
+   3/10 ✗ pas une news « How we're gonna be moving in GTA 6 Online for 6k worth of fake jewlery »
+   7/10 ✓ « I am convinced the Raymond/Ernesto/Boobie plot is going to be followed »
+   6/10 ✓ « XmemLauncher, le lanceur du portage non officiel de GTA VI, dispose dé »
+   6/10 ✗ déjà publiée « GTA 6 : ce mod permet de jouer à des titres PS2 à l’intérieur du jeu »
+   1/10 ✗ pas une news « GTA 6 : comment siffler dans Grand Theft Auto 6 »
+   8/10 ✓ « Les ventes de Grand Theft Auto VI sur PlayStation 5 et Xbox Series X|S »
+   2/10 ✗ pas une news « All GTA 6 Endings Explained & How to Get The Best Ending »
+   7/10 ✓ « L’IA pourrait créer GTA 6 en quelques mois, selon un boss d’Epic Games »
+   5/10 ✗ trop faible (mini 6) « GTA 6 : de PS4 vers PS5, selon Ampere »
+   2/10 ✗ pas une news « How to complete a perfect run of the GTA 6 Cartel Heist »
+   2/10 ✗ pas une news « Best Early Locations For Easy Cash in GTA 6—Fast Money-Making, Explain »
+   5/10 ✗ trop faible (mini 6) « Until Dawn 2 ne propose pas d'options graphiques et tourne à 30 fps à  »
+   6/10 ✗ trop faible (mini 9) « Un film sur les origines des jeux Halo est en préparation, et ce sera  »
+   5/10 ✗ trop faible (mini 9) « Tales of The Abyss Reprise : Bandai Namco nous parle des ambitions du  »
+   7/10 ✗ trop faible (mini 9) « « J’ai vraiment été honorée d’être appelée » : Lady Gaga revient sur s »
+   3/10 ✗ pas une news « Like a Dragon: Infinite Wealth, Resident Evil Village et 4 autres jeux »
+GAMING · 7 infos retenues, meilleure : « GTA+ Members can now claim the Benefactor LRC GT supercar, festive costumes, and » (7/10)
   photo · échec : image trop petite (48x48)
   photo · 1 image(s) : 1200x675
-  contexte · 2 complément(s) : @ROCKSTARINTEL, ROCKSTAR INTEL
-  visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « GTA 6 Xbox achievement ban » (19 likes) : 59.11% of xbox players have the gta 6 achievement that's reportedly ge
-  vidéo · téléchargée (16 s, 2 Mo)
-  vidéo · 16 images analysées, texte incrusté sur 16
-  couverture · photo1 · zoom 1.0 · propre
-  carrousel prêt : « GTA 6 : un succès débloque un bannissement inattendu sur Xbox » (4 slides)
-  voix · contrôle OK (96%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (9.8 s)
+  contexte · 1 complément(s) : @ROCKSTARGAMES
+  visuels · steam « Grand Theft Auto Online » → 0 image(s)
+  vidéo · recherche X « GTA Online GTA Plus DLC gameplay » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « Online Plus » (2876 likes) : new capsule:
+smile! :d plus+
+&amp; paws collection.    
+  𐀴      ᯄ
+= ͚
+  vidéo · téléchargée (19 s, 1 Mo)
+  vidéo · 19 images analysées, texte incrusté sur 19
+  couverture · video@0s · zoom 1.4 · propre
+  carrousel prêt : « GTA+ offre des bonus dans GTA Online » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
+  voix · Gemini (Aoede) (9.7 s)
   reel · 11.4 s · 7 plans dont 7 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/Dg-XQ2Fl3_2/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg-XSQrPdlG/
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dg-oi7aCVTS/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg-olMGNRTz/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 24 s · gemini-3.5-flash-lite : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 7 s · gemini-flash-lite-latest : réponse en 2 s
