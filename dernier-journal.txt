@@ -6,59 +6,60 @@ Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 100 infos
+Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
-Web · BING ACTU VI → 2 infos
+Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 2 infos
-Web · IGN FRANCE → 6 infos
-Web · JEUXVIDEO.COM → 2 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 3 infos
 Web · INSIDER GAMING → 2 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 1 tweets lus, 1 gardés (ce mois : 1798 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1808 / 10000)
-215 infos fraîches et jamais traitées (sur 429 lues)
+X · @RockstarGames → 1 tweets lus, 1 gardés (ce mois : 1817 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1827 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 6 gardés (ce mois : 1835 / 10000)
+167 infos fraîches et jamais traitées (sur 447 lues)
    6/10 ✗ déjà publiée « GTA VI Launch Event Breaks Records, Earns Miami Heat $5 Million In 1 N »
    6/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement  »
    6/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement »
-   3/10 ✗ pas une news « GTA 6 Gets A $10 Discount On PS5 »
-   2/10 ✗ pas une news « Ce mercredi 16 décembre, la PS5 Standard 825Go la moins chère après GT »
-   8/10 ✓ « Epic Games exec says GTA 6-style games are 'not out of the reach of AI »
-   5/10 ✗ trop faible (mini 6) « GTA 6 Could Leave Millions of Players Behind in 2027 »
-   6/10 ✓ « 'GTA 6' Ultimate Edition clothes keep getting removed by a popular Xbo »
-   7/10 ✗ déjà publiée « Vice City dans Vice City, GTA 6 cache désormais une PS2 jouable »
-   5/10 ✗ trop faible (mini 6) « A Grand Theft Auto VI simulation of a hospital shooting isn’t just a g »
-   6/10 ✓ « GTA 6’s 70-Hour Campaign Is Bloated, Slow, and Exhausting »
-   3/10 ✗ pas une news « Grand Theft Auto VI on PS5 is discounted for the first time »
-   2/10 ✗ pas une news « Amazingly, They Put Another One Of Our Cars In Grand Theft Auto VI, An »
-   7/10 ✗ déjà publiée « You Can Play Old ‘Grand Theft Auto’ Titles Inside ‘Grand Theft Auto VI »
-   7/10 ✓ « With 'GTA VI' deal, France's national library cashes in and collects a »
-   7/10 ✗ déjà publiée « 20 ans après sa sortie, GTA Vice City Stories reprend vie dans GTA 6 g »
-   6/10 ✗ déjà publiée « Is GTA 6 getting story DLC? Rockstar hasn't announced any, but its dev »
-   3/10 ✗ pas une news « GTA 6's Forgotten Bugatti Is Rotting In A Junkyard Just Waiting To Be  »
-   8/10 ✗ déjà publiée « Pour le COO d'Epic Games, l'IA pourrait égaler GTA 6 en mois »
-   5/10 ✗ trop faible (mini 6) « King Gizzard Lands Biggest Hit In Unlikeliest Of Places: ‘GTA VI’ »
-   1/10 ✗ pas une news « The Legend of Fancy Realm Remake : Ce tactical RPG de 1998 s’offre un  »
-   4/10 ✗ trop faible (mini 9) « Rocket League pourrait passer à l’Unreal Engine 6 dès mars 2027 avec l »
-GAMING · 4 infos retenues, meilleure : « Epic Games exec says GTA 6-style games are 'not out of the reach of AI,' humans  » (8/10)
-  article · pcgamer.com
-  article · 4778 caractères lus
-  photo · 1 image(s) : 1920x1080
+   7/10 ✓ « Arthur Morgan in GTA 6 (with his interaction system), works extremely  »
+   7/10 ✓ « The gamers found a way around the gay protected GTA VI dance club zone »
+   5/10 ✗ trop faible (mini 6) « "GTA 6 is lifeless and empty. There's literally NOTHING to do." »
+   7/10 ✗ déjà publiée « Someone figured out a way to kill people in a GTA 6 nightclub by attac »
+   0/10 ✗ pas une news « Gta 6 combat moves guide https://t.co/7sGCt7ap8S »
+   7/10 ✗ déjà publiée « GTA 6 créé en quelques mois avec l’IA ? Le directeur des opérations d’ »
+   7/10 ✗ déjà publiée « Combien de temps faudrait-il à l'IA pour créer un jeu comme GTA 6 ? Ce »
+   6/10 ✗ déjà publiée « XBOX reconnait des erreurs de bannissement pour de joueurs qui ont déc »
+   7/10 ✗ déjà publiée « Epic COO Says AI Could Build a Game Like GTA 6 Game in Months »
+   0/10 ✗ pas une news « Protecting My Cars in GTA 6 at 6-Star Wanted Level 💀🚔 | RTX 4060 | #dl »
+   6/10 ✓ « GTA 6 : des joueurs signalent qu’un bug de Quick Resume sur Xbox fait  »
+   6/10 ✓ « GTA VI VODKA PC Port Tops 30 FPS, Gains 20% on RTX 5080 »
+   6/10 ✗ déjà publiée « Will GTA 6 Get Story DLC? Here's What Rockstar Said »
+   6/10 ✗ déjà publiée « Rockstar Said GTA 6's Map Was Built For The Long Term, And Fans Think  »
+   6/10 ✗ déjà publiée « GTA 6 Xbox Quick Resume bug removes Ultimate Edition items, players re »
+   5/10 ✗ trop faible (mini 6) « Belfort : Lugus, la société qui se cache derrière la vente de l’album  »
+   7/10 ✗ déjà publiée « Jacqueline, 82 ans, joue à GTA VI pour oublier son chagrin »
+   6/10 ✗ trop faible (mini 9) « Fortnite Infinité : Entre Avengers Doomsday et la Fête Hivernale, l’hi »
+GAMING · 4 infos retenues, meilleure : « Arthur Morgan in GTA 6 (with his interaction system), works extremely well! » (7/10)
+  photo · échec : image trop petite (48x48)
+  photo · 1 image(s) : 1200x675
+  contexte · 1 complément(s) : GTA BOOM
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « Daniel Vogel Epic Games GTA 6 » (373 likes) : epic games coo daniel vogel believes ai could make something comparabl
-  vidéo · téléchargée (14 s, 1 Mo)
-  vidéo · 14 images analysées, texte incrusté sur 14
-  couverture · photo1 · zoom 1.6 · propre
-  carrousel prêt : « Epic Games juge GTA 6 faisable par l'IA » (4 slides)
-  voix · contrôle OK (94%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (8.8 s)
-  reel · 10.5 s · 6 plans dont 6 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/Dg-5ntCkSws/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dg-5pOwN47A/
+  vidéo · téléchargée (72 s, 13 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 40
+  couverture · video@1s · zoom 1.25 · propre
+  carrousel prêt : « Arthur Morgan dans GTA 6 avec son système » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.2 s)
+  vidéo · 12 images analysées, texte incrusté sur 12
+  vidéo · temps forts : 6 passages (24s, 32s, 50s, 55s, 66s, 68s) sur 72 s
+  reel · 10.8 s · 7 plans dont 7 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhAIiXdDfK1/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhAIlU5COWu/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 4 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 3 s
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 6 s · gemini-flash-lite-latest : réponse en 2 s
