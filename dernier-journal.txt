@@ -1,1 +1,56 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 3 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 1 tweets lus, 1 gardés (ce mois : 1836 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1846 / 10000)
+164 infos fraîches et jamais traitées (sur 441 lues)
+   0/10 ✗ déjà publiée « GTA VI Launch Event Breaks Records, Earns Miami Heat $5 Million In 1 N »
+   0/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement  »
+   0/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement »
+   3/10 ✗ trop faible (mini 6) « Data digest: GTA VI vs mobile, November’s top games, Vita Mahjong tops »
+   0/10 ✗ pas une news « How To Drive Giorgio’s Granforma Zorrusso In GTA 6 Chapter 5 »
+   0/10 ✗ pas une news « Florida cold front, FPL rate hikes, GTA 6 »
+   0/10 ✗ pas une news « Capri In GTA 6 Has Corrupt Cops And Cursed Compounds »
+   6/10 ✓ « The Meteorites In GTA 6 May Hold The Secret To Immortality »
+   0/10 ✗ déjà publiée « Chronique Journal GTA : Le Online de GTA 6, c'est pas pour tout de sui »
+   0/10 ✗ déjà publiée « GTA 6 : une déclaration de Rockstar redonne espoir aux joueurs qui att »
+   0/10 ✗ pas une news « Chronique Hall of Game : Pourquoi il n'y a pas de VRAIES voitures dans »
+   0/10 ✗ déjà publiée « Xbox's AI mod suspended 'GTA 6' players after they unlocked an achieve »
+   0/10 ✗ déjà publiée « Vice City dans Vice City : un moddeur fait tourner un émulateur PS2 su »
+   0/10 ✗ pas une news « GTA 6 : comment se découpe la carte de Leonida, de Vice City à Mount K »
+   0/10 ✗ pas une news « GTA VI, Zelda, Minecraft : ces jeux vidéo à glisser sous le sapin à No »
+   7/10 ✓ « GTA 6 receives eight nominations across six categories for New York Ga »
+   0/10 ✗ déjà publiée « GTA 6 receives eight nominations across six categories for New York Ga »
+   8/10 ✓ « Miami Pardons Pigs Named After GTA 6 Duo Lucia And Jason »
+   0/10 ✗ pas une news « Grand Theft Auto VI fonctionne sur un Intel Xeon E5 2696 v3 avec DDR3  »
+   0/10 ✗ pas une news « Auchan retourne le marché avec le nouveau pack PS5 Pro + GTA 6 ce merc »
+GAMING · 3 infos retenues, meilleure : « Miami Pardons Pigs Named After GTA 6 Duo Lucia And Jason » (8/10)
+  article · ndtv.com
+  article · 164 caractères lus
+  ⏭️ article illisible, info écartée : « Miami Pardons Pigs Named After GTA 6 Duo Lucia And Jason »
+  article · gamedev.net
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « GTA 6 receives eight nominations across six categories for N »
+  article · gamespot.com
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « The Meteorites In GTA 6 May Hold The Secret To Immortality »
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3-flash-preview : réponse en 23 s
