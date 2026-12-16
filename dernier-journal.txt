@@ -5,62 +5,64 @@ Instagram · @cesttombe.actu (21 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 15 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE ACTU → 100 infos
 Web · GOOGLE NEWS → 100 infos
 Web · BING ACTU → 12 infos
-Web · BING ACTU VI → 11 infos
+Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
-Web · GAMEKULT → 2 infos
-Web · IGN FRANCE → 4 infos
-Web · JEUXVIDEO.COM → 3 infos
+Web · GAMEKULT → 3 infos
+Web · IGN FRANCE → 3 infos
+Web · JEUXVIDEO.COM → 5 infos
 Web · INSIDER GAMING → 2 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
-X · @RockstarGames → 1 tweets lus, 1 gardés (ce mois : 1847 / 10000)
-X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1857 / 10000)
-97 infos fraîches et jamais traitées (sur 337 lues)
+X · @RockstarGames → 1 tweets lus, 1 gardés (ce mois : 1866 / 10000)
+X · @RockstarIntel → 10 tweets lus, 10 gardés (ce mois : 1876 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 8 gardés (ce mois : 1884 / 10000)
+170 infos fraîches et jamais traitées (sur 448 lues)
    6/10 ✗ déjà publiée « GTA VI Launch Event Breaks Records, Earns Miami Heat $5 Million In 1 N »
-   5/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement  »
-   5/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement »
-   4/10 ✗ pas une news « GTA 6 Just Got Its First Official Price Cut »
-   4/10 ✗ pas une news « GTA 6 on PS5 just got its first price cut less than a month after rele »
-   3/10 ✗ pas une news « Missing Chapter 1's Carefree Vibe in GTA 6? That's the Point »
-   6/10 ✗ déjà publiée « Xbox's AI mod suspended 'GTA 6' players after they unlocked an achieve »
-   7/10 ✓ « GTA 6 receives eight nominations across six categories for New York Ga »
-   8/10 ✗ déjà publiée « Someone Got a PS2 Running Inside 'Grand Theft Auto VI,' and It Plays ' »
-   6/10 ✓ « Gamer takes GTA VI to the next level by playing... on his COW »
-   5/10 ✗ déjà publiée « GTA 6 PC port update: Current status explored »
-   7/10 ✗ déjà publiée « Epic COO Says AI Could Build a Game Like GTA 6 Game in Months »
-   4/10 ✗ déjà publiée « GTA VI VODKA PC Port Tops 30 FPS, Gains 20% on RTX 5080 »
-   6/10 ✗ déjà publiée « Will GTA 6 Get Story DLC? Here's What Rockstar Said »
-   6/10 ✗ déjà publiée « Rockstar Said GTA 6's Map Was Built For The Long Term, And Fans Think  »
-   7/10 ✓ « GTA 6 Xbox Quick Resume bug removes Ultimate Edition items, players re »
-   6/10 ✓ « Slayer's Kerry King Vetoed Bands He Didn't Like for GTA VI »
-   5/10 ✗ trop faible (mini 6) « Felix Canizales Pleads Not Guilty in Florida GTA 6 Case »
-   2/10 ✗ pas une news « After 60 Hours in GTA 6, I Hit a Wall. These 6 Settings Rekindled the  »
-   8/10 ✓ « Manni L. Perez, 'GTA VI' Lucia, Wins The Game Awards 2026 Best Perform »
-GAMING · 5 infos retenues, meilleure : « Manni L. Perez, 'GTA VI' Lucia, Wins The Game Awards 2026 Best Performance » (8/10)
-  article · tech.yahoo.com
-  article · 2039 caractères lus
-  photo · 1 image(s) : 1200x629
-  contexte · 3 complément(s) : ACTUGAMING, DEXERTO, PREMIERE.FR
-  visuels · commons_personne « Manni L. Perez » → 0 image(s)
+   6/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement  »
+   6/10 ✗ déjà publiée « GTA VI Players Got Banned on Xbox Because of an Achievement »
+   7/10 ✓ « Someone added a Fortnite emote wheel »
+   8/10 ✓ « The gamers found a way around the gay protected GTA VI dance club zone »
+   8/10 ✗ déjà publiée « Someone figured out a way to kill people in a GTA 6 nightclub by attac »
+   9/10 ✓ « GTA 6 atteint 61,4 millions de ventes estimées, dont 46,8 millions sur »
+   7/10 ✗ déjà publiée « A Game Like GTA 6 is Within the Reach of AI, Says Epic Games COO »
+   3/10 ✗ pas une news « GTA 6 Trick Lets You Max Out Jason And Lucia's Relationship In Minutes »
+   8/10 ✓ « How Much Money Has GTA 6 Made So Far? December 2026 Sales Update »
+   5/10 ✗ trop faible (mini 6) « What is GTA 6 releasing in March 2027? A soundtrack album, not the PC  »
+   6/10 ✓ « Kerry King a écarté les groupes qu’il déteste et figé la radio metal d »
+   7/10 ✗ déjà publiée « Vous trouvez la radio metal (The Chamber 106.6) de GTA 6 décevante ? R »
+   6/10 ✗ déjà publiée « GTA 6 - Jason joue à la PS2 mais vous pas encore »
+   7/10 ✗ déjà publiée « Could AI make GTA 6 in months? What Epic's COO claimed, and why so man »
+   5/10 ✗ trop faible (mini 6) « GTA 6 Glitch Transfers a Van's Storage to Almost Any Car, Supercars In »
+   8/10 ✗ déjà publiée « ‘GTA 6 Online’ unlikely to launch before next summer, says new report »
+   6/10 ✓ « GTA 6 Cops Ignore Hostile NPCs, and Players Want a Fix »
+   7/10 ✓ « GTA 6 Officially Bags 8 Nominations at the New York Game Awards 2027 »
+   2/10 ✗ pas une news « All permanent stat upgrades in GTA 6 »
+   5/10 ✗ trop faible (mini 9) « La rétrospective Steam 2026 est là, à quoi avez-vous le plus joué sur  »
+   4/10 ✗ trop faible (mini 9) « La mise à jour 7.3 de Genshin Impact est disponible, et HoYoverse a ré »
+   7/10 ✗ trop faible (mini 9) « La victoire de Manni L. Perez aux Game Awards a motivé les fans à expl »
+GAMING · 7 infos retenues, meilleure : « GTA 6 atteint 61,4 millions de ventes estimées, dont 46,8 millions sur PS5 » (9/10)
+  article · jeux.ca
+  article · 3281 caractères lus
+  photo · 1 image(s) : 1280x730
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · trouvée sur X « Manni L. Perez Game Awards 2026 » (8628 likes) : just in: manni l. perez officially wins the best performance award at 
-  vidéo · téléchargée (125 s, 14 Mo)
-  vidéo · 40 images analysées, texte incrusté sur 2
-  couverture · video@20s · zoom 1.0 · propre
-  carrousel prêt : « Manni L. Perez gagné le prix de la meilleure performance pour GTA 6 » (3 slides)
-  voix · contrôle OK (98%, essai 1, gemini-3.8-flash-tts)
-  voix · Gemini (Aoede) (7.2 s)
-  vidéo · 10 images analysées, texte incrusté sur 0
-  vidéo · temps forts : 5 passages (2s, 4s, 28s, 30s, 91s) sur 125 s
-  reel · 8.9 s · 6 plans dont 6 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhAdRMQDXUO/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhAdTNLOtRa/
+  vidéo · recherche X « Grand Theft Auto VI gameplay PS5 » : rien qui montre vraiment le sujet
+  vidéo · trouvée sur X « PS5 » (8805 likes) : pba pro bowling 2027 rolls onto ps5  december 17 with rebuilt ball phy
+  vidéo · téléchargée (7 s, 1 Mo)
+  vidéo · 7 images analysées, texte incrusté sur 7
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « GTA 6 atteint 61,4 millions de ventes estimées » (4 slides)
+  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (11.6 s)
+  voix · 11.6 s → accélérée ×1.05 (11.0 s)
+  reel · 12.6 s · 8 plans dont 8 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhAuOjJjxI8/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhAuQXLMEZu/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 6 s · gemini-3.5-flash-lite : réponse en 3 s
+Gemini : gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : réponse en 3 s
