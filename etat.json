@@ -1,14 +1,5 @@
 {
  "vus": {
-  "x:2128027228755910754": "2026-12-03T13:01:52.205639+00:00",
-  "x:2127765669420876152": "2026-12-03T13:01:52.205639+00:00",
-  "web:google news:CBMiggFBVV95cUxPdDM0VGFsU3hxSzJRaC1YWVdfSldUNUJtWXRLNmtObGk2WW5CdUlCRHM1MWxLWWJnemVKb0phSEJETGEyLVd1Z0RhbkFJZGFCSExDcEVTM2s5NnU1bmtoM0d4WjgtTVZGUmw0Q0J2TXNlNnlUS0owUHRCeTkxbkJudUh3": "2026-12-03T13:01:52.205639+00:00",
-  "web:google news:CBMif0FVX3lxTE5fMWpyRDVIZzNTLVBnUjY0MmJTclNpeFAzd2F2T1NTWWktMjZMNlI0QVlhdzBMaDJQTTZSYXR4QmJ5dlV6dkF0a1NGaXRaTWcyb2Vvc2xlS1h1VGNVaU5KbGI0aWFwUmZBN2lKbllleEhaRVpOeHB1QXhxdS1FM2s": "2026-12-03T13:01:52.205639+00:00",
-  "web:gamesradar:SK6KurFQRkHgNWxz8jnR45": "2026-12-03T13:01:52.205639+00:00",
-  "web:insider gaming:https://insider-gaming.com/?p=244104": "2026-12-03T13:01:52.205639+00:00",
-  "web:google news:CBMi3wFBVV95cUxNZG5vX2xKdC11a2Fwb3lzTHRvRE1ld1dlcWZsOU8zVk8tMVMwelRaSk1kbEN1X1JvZ3lObjRpVE5DMk5TUk44ZmYtVERzSUhyM3hkQ1VSNkp2ekdOR0p6TWJac3BZZHRqWmdMdjZIeF94QmhjRjZvekI0RzRqX3NRR2V1a2xoMlVBRV81bWFJQ3hlMlVCRTc5TF9kTTVPWi1zaDdndUU5SlQxNnRfMExXSF9TWXh5TTFKc19OdmFwa3dXYXY3OFM2Vy1GQ2FLV2JzemRjZ2pzYTg4X2xtT2Q0": "2026-12-03T13:01:52.205639+00:00",
-  "ag:https://www.actugaming.net/?p=838835": "2026-12-03T13:01:52.205639+00:00",
-  "web:insider gaming:https://insider-gaming.com/?p=244148": "2026-12-03T13:01:52.205639+00:00",
   "x:2128478595475468336": "2026-12-03T15:31:40.738421+00:00",
   "web:google actu:CBMixwFBVV95cUxQYS02RF9FSHBHZFhGZ0FYNWkxbHZrMVlTRVUxaTU2VVlhaEtFS3ZpaFp0MnMyQ0EwRjRYYmZTVlliSFVnc25oQ0tUbUtFMGtJNS16a2dMQ09ySnkwbmEtRjJtbTEyUFl1ZkxOM1VSbmFUZVZNTno0WEd3cXcxM25IbGhVbGJMY29NOGdCTXpQRFJYQXdQbkN5N254QnRqam9ha203cGlkTmhodlpLVHNLMnl4OWZGbkp2TzYtd2ptZkZkWEVjYUFR": "2026-12-03T15:31:40.738421+00:00",
   "web:google actu:CBMihgJBVV95cUxPaGlmVUZhdGxHQ1FDMDVYVVNSUjdCb3Nka2lYVzgza1MtcWduOXBpZ3g1VEZZYjBVRW5xTnBCc1lnQlNUZU5TT3hweUFQMGotQV9wUWhlZXNwMFNkemFIaVBpNG1TOG9MSGZWMFBvSHRaQ1k4cF9CcUNJbDNtVFFPY2xJdlFVNHRINGRpT1ROb3kzODliZnQ1ekN3Qm1JWUN4eHl1WlVpUTVjZVBDVl9rNWo0VUxHMVVHMzd3TnlxZ2l4RTZrNXFjRUlxT2w0NU40eVhPUk9lc053Vmg4TVRmQkE4NEV1b3FiQ3lHUHlxZHRXQjNmRXo2U3FQc0h5c1FvMFF1RV9R": "2026-12-03T15:31:40.738421+00:00",
@@ -912,17 +903,16 @@
   "ag:https://www.actugaming.net/?p=843205": "2026-12-17T10:31:50.960421+00:00",
   "ag:https://www.actugaming.net/?p=843199": "2026-12-17T10:31:50.960421+00:00",
   "ag:https://www.actugaming.net/?p=843196": "2026-12-17T10:31:50.960421+00:00",
-  "web:google actu:CBMipwFBVV95cUxOcDJqZ3VpNk1PZm9tTm9Uc0p1YWhWdkN5clFmX2R3aEpycW9Za1B3SXJhRjBvZGN3c2hRM1VJTExYQVlZMmtVR3VDQ3hXUmZtQ0lQaktOQmRPT0Y4Tm9fYUZGREZuSGRkM2thWUNWVEg0d2Q4MDh4c2Q4R0xFdmg1RGVlQlY4NDBGb3FqQzVPb2RXaXVjcW5lRG5OTlQ3YS1xTnlSUU9SVQ": "2026-12-17T10:31:50.960421+00:00"
+  "web:google actu:CBMipwFBVV95cUxOcDJqZ3VpNk1PZm9tTm9Uc0p1YWhWdkN5clFmX2R3aEpycW9Za1B3SXJhRjBvZGN3c2hRM1VJTExYQVlZMmtVR3VDQ3hXUmZtQ0lQaktOQmRPT0Y4Tm9fYUZGREZuSGRkM2thWUNWVEg0d2Q4MDh4c2Q4R0xFdmg1RGVlQlY4NDBGb3FqQzVPb2RXaXVjcW5lRG5OTlQ3YS1xTnlSUU9SVQ": "2026-12-17T10:31:50.960421+00:00",
+  "x:2133286656576815214": "2026-12-17T13:01:58.066881+00:00",
+  "x:2132974483875201100": "2026-12-17T13:01:58.066881+00:00",
+  "web:gamesradar:rz3khf5n9GoZR8KkEBrmRM": "2026-12-17T13:01:58.066881+00:00",
+  "web:google actu:CBMibkFVX3lxTFBneC1mb3JvU1owZGFFRkdRdUEyMlpCdERsQVBsRExzUlg3VUtfSGdRNmF4ZHRvbGR6bGh6SldjR0xwRUgzdnA0dXNkSlJrcDRfVWVCT0pzeXBOOHpGY19PcGZFbVoxcjkzeUdndU13": "2026-12-17T13:01:58.066881+00:00",
+  "web:jeuxvideo.com:https://www.jeuxvideo.com/videos/chroniques/2120737/mode-expert-braquage-courses-poursuites.htm": "2026-12-17T13:01:58.066881+00:00",
+  "web:google actu:CBMihAFBVV95cUxQVmFJX2hfUTAxR1M5VTlGRWlyQWF5ZzFVb3RXSjdSR2k3VUV5M0RSWTdVbl9hVmRJV0NvZ1RmNVE4VzJWRXR0ODJFRWVZSU1SYktmbXd6c2xhbjItdk9CM1d3Sm5KanlTemVnaWVtZElzQklHSHZma3VzdHFJT2hzQjR4d2k": "2026-12-17T13:01:58.066881+00:00",
+  "x:2133323628561514547": "2026-12-17T13:01:58.066881+00:00"
  },
  "publies": [
-  {
-   "ts": "2026-11-18T08:01:51.224531+00:00",
-   "categorie": "GAMING",
-   "titre": "GTA 6 en avance sur Xbox en changeant sa région",
-   "source_id": "web:google news:CBMiyAFBVV95cUxQM1ZiSEI2RXVwY01wcE1acVhmSTAzQmp2UWZwdlRQMTZhQkJsZ1hsYzVzS19LQXBsSlVLNW9HVVJuajMwcDFyR3NET3FMZGY4Y3J4blV0UV9QOG9pZVRjY01ybkJNZHhfTzVNSjRKZFNjWGhMU181UGhDdUJOaWw2RjNxQXlZM3BiU3BWcENLZlROcVRfY3djUG52WnNYbWdfeDM2bzFRNHYtbHViV09xMlp5RjNwUDRRRzZ6Z2REbFJWY0pPYzIyXw",
-   "lien": "https://www.instagram.com/p/Df4CKlclwMl/",
-   "reel": "https://www.instagram.com/reel/Df4CL_RDdT2/"
-  },
   {
    "ts": "2026-11-18T09:01:42.980913+00:00",
    "categorie": "GAMING",
@@ -3592,13 +3582,22 @@
    "lien": "https://www.instagram.com/p/DhC-f6sINEx/",
    "reel": "https://www.instagram.com/reel/DhC-lQ2tQgQ/",
    "story": "18201073672398027"
+  },
+  {
+   "ts": "2026-12-17T13:01:58.066881+00:00",
+   "categorie": "GAMING",
+   "titre": "\"Flower In A Hurricane\" de Tame Impala et Justice pour GTA 6",
+   "source_id": "x:2133323628561514547",
+   "lien": "https://www.instagram.com/p/DhDP_OXDXCj/",
+   "reel": "https://www.instagram.com/reel/DhDQHjMqfUt/",
+   "story": "18366534568221610"
   }
  ],
  "x_mois": {
   "mois": "2026-12",
-  "tweets": 2010
+  "tweets": 2028
  },
  "x_recherches": {
-  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-17T08:02:08.923880+00:00"
+  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-17T13:02:18.400070+00:00"
  }
 }
