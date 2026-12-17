@@ -1,16 +1,5 @@
 {
  "vus": {
-  "x:2128539837795828059": "2026-12-03T18:01:39.716929+00:00",
-  "x:2128481744823497028": "2026-12-03T18:01:39.716929+00:00",
-  "x:2128253043959603692": "2026-12-03T18:01:39.716929+00:00",
-  "web:google news:CBMic0FVX3lxTFB1VXV6R0pzSWQyQzJMRlBGbEdZUm95WExGb2dabkx3dnRBd29ZdkJBSkpYdk1uTWo3Tm9zYUhaOWNMYV9jajhUZ3k4Vmh1MVhOdVowSlNKMXVOSTM0VFN6eU1LLVhrMzdZV29SWWxQdjJGWXc": "2026-12-03T18:01:39.716929+00:00",
-  "ig:17919661989519547": "2026-12-03T18:01:39.716929+00:00",
-  "web:google news:CBMickFVX3lxTE43ek9Vd0tyZXp3dGMxeG5fM1NHVVVGYlZJeF92WlpJa1JZMVZnakRudlF4cl9yM00yVnNOODBTeE1kaHNWcmtNV01mckZiU0U1OXUtalZEakFhUVB3Q2szWlpmUmM0V191ZlBZSVl4UFZLUQ": "2026-12-03T18:01:39.716929+00:00",
-  "web:gamesradar:MYRAtbTLe4isJzfGDWcRjj": "2026-12-03T18:01:39.716929+00:00",
-  "ag:https://www.actugaming.net/?p=838887": "2026-12-03T18:01:39.716929+00:00",
-  "ag:https://www.actugaming.net/?p=838881": "2026-12-03T18:01:39.716929+00:00",
-  "ag:https://www.actugaming.net/?p=838873": "2026-12-03T18:01:39.716929+00:00",
-  "x:2128504678862205000": "2026-12-03T18:01:39.716929+00:00",
   "x:2128504782339842245": "2026-12-03T20:33:25.114715+00:00",
   "web:google news:CBMif0FVX3lxTE9zbjZ2RTMzcE9zclpoSXFuTWNzY00yQUxleWl1Sm4xc3hBSTZLbWotYk9pRFBPMGw1ZHVaWEp4dng5MFg5LVBVWVVmMmVaSDdfdEQyYlZWLWNvM0dVaUJWVmloSkQwdllpY2J1bWhsZVlWR3NoUi0xVTVXREt3Rk0": "2026-12-03T20:33:25.114715+00:00",
   "web:google news:CBMiigFBVV95cUxPWW9rMGVyTTVKXzI5c1RRcDdwcC1GY19PY1ZneFYtdmt1b250aTR1bkl1bTVBblIzaHMwUTNpZk8wNFRrX3p0MlJObXplVUtOLVdQN0hobENIeUFwOTdNa2RzSGhWd1Nsc2h5VGZnMVE4V01JVHpUVnZaZW4zc3hSWExLd1ZmeE9Gc3c": "2026-12-03T20:33:25.114715+00:00",
@@ -911,17 +900,15 @@
   "ag:https://www.actugaming.net/?p=843227": "2026-12-17T15:31:36.543525+00:00",
   "ag:https://www.actugaming.net/?p=843224": "2026-12-17T15:31:36.543525+00:00",
   "web:google news:CBMingFBVV95cUxQNjFIUXVJSGhTeUg4WXkyWEp3aWtLdVhScXE0N2pVbUh2c2g4cjZ0bVI3cVNQaFpsUmN4Y1c5VktaNWc5NmJoWGRkdnQ2Z25PODRWS0NVWkxyMGkyWUw2NWRNVEx0WDUzRFN0R2ROOHFfT2lBZXRWUlMycUZEOGtraWl6XzNEZXZtb0U3Rmk3WEZWZUtST1d4aUNIOFhsZw": "2026-12-17T15:31:36.543525+00:00",
-  "web:google news:CBMiggFBVV95cUxNd0VadWRHTmhOLUx5VXVleE45TDBSREh0N3JZM1ZNNmNVbXVDTUM0MjgwQW9Ma2VnQ2s2ZjR0dXpJV2wzR04wdVVBelV2V3JxWGd6MkF0Umd5amkwdHplSFZUb3ptMm5SRk9EcDZDdjlDeUg0b3dHSm16RHItWjczczJn": "2026-12-17T15:31:36.543525+00:00"
+  "web:google news:CBMiggFBVV95cUxNd0VadWRHTmhOLUx5VXVleE45TDBSREh0N3JZM1ZNNmNVbXVDTUM0MjgwQW9Ma2VnQ2s2ZjR0dXpJV2wzR04wdVVBelV2V3JxWGd6MkF0Umd5amkwdHplSFZUb3ptMm5SRk9EcDZDdjlDeUg0b3dHSm16RHItWjczczJn": "2026-12-17T15:31:36.543525+00:00",
+  "x:2133593069941358973": "2026-12-17T18:00:59.311665+00:00",
+  "x:2133429409407438951": "2026-12-17T18:00:59.311665+00:00",
+  "web:google actu:CBMid0FVX3lxTFBNeTZ1NVNvMm5nMEhCdVUwcHZfOTl1TkZrODEyY3lvaVBacDJEVWpGMng0VVN0VzdSVDRTclZwOENzdHlFUjFuUEN0QXotSWVjVUR1RnZubDJWZDlZWm16NjJ5emdUV3VxaXdwMlNMWUNza2xEYjFn": "2026-12-17T18:00:59.311665+00:00",
+  "ag:https://www.actugaming.net/?p=843253": "2026-12-17T18:00:59.311665+00:00",
+  "ag:https://www.actugaming.net/?p=843243": "2026-12-17T18:00:59.311665+00:00",
+  "web:google news:CBMiiAFBVV95cUxNX3hQWEV6NzM4QTFuZ1EzSUpuMUZ4aG9pMlNVbWZhZjY1ZjRTeGhUR0FSZmp5OE9qSWM1eVlHdkxMZFA3WU5EXzllbUF2OTdpcFNDdnpzcElncHFieGpCend2YmFsZGJiM1BsSFFubnRqYjhlX0ZIeWgwNXhNS0pLRjhGQnZEOElS": "2026-12-17T18:00:59.311665+00:00"
  },
  "publies": [
-  {
-   "ts": "2026-11-18T10:01:52.024080+00:00",
-   "categorie": "GAMING",
-   "titre": "GTA 6 sur PC : une fenetre de sortie evoquee",
-   "source_id": "web:google news:CBMiZkFVX3lxTE1tMVl1NzVTX2JPWXB4WlhNMlNaQlQtVTk1Z2JBVUtHcTc5OXJrbmNVY29yN0lfcC1GSEM5Q2c0YUl4a0FGTjVGRDVuUGtyUlVuaEV5V3M5WjRiZUpMd195ME1WY0Z6Zw",
-   "lien": "https://www.instagram.com/p/Df4P6UiGGWy/",
-   "reel": "https://www.instagram.com/reel/Df4P8cUAmDd/"
-  },
   {
    "ts": "2026-11-18T11:01:59.248804+00:00",
    "categorie": "GAMING",
@@ -3593,13 +3580,22 @@
    "lien": "https://www.instagram.com/p/DhDgzXeIdq2/",
    "reel": "https://www.instagram.com/reel/DhDg5iRwy8l/",
    "story": "18137477299819027"
+  },
+  {
+   "ts": "2026-12-17T18:00:59.311665+00:00",
+   "categorie": "GAMING",
+   "titre": "Les joueurs US dépensent 7,1 milliards pour GTA VI",
+   "source_id": "web:google news:CBMiiAFBVV95cUxNX3hQWEV6NzM4QTFuZ1EzSUpuMUZ4aG9pMlNVbWZhZjY1ZjRTeGhUR0FSZmp5OE9qSWM1eVlHdkxMZFA3WU5EXzllbUF2OTdpcFNDdnpzcElncHFieGpCend2YmFsZGJiM1BsSFFubnRqYjhlX0ZIeWgwNXhNS0pLRjhGQnZEOElS",
+   "lien": "https://www.instagram.com/p/DhDx7V5D7Yo/",
+   "reel": "https://www.instagram.com/reel/DhDx9mroeoZ/",
+   "story": "17951243649363141"
   }
  ],
  "x_mois": {
   "mois": "2026-12",
-  "tweets": 2046
+  "tweets": 2070
  },
  "x_recherches": {
-  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-17T13:02:18.400070+00:00"
+  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-17T18:01:46.168738+00:00"
  }
 }
