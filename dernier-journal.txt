@@ -1,1 +1,64 @@
-Pas de post : quota du jour atteint (6 posts)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 11 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 7 infos
+Web · INSIDER GAMING → 3 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 3 tweets lus, 2 gardés (ce mois : 2095 / 10000)
+X · @RockstarIntel → 8 tweets lus, 8 gardés (ce mois : 2103 / 10000)
+X · « ("GTA 6" OR "GTA VI") filter:native_vide » → 8 tweets lus, 5 gardés (ce mois : 2111 / 10000)
+201 infos fraîches et jamais traitées (sur 447 lues)
+   6/10 ✓ « Claim a free Maibatsu MonstroCiti (Off-Road) in GTA Online and show th »
+   5/10 ✗ déjà publiée « Rockstar Paid Avenged Sevenfold To Be In GTA VI, But Where Are They?  »
+   5/10 ✗ déjà publiée « NEW GTA Online Event Week is LIVE! »
+   4/10 ✗ pas une news « GTA VI Brings Back Vice City's Legendary Cuban Hermes!  »
+   4/10 ✗ déjà publiée « NEW GTA Online Event Week is LIVE!   »
+   5/10 ✗ déjà publiée « GTA VI Launch Event Breaks Records, Earns Miami Heat $5 Million In 1 N »
+   1/10 ✗ pas une news « it's over for gta 6 on pc https://t.co/fZ0iSjVksE »
+   7/10 ✓ « 🚨 GTA 6 EST DÉJÀ EN TRAIN DE DEVENIR LE JEU DU SIÈCLE !  »
+   3/10 ✗ pas une news « How to do the NEW *SOLO* UNLIMITED DUPLICATION MONEY BAG GLITCH in GTA »
+   8/10 ✓ « Denzel Curry speaks on playing DWNPLY in GTA VI and putting on his bes »
+   6/10 ✓ « ‘Grand Theft Auto VI’ release helps drive unexpected rise in British r »
+   3/10 ✗ pas une news « The Strange Feeling of Seeing GTA 6 in Everyday Life Has a Name »
+   3/10 ✗ pas une news « Why GTA 6 Is Making Real Life Feel Like a Video Game »
+   1/10 ✗ pas une news « Where to buy gray sweatpants for Jason in GTA 6 »
+   7/10 ✓ « Justice Bags Top Debut on ARIA Chart With ‘Grand Theft Auto VI’ »
+   2/10 ✗ pas une news « GTA 6 : les 5 voitures les plus cherchées et comment les trouver »
+   6/10 ✓ « "We Are Not Comparing Ourselves to GTA VI": The Witcher 4 Leads Point  »
+   2/10 ✗ pas une news « GTA 6 : cette astuce insolite permet de maximiser la romance entre Jas »
+   8/10 ✓ « Alors que GTA 6 fait planter des PS5, Sony dévoile les tests que ses c »
+   6/10 ✗ déjà publiée « GTA VI Fuels Record $7.14 Billion U.S. Video Game Haul in November »
+   7/10 ✗ trop faible (mini 9) « Les Game Awards établissent un nouveau record d’audience avec 205 mill »
+GAMING · 7 infos retenues, meilleure : « Denzel Curry speaks on playing DWNPLY in GTA VI and putting on his best Young Th » (8/10)
+  photo · échec : image trop petite (48x48)
+  photo · 1 image(s) : 1080x1080
+  visuels · deezer « Denzel Curry » → 6 image(s)
+  vidéo · téléchargée (106 s, 6 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 0
+  couverture · video@1s · zoom 1.0 · propre
+  carrousel prêt : « Denzel Curry détaille son rôle de DWNPLY dans GTA VI » (5 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.5 s)
+  vidéo · 12 images analysées, texte incrusté sur 0
+  vidéo · temps forts : 6 passages (18s, 26s, 35s, 54s, 62s, 80s) sur 106 s
+  reel · 10.1 s · 6 plans dont 6 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhFSWsOEeXw/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhFSY3Vx5_f/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : réponse en 24 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : réponse en 3 s
