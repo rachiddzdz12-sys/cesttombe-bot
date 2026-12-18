@@ -1,15 +1,5 @@
 {
  "vus": {
-  "web:google news:CBMiZ0FVX3lxTE1PQ3JPOHEybUdteFRfMGZEaGZoSlptTEJDcjFRaXlMOHR0TFRJb2FpRlk5WGlzNzM3SmlVT1RlRjNKNnhYM1BSNEEzTUptZW9wUWFhX0ZSTkJMRldNZWZ2bUNtbmhnbjA": "2026-12-04T15:31:38.235239+00:00",
-  "web:google actu:CBMivgFBVV95cUxQLWhtR0JlNF9kOUotbF8wZE8yc0E3ekVrcFdfZkpUREtWRExUVlpUcnZiSW40ajdYUkprU1NRbkY0LUk0aW9wUjNEeE9mUjNmMnlvTE8xNVA0WDVPbkduVFRqUjNYcHI2VGh5REEtV1B2em91a1BWQ1lPUC16TGdyV21NTVhMZTJGZWVfRzhja1FNRWhnOE9fTVUtZ2xHS1pLdm5Kci0xX01FbFBPaXZLdnlla3JhUnBDM0VqS0VR": "2026-12-04T15:31:38.235239+00:00",
-  "web:google actu:CBMiowFBVV95cUxOR0JQYnBuSEdjNmE1VlhtRkJjMUtsODBKeGw1cDhTajIxN2JEN3lHM0thXzBBS3R4XzE1dl9xY0dBOWtZRnlWMHp0bmU1bnhXWVkzaDlPOXlodjNwRnJlTEk3WjAyTVlUQk1TMzVXalNpVzdBbnVPNC05bG9WenR4czJNSGpYQnFyX0xobDJiaW5KbTFmSWl5WUtBTEJKLWE0aldR": "2026-12-04T15:31:38.235239+00:00",
-  "web:gamekult:https://www.gamekult.com/actualite/geforce-now-rayman-legends-retold-et-dawn-of-war-iv-lancent-le-mois-de-decembre-3050873325.html": "2026-12-04T15:31:38.235239+00:00",
-  "web:google news:CBMimwFBVV95cUxQRFZMbHlHcXozempkTDJ4M0VwZ3l0WDdfU09LckpKeUM4bnk0cTlaQkNOLV9yOFJ1YlRrcEhmYjQwS3lTNkZ0MmhTSUsxcXpMTjV6eXU3bW1yTlVqNldlcnQtZHRqdjJLTTEydGNmM3owamM1QTNsM2tnNG40UGx5bDNDRnVNand0cndrNUQ2Um5nOU9rMzFaekFjSQ": "2026-12-04T15:31:38.235239+00:00",
-  "web:google news:CBMieEFVX3lxTE8yTW5GWG9JYllPOTlYT2JCOFpmQXdHM0FMLXAwWnI0dHgtZDZEcjMwd1NsVlVBMEJod3NlaEhoLV9Qa0twMVpGSFFEQWpYN1dhb2lRam9UOXZ5SzBjTUdIRHp2Z0hoWE9hcGwyV240WlRWM3hDZGxkbA": "2026-12-04T15:31:38.235239+00:00",
-  "ag:https://www.actugaming.net/?p=839132": "2026-12-04T15:31:38.235239+00:00",
-  "ag:https://www.actugaming.net/?p=839127": "2026-12-04T15:31:38.235239+00:00",
-  "ag:https://www.actugaming.net/?p=839123": "2026-12-04T15:31:38.235239+00:00",
-  "x:2128824136155738292": "2026-12-04T15:31:38.235239+00:00",
   "x:2128912468093386827": "2026-12-04T18:01:45.712339+00:00",
   "x:2128897368611500311": "2026-12-04T18:01:45.712339+00:00",
   "x:2128852322574815321": "2026-12-04T18:01:45.712339+00:00",
@@ -899,17 +889,24 @@
   "web:insider gaming:https://insider-gaming.com/?p=248067": "2026-12-18T13:02:00.633563+00:00",
   "web:google news:CBMimAFBVV95cUxPYlM3NW1KVVotSGRiQk5CVldSbktvbno1cTFzaGZpT0NKUE0yVXItbC1LaHNFUFpEWkdVT0Q2ZFdYbmR0THdwOGFsVlY4NWVxS204c21xSmNadklIN3V1UWtUZHdzREVvcVo2ZjgtYVl0bGVfSGtod2Z5VFRFNU5SRnRCX0o5ckpPLUFPa0VEMmdNWkt2NG9UNg": "2026-12-18T13:02:00.633563+00:00",
   "ag:https://www.actugaming.net/?p=843269": "2026-12-18T13:02:00.633563+00:00",
-  "x:2133608162561302607": "2026-12-18T13:02:00.633563+00:00"
+  "x:2133608162561302607": "2026-12-18T13:02:00.633563+00:00",
+  "x:2133940347747143868": "2026-12-18T15:31:46.661213+00:00",
+  "web:rockstar intel:https://rockstarintel.com/?p=45724": "2026-12-18T15:31:46.661213+00:00",
+  "web:google actu:CBMiZkFVX3lxTE5fWkhwQXJVLXlHMktuRl9KSVlpU2hUSk4zV1JBSEdiUFZqa0Q4V2RKOThrNVJHdDBDXzFMbkpoY19wVWJaWUdkRkw3cThyX3BIOVJrUXJ5MUQ1QmVxTl92eGF0LTlYdw": "2026-12-18T15:31:46.661213+00:00",
+  "web:google news:CBMilwFBVV95cUxQNjcwOEthd0dZX0ZOSU02NWZNT2FsN09RQWxldkNWcms2VFY3dmpNR2xraUNoUEhKZ0tpeHE5V3MzWTkxLWVrck5kZHdvWV9PQzNSSHlRMF9vWGRzZTdvbFNFRmh4bkV2OVJTRTVZRFBRcE9GdzJQUnprOWNhY1luZzUyWlJxMk1uSjlxSEpFTWl1QTZqZDZV": "2026-12-18T15:31:46.661213+00:00",
+  "web:google actu:CBMid0FVX3lxTE8tZXhlNnIyYjdUbm1KbWRfajUxNEhXcXFHcnFIbU5OdG4xZThacjBTdXMzdl9ET1VsdEpRbGZQRXl3VkVZQjJ5YUNoTVl0UGIzNi16TFRTX3pycllNMk10SlRMTmoycG45TFloUzZwX09pNVlhQVJF": "2026-12-18T15:31:46.661213+00:00",
+  "web:google actu:CBMiowFBVV95cUxPZFV3cnZnUnloRTE5Y3l1MTFXX1dhWnJYWHRoZU15VGp2V29FSVQ4dWlqNVl4aWd0dFd1dGFJeTFlVEljRFZRc1FQbnlJRElsUXBHRHc0eXBaWldlOHA0U09oaS10SlFpSkxRcXVSbVEzcTVwMldCX21JcFZqMjNqTUZUS3RQTGpRdndrdDhWdkdBaVdyMzl1enJQV3IzaFpKcGM0": "2026-12-18T15:31:46.661213+00:00",
+  "web:google news:CBMidkFVX3lxTFBuOWFfaTBKUGxMMDRGX3J3TDFGaDBnemF3VjZaM1BlV0M0MW5jOUthcDA5UU9aR2pndDduUnJPc1g1a09WZk5UdUZNZ2FUaFpGMlBwQkkwS2Y4S29BcmN2elFCanRERzF4MFNHMExGTEd5NUphR1E": "2026-12-18T15:31:46.661213+00:00",
+  "ig:18052297562684378": "2026-12-18T15:31:46.661213+00:00",
+  "web:google news:CBMilwFBVV95cUxQT1dGVnpWS09zckdvUnFZRXctcDFvSXpGWDhtWWg5V3FpV1Rpem81R01EWUpPbHk3M1VoemtfTkFrbDlHR2xsZmRaV3NRNFZyS2Y3NzNPbS1vVHpnYWhaTTJQdEhQZU9hME90cmxoN0R3T05XbW1hdTlETnpWWHJGcmtGMTRaaXBTa0huY2VNQm1ZMFo5azZZ": "2026-12-18T15:31:46.661213+00:00",
+  "web:google news:CBMisAFBVV95cUxPYXBBM25NbTgyRVQ4OW4zLW5rNDhURXYtOFVEd0RkVG1IV0RraV8xUU5RQmoxaTlVUFFKZm4yTWNUTVplZVc0a1otWENISnhNOTJSeDZpa19mTWhWamlvMF9FX0x4eTZaOFo2NkRHWlJ6QkJlR2lRWkFiU2Y5TTZqaWNMakx3VFBJMjhkWFNEdjNuc0lscmFwUHI5MjBPNGlZSVV4UE5Pbm1Qc1ZsZ0c2Vw": "2026-12-18T15:31:46.661213+00:00",
+  "ag:https://www.actugaming.net/?p=843278": "2026-12-18T15:31:46.661213+00:00",
+  "ag:https://www.actugaming.net/?p=843285": "2026-12-18T15:31:46.661213+00:00",
+  "ag:https://www.actugaming.net/?p=843282": "2026-12-18T15:31:46.661213+00:00",
+  "ag:https://www.actugaming.net/?p=843274": "2026-12-18T15:31:46.661213+00:00",
+  "web:insider gaming:https://insider-gaming.com/?p=248438": "2026-12-18T15:31:46.661213+00:00"
  },
  "publies": [
-  {
-   "ts": "2026-11-18T15:02:05.902481+00:00",
-   "categorie": "GAMING",
-   "titre": "Sam Houser publié une déclaration officielle sur GTA VI",
-   "source_id": "x:2123065188614078472",
-   "lien": "https://www.instagram.com/p/Df4ym9ol2M9/",
-   "reel": "https://www.instagram.com/reel/Df4yobID0Du/"
-  },
   {
    "ts": "2026-11-18T16:01:53.457330+00:00",
    "categorie": "GAMING",
@@ -3586,11 +3583,20 @@
    "lien": "https://www.instagram.com/p/DhF0i8NiePs/",
    "reel": "https://www.instagram.com/reel/DhF0kcShhbe/",
    "story": "18056577302817171"
+  },
+  {
+   "ts": "2026-12-18T15:31:46.661213+00:00",
+   "categorie": "GAMING",
+   "titre": "Un exploit dans GTA 6 permet d'enregistrer un tank",
+   "source_id": "web:insider gaming:https://insider-gaming.com/?p=248438",
+   "lien": "https://www.instagram.com/p/DhGFjA8j23W/",
+   "reel": "https://www.instagram.com/reel/DhGFmEdMK_m/",
+   "story": "18670990903022087"
   }
  ],
  "x_mois": {
   "mois": "2026-12",
-  "tweets": 2135
+  "tweets": 2149
  },
  "x_recherches": {
   "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-18T13:02:23.689362+00:00"
