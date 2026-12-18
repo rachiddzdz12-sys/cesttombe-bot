@@ -904,17 +904,17 @@
   "ag:https://www.actugaming.net/?p=843285": "2026-12-18T15:31:46.661213+00:00",
   "ag:https://www.actugaming.net/?p=843282": "2026-12-18T15:31:46.661213+00:00",
   "ag:https://www.actugaming.net/?p=843274": "2026-12-18T15:31:46.661213+00:00",
-  "web:insider gaming:https://insider-gaming.com/?p=248438": "2026-12-18T15:31:46.661213+00:00"
+  "web:insider gaming:https://insider-gaming.com/?p=248438": "2026-12-18T15:31:46.661213+00:00",
+  "web:google actu:CBMitgFBVV95cUxQMWVUU1VlaVpnSzlTT1BBUHVIcll0U1BVOHFaSkZoYnRvaEVOVjZCc3NKOGFOSjYtbEtaQlBKN3NSbjBIeWJLVmhNejEzVVdxZ3B3LUxiQUlyOHpZUV9MZ1FKRXpMLV9nbEwtbml2d2FqTXgxM3J3cFNQVWVldzVlbHhmaFh5R0dfT2Uwcm50ZmR1ampTcjBPVldER2Zab2FsM1B1NTdSRFlmYUI5TXF0YmVvNWdEZw": "2026-12-18T17:49:00.183063+00:00",
+  "web:google news:CBMiZ0FVX3lxTFA5UGVoc0NnekNkSEl4Q1RHZThhenA0QzY3dUlNVXhkcFozRFM5cnhsbVJfc1Rpckh6VXlROF9uVmxVTGo0Und0Q3VMVTY4ZG50SFNNX1pEYnlzZEZ4RzA1OWx2OXhxWW8": "2026-12-18T17:49:00.183063+00:00",
+  "web:google actu:CBMiigJBVV95cUxNWEVHbGtVN3RIOVh3RURYMzY5ZU53NEFETExMTmhUVFVPU1FLMjcxVTBtVkNmQTFEQy1rZVpJTjVIUnhULW1rWlltdDlBbVY0MDFoVkJJWHdIVTR0clVBNlAxV2JzQ2hrSHV5VnhDWm00SjNhRlFZR09INDUxMzYyZFNXdV9pcG54aE1NSWZhZVQwdmZZdGVnNlAzVk1kSDcxek1Tb1I0X09kdDVrY2ZMTG5JZFFOU08zVWVFS0ktTW9fcE9jdzR5V0k3SllSXzk1WkN0TnZsWkowNkx3dzlKVG9PM1k3aHlTc1Y3dWtydlhZMU1xbG9yUzlTUHdRUjZUWGRRWU1CeGktUQ": "2026-12-18T17:49:00.183063+00:00",
+  "web:google actu:CBMid0FVX3lxTE5leDhoVlFHeVBrSXlBd0ZjUDRwajZValRFV1dyY2EtOTlFVVdsbEliWVVjNW05RG8tTVRrTWt1bEpxc3c5aDJTZ2g5SFlwUzEtQ2VmV1I4ZlVEMjk3UkVBalVnbkY0RmQzQmp3alJCRWtyZjlmTTN3": "2026-12-18T17:49:00.183063+00:00",
+  "ag:https://www.actugaming.net/?p=843299": "2026-12-18T17:49:00.183063+00:00",
+  "ag:https://www.actugaming.net/?p=843295": "2026-12-18T17:49:00.183063+00:00",
+  "ag:https://www.actugaming.net/?p=843290": "2026-12-18T17:49:00.183063+00:00",
+  "web:google actu:CBMiygFBVV95cUxPNnhUd1Z6SWdhLWdNd1lzM1VYelNMR3FDSEJrVXdSbmFiZW53d0pFeHc3LXE0U0pmMXBUR2U4TU9SRF9SZTVOc0xRUTVXd2VBM1dyVGhGOUxCRXBOb1BXbXVZSTZzM2J0QTkwczRvRFduajJFWHlkNDlsZDBSTFg0WlhhRGlzUHZJWHlGcUlUVGJzam5oVllacGl1eEJndkFXVHZLUnZwMkFvaElVejZYUnRMNjhSaWd0TmUzUlNfeUpreTI3LUR2d0ZR": "2026-12-18T17:49:00.183063+00:00"
  },
  "publies": [
-  {
-   "ts": "2026-11-18T16:01:53.457330+00:00",
-   "categorie": "GAMING",
-   "titre": "GTA VI est nommé pour le Game of the Year",
-   "source_id": "x:2122818059882856737",
-   "lien": "https://www.instagram.com/p/Df45cPgDy6G/",
-   "reel": "https://www.instagram.com/reel/Df45eJMjgfh/"
-  },
   {
    "ts": "2026-11-18T17:15:15.133778+00:00",
    "categorie": "GAMING",
@@ -3592,13 +3592,22 @@
    "lien": "https://www.instagram.com/p/DhGFjA8j23W/",
    "reel": "https://www.instagram.com/reel/DhGFmEdMK_m/",
    "story": "18670990903022087"
+  },
+  {
+   "ts": "2026-12-18T17:49:00.183063+00:00",
+   "categorie": "GAMING",
+   "titre": "GTA 6 sacré Game of the Year aux Game Awards 2026",
+   "source_id": "web:google actu:CBMiygFBVV95cUxPNnhUd1Z6SWdhLWdNd1lzM1VYelNMR3FDSEJrVXdSbmFiZW53d0pFeHc3LXE0U0pmMXBUR2U4TU9SRF9SZTVOc0xRUTVXd2VBM1dyVGhGOUxCRXBOb1BXbXVZSTZzM2J0QTkwczRvRFduajJFWHlkNDlsZDBSTFg0WlhhRGlzUHZJWHlGcUlUVGJzam5oVllacGl1eEJndkFXVHZLUnZwMkFvaElVejZYUnRMNjhSaWd0TmUzUlNfeUpreTI3LUR2d0ZR",
+   "lien": "https://www.instagram.com/p/DhGVj2OD_Eq/",
+   "reel": "https://www.instagram.com/reel/DhGVldizis6/",
+   "story": "17923523310467611"
   }
  ],
  "x_mois": {
   "mois": "2026-12",
-  "tweets": 2149
+  "tweets": 2163
  },
  "x_recherches": {
-  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-18T13:02:23.689362+00:00"
+  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-18T17:49:21.663244+00:00"
  }
 }
