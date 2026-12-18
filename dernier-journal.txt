@@ -1,1 +1,67 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 11 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 7 infos
+Web · JEUXVIDEO.COM → 6 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → 0 tweets lus, 0 gardés (ce mois : 2111 / 10000)
+X · @RockstarIntel → 0 tweets lus, 0 gardés (ce mois : 2111 / 10000)
+191 infos fraîches et jamais traitées (sur 434 lues)
+   6/10 ✓ « GTA 6 : Minecraft a été plus délaissé que Fortnite à sa sortie »
+   3/10 ✗ pas une news « How many cars can you own in GTA 6? »
+   7/10 ✓ « GTA 6 : vous pouvez immatriculer un tank et n'importe quel autre véhic »
+   6/10 ✓ « Grand Theft Auto VI helps drive surprise rise in British retail sales »
+   2/10 ✗ pas une news « Guide GTA 6 : toutes les voitures Fast & Furious et leurs emplacements »
+   7/10 ✓ « Grand Theft Auto for the girls: why women are flocking to GTA VI »
+   8/10 ✓ « Official GTA VI Collectible Figures Are Coming From Sideshow and Rocks »
+   8/10 ✗ déjà publiée « Official GTA VI Collectible Figures Are Coming From Sideshow and Rocks »
+   3/10 ✗ pas une news « Les véhicules de GTA 6 »
+   7/10 ✗ déjà publiée « Une faille dans GTA 6 permet d'enregistrer de manière permanente un ch »
+   7/10 ✗ déjà publiée « Une faille dans GTA 6 permet d'enregistrer de manière permanente un ch »
+   8/10 ✓ « GTA 6 vient d’annoncer des figurines officielles et il va falloir braq »
+   7/10 ✓ « GTA 6 beaten in 21 hours – world record holder delivers scathing verdi »
+   7/10 ✗ déjà publiée « Record du monde GTA 6 : ce joueur a terminé le jeu en 21 heures en opt »
+   6/10 ✗ déjà publiée « Retail sales up 0.3% in November as GTA VI lifts shops »
+   6/10 ✓ « GTA 6 : un PNJ bien connu est-il un tueur en série ? Les indices troub »
+   6/10 ✓ « Nexus Mods a mis en garde les utilisateurs de PC contre les dangers de »
+   7/10 ✗ déjà publiée « GTA 6 Exploit Lets You Permanently Register a Tank, Or Any Other Restr »
+   6/10 ✗ déjà publiée « Grand Theft Auto VI thanked for surprise jump in British retail sales »
+   8/10 ✓ « Florida Man Told Police He Was So Drunk He Thought He Was Still Playin »
+GAMING · 10 infos retenues, meilleure : « Official GTA VI Collectible Figures Are Coming From Sideshow and Rockstar » (8/10)
+  article · rockstarintel.com
+  article · 2519 caractères lus
+  photo · 1 image(s) : 1280x720
+  contexte · 2 complément(s) : GTA BOOM, ROCKSTAR INTEL
+  visuels · steam « Grand Theft Auto VI » → 3 image(s)
+  vidéo · trouvée sur X « GTA 6 Sideshow collectibles » (688 likes) : cracker is a slur
+
+it's offensive to do ragebaits
+
+jax is a well writt
+  vidéo · téléchargée (10 s, 2 Mo)
+  vidéo · 10 images analysées, texte incrusté sur 0
+  couverture · video@6s · zoom 1.0 · propre
+  carrousel prêt : « Figurines de collection GTA VI par Sideshow » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (5.7 s)
+  reel · 7.4 s · 5 plans dont 5 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhFjay7JBcM/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhFjcpaKBJt/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : réponse illisible (JSONDecodeError) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 2 s
