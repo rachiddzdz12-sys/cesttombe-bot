@@ -1,1 +1,80 @@
-Pas de post : quota du jour atteint (6 posts)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 8 infos
+Web · JEUXVIDEO.COM → 6 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: FN0T5StPmpVb6wdbj, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: VqohyzkaLsf4a4YET, status: FAILED)."
+  }
+}
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: ew7G5Yv5BlnYV1X4H, status: FAILED)."
+  }
+}
+178 infos fraîches et jamais traitées (sur 434 lues)
+   4/10 ✗ trop faible (mini 6) « Comment j’ai expliqué à mon fils de 10 ans que «GTA VI» n’était pas en »
+   6/10 ✓ « GTA 6 sur PC : le piratage accélère-t-il la sortie ? »
+   7/10 ✓ « Les lieux possibles des futurs DLC de GTA 6 dévoilés »
+   5/10 ✗ trop faible (mini 6) « GTA 6 : Lucia Caminos, une héroïne latina loin des clichés »
+   1/10 ✗ pas une news « Guide GTA 6 : comment terminer les 3 livraisons Sahara, obtenir la cas »
+   1/10 ✗ pas une news « GTA 6: How to Finish the Sahara Deliveries »
+   8/10 ✓ « GTA 6 PC port devs receive cease-and-desist, as Take-Two escalates leg »
+   7/10 ✗ déjà publiée « GTA 6 : un joueur découvre un glitch complètement fou qui lui permet d »
+   3/10 ✗ pas une news « 5 of the Funniest Things We’ve Seen GTA 6 Players Do So Far »
+   1/10 ✗ pas une news « 5 of the Best Stealth Weapons in GTA 6 (and Where to Find Them) »
+   1/10 ✗ pas une news « Return to Big Pine for Donnie’s Legendary Knife and Cap After Swamped  »
+   1/10 ✗ pas une news « How to Find and Unhook the Grotti Status RSX at Gellhorn Raceway in GT »
+   1/10 ✗ pas une news « How to Get the Emancipator Stallion Just West of Ambrosia in GTA 6 »
+   1/10 ✗ pas une news « Find the GTA 6 Class Act Comet by a Double Garage on Starfish Island »
+   1/10 ✗ pas une news « How to Reach Dante’s Mansion Garage and Find His Vitello in GTA 6 »
+   1/10 ✗ pas une news « Where to Find the Unique Albany Cotton Candy Devanity in GTA 6 »
+   2/10 ✗ pas une news « GTA 6 Waning Sands Serial Killer Easter Egg: Four Victims and the Maib »
+   1/10 ✗ pas une news « Where to Find Dante’s Vitello on Starfish Island in GTA 6 »
+   1/10 ✗ pas une news « GTA 6 Pfister Class Act Comet Location on Starfish Island »
+   1/10 ✗ pas une news « GTA 6 Classique Emancipator Stallion Location and Garage Code »
+   1/10 ✗ pas une news « Spiderweb Coquette Location and Garage Code at the Key Lento Party Hou »
+   1/10 ✗ pas une news « Where to Find the Buckingham Gold Scarab Windsor (Unique Vehicle) »
+GAMING · 3 infos retenues, meilleure : « GTA 6 PC port devs receive cease-and-desist, as Take-Two escalates legal demands » (8/10)
+  article · notebookcheck.net
+  article · 2134 caractères lus
+  photo · 1 image(s) : 2000x1500
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 PC port gameplay » : rien qui montre vraiment le sujet
+  vidéo · recherche X « PC port » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 2.0 · propre
+  carrousel prêt : « Take-Two cible les développeurs de ports PC de GTA 6 » (4 slides)
+  voix · contrôle OK (95%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (10.4 s)
+  reel · 12.1 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhH2286DksC/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhH25X5qceY/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s
