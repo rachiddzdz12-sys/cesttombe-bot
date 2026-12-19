@@ -1,1 +1,54 @@
-Pas de post : dernier post il y a 179 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (15 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 12 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 2m16nlnmDIWC6o1lY, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: zspvjwx6qheQnugi5, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: FwdkJguNy2pXfeNdm, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: eia8TdTQ7wgpSrLU3, status: FAILED)."
+  }
+}
+6 infos fraîches et jamais traitées (sur 36 lues)
+   2/10 ✗ pas une news « Koba La D nous aura offert de sacrés classiques quand même 🤣 »
+   2/10 ✗ trop faible (mini 6) « La mère de Tobe Nwigwe, Mama V, devient l’une des égéries de la derniè »
+   4/10 ✗ pas une news « Guy2bezbar feat Mauvais Djo, Heuss l'Enfoiré et Lacrim... Toute l'actu »
+   6/10 ✓ « 🚨LE CRIME x GIMS la connexion marche parfaitement  »
+   6/10 ✓ « 🎙️ Zamdane se livre sans filtre sur une année qui l’a profondément mar »
+   7/10 ✓ « Le Crime est sur une lancée de fou 📈 »
+RAP FR · 3 infos retenues, meilleure : « Le Crime est sur une lancée de fou 📈 » (7/10)
+  photo · 1 image(s) : 1080x1375
+  contexte · 3 complément(s) : @RAPFRACTUSOFFICIEL, Deezer (officiel)
+  visuels · deezer « Le Crime » → 5 image(s)
+  vidéo · recherche X « Le Crime Casus Belli » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Le Crime » : rien qui montre vraiment le sujet
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « La réédition du projet Casus Belli par Le Crime » (3 slides)
+  voix · contrôle OK (94%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (6.8 s)
+  reel LE BRUIT · 8.0 s · 4 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhIf6SMD-XJ/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhIf8vJgwsH/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : réponse en 2 s
