@@ -1,17 +1,5 @@
 {
  "vus": {
-  "x:2129193066590314948": "2026-12-05T13:02:03.102816+00:00",
-  "x:2128879270084673866": "2026-12-05T13:02:03.102816+00:00",
-  "web:jeuxvideo.com:https://www.jeuxvideo.com/news/2118791/declasse-mamba-gt-gta-6-ou-trouver-la-cle-pour-voler-cette-voiture.htm": "2026-12-05T13:02:03.102816+00:00",
-  "web:jeuxvideo.com:https://www.jeuxvideo.com/news/2117886/non-gta-6-n-est-pas-parfait-ce-gta-like-vieux-de-14-ans-fait-mieux-dans-ses-combats.htm": "2026-12-05T13:02:03.102816+00:00",
-  "web:bing actu:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140b5b525a4174ae995c89391256db&url=https%3a%2f%2fwww.msn.com%2ffr-fr%2fgaming%2fjeux-rockstar%2fgta-6-un-joueur-affirme-avoir-d%25C3%25A9couvert-une-voiture-invisible-cach%25C3%25A9e-dans-un-entrep%25C3%25B4t%2far-AA2iUL5x&c=7217170348620622948&mkt=fr-fr": "2026-12-05T13:02:03.102816+00:00",
-  "web:gta boom:https://www.gtaboom.com/gta-6-taking-liberties-walkthrough-64c5": "2026-12-05T13:02:03.102816+00:00",
-  "web:gta boom:https://www.gtaboom.com/gta-6-honest-abe-walkthrough-bbc3": "2026-12-05T13:02:03.102816+00:00",
-  "web:gta boom:https://www.gtaboom.com/gta-6-doggie-bag-walkthrough-28b5": "2026-12-05T13:02:03.102816+00:00",
-  "web:gta boom:https://www.gtaboom.com/gta-6-bird-in-the-hand-walkthrough-2376": "2026-12-05T13:02:03.102816+00:00",
-  "web:gta boom:https://www.gtaboom.com/gta-6-starting-from-zero-walkthrough-38a4": "2026-12-05T13:02:03.102816+00:00",
-  "web:gta boom:https://www.gtaboom.com/gta-6-sunset-walkthrough-2aab": "2026-12-05T13:02:03.102816+00:00",
-  "web:gamesradar:SjKNFbBgsHL9Er6WRmg5Aa": "2026-12-05T13:02:03.102816+00:00",
   "web:google news:CBMikgFBVV95cUxQVWR6YzVNMEZSaDZvQ2d4TWcyTmJOcWZoOUI1dlN5ZXd1UTFWY0RvYWk1N241dkNMU2ZMXzl5RWtBNFdIVGhwRzFJY3RZWFhHcDFaYmJjVkJEcmQ0c2pyUkFVbUhZbmpvWnltdDNkYnhIZDB6VGg0dGdFa0o2QzdUYl9rV3NTT0J5RGFtT0E1VFpLUQ": "2026-12-05T15:16:03.217439+00:00",
   "web:google news:CBMioAFBVV95cUxQeC1oY2lwQUhFOFlkcUdUclFkNllyRXR5dW9wYUVmN2V5MnNqZDhMalFxcU9zYTdnX0NCem9MazJ3blgzUEZVSDZnRHpkbl92dURja0ttTk9keHR0Y2pWaXVrcmpUTnFWNjFzTlpqeHNFRkdoMlRGR3lRMkZhaEhZaTkzQ0lDM2I3S3l5MWROS0xPRlZLV3dPeUlMencydk5u": "2026-12-05T15:16:03.217439+00:00",
   "web:google news:CBMiZ0FVX3lxTE1HM3dzYzEzVEVwMFNZU29pZlpSTTlsSGFnV2s3dnhnYjNYUXU4Z01KMUtvT1hBWUs1amJCZXE2cHJqYldSYmZxNlV2MFJDNWhleERmQkt0TUFBYURnRDVSOFRrVzhKSVk": "2026-12-05T15:16:03.217439+00:00",
@@ -904,17 +892,23 @@
   "web:gta boom:https://www.gtaboom.com/gta-6-albany-cotton-candy-devanity-location-fb82": "2026-12-19T10:31:47.864063+00:00",
   "web:gta boom:https://www.gtaboom.com/gta-6-ascot-queen-bee-paragon-location-1c50": "2026-12-19T10:31:47.864063+00:00",
   "web:gta boom:https://www.gtaboom.com/gta-6-benefactor-red-queen-dubsta-location-c287": "2026-12-19T10:31:47.864063+00:00",
-  "web:google actu:CBMizgFBVV95cUxQMnk3Zi15ci1sZDhmX0F3clBvRHRTaUI4ODRVQUhnaGZGNndFckhjSUhYSHZWLUxvMTI2aGZ6WWlMd1lIeGtCLWlWMnNNaDB2NGxFY0wzbEpmOFJFc2pqYXpXUnZaOFc5SFZBQWc2Zy05M2kxbHh3RTNIbkFuNEhVNi1wa0ZHd3hhRXNLMlZOa2JzZkNpZkRiblFST1UtSEE2MmotSngybnU1N3dBX1EwczdRTWg5S2xCNVlBMkZQM25vck9ydHlDb1ZaUjVHUQ": "2026-12-19T10:31:47.864063+00:00"
+  "web:google actu:CBMizgFBVV95cUxQMnk3Zi15ci1sZDhmX0F3clBvRHRTaUI4ODRVQUhnaGZGNndFckhjSUhYSHZWLUxvMTI2aGZ6WWlMd1lIeGtCLWlWMnNNaDB2NGxFY0wzbEpmOFJFc2pqYXpXUnZaOFc5SFZBQWc2Zy05M2kxbHh3RTNIbkFuNEhVNi1wa0ZHd3hhRXNLMlZOa2JzZkNpZkRiblFST1UtSEE2MmotSngybnU1N3dBX1EwczdRTWg5S2xCNVlBMkZQM25vck9ydHlDb1ZaUjVHUQ": "2026-12-19T10:31:47.864063+00:00",
+  "web:google news:CBMisgFBVV95cUxOWjVHNW00VjdzaHRPTDFDa0toc011TzJPRVhlMGt3eWxfNU4tNS0zMXc1RmhjS2dyME12M1JocXhPb2wweXJ2blFwLWlJN2N6U1Jzc3N1UkhzemtaVlpXekI1NDdxYWpnWFpYY0hxRkNSTENoM2QtWEtFXzlDWE4zbERkTUdydFBFc3hZQUZGZnBjNEVZQmEybnBOSUdVMTViUUNNTW92S3dqLWZCTTdSa3d3": "2026-12-19T13:01:53.176351+00:00",
+  "web:google news:CBMidkFVX3lxTE9VdFM0bTZwVnF0ZlN4QzU2Sng5NWZhZEY4VzFaenpEZURfbWQ5ZUw3V1ZYeTBpdlBmQ0FfMmxlVDhVbWxQbWhJRXRSeWg1VS1uNHAwemV3UkFzLWt6SXZRaWJqdEFfX3ZRUy14RFlXbWhiREU0cmc": "2026-12-19T13:01:53.176351+00:00",
+  "web:google news:CBMihwFBVV95cUxNbHV1dDhyU2ZTMV9XSjV1XzNNR3pqd0dnNDd6YlZVM0FsWEZqQ0c2MnR3WmVhOVRjS1NZY0RlcWZhYWdEaWVnNDhISXVIYjJZS3RmNWZMY3VmR2Z6YldveTBiU1FKNGdUYmJRREtCLVI2RGpMZ0ZCeDFpQ1pYNmRvTnFxS1BsYVk": "2026-12-19T13:01:53.176351+00:00",
+  "web:jeuxvideo.com:https://www.jeuxvideo.com/news/2117542/il-y-a-plus-de-20-ans-une-generation-entiere-a-bati-sa-culture-musicale-grace-aux-jeux-video-retour-sur-le-phenomene-oublie-des-jeux-musicaux.htm": "2026-12-19T13:01:53.176351+00:00",
+  "web:google news:CBMieEFVX3lxTE9JV0VRTXZSTDQ0ZHZ0cVFMWW9sUjBxY0lueWZoMkN4bldXRHVTbUh2dGxCc1Nic3Fmd3BKUkR6Wnh6ckNsZmc4ekloSC1YWWdPZWVzWXRfV3ZqOXlhdDllSE5UR2p2SUl0bl90RXJIUm14eC1aZlN6Uw": "2026-12-19T13:01:53.176351+00:00",
+  "web:google news:CBMiXEFVX3lxTFAyM0tZMlVpVHhHZUQ3VVlmZTJ0ZU1BNEN3dXc3aDU5OXhCaDN5a0l2NTFzTnpYdnFXR3dpenZ0STVwZFoxWl9aSGJLbDhZeEVIeFFiUkh3cXVVblVQ": "2026-12-19T13:01:53.176351+00:00",
+  "web:bing actu:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2680446b354116bbe47e22f249de18&url=https%3a%2f%2fwww.journaldugeek.com%2f2026%2f12%2f19%2fgta-6-comment-decouvrir-les-vestiges-de-latlantide-la-cite-sous-marine%2f&c=3101351419685242975&mkt=fr-fr": "2026-12-19T13:01:53.176351+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-black-eagle-import-m306-tmr-rifle-location-d42b": "2026-12-19T13:01:53.176351+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-cockroach-xtreme-556-assault-rifle-location-9dfc": "2026-12-19T13:01:53.176351+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-convict-kalinga-50-pistol-location-cfaf": "2026-12-19T13:01:53.176351+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-soldiers-combat-knife-location-7b09": "2026-12-19T13:01:53.176351+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-turnt-nipper-38-location-6105": "2026-12-19T13:01:53.176351+00:00",
+  "web:gta boom:https://www.gtaboom.com/gta-6-donnies-knife-and-cap-location-3269": "2026-12-19T13:01:53.176351+00:00",
+  "web:google news:CBMijAFBVV95cUxQQVF1NWxaXzNIRHNnTm92a045YURHZGxnMHE4YjdNTDNrN21tMXdNdzRVZmU0ZUJVd01tMkxqRlgyeVl6bjhhV2RKNzVQT3lISXZraEh4WGgyc2JNUklOVzVYVFRiVDRiNDljdmhhRUNxS0wzQnEzbDlfMzEteW85dmVZSHNPUjN0T3g0eQ": "2026-12-19T13:01:53.176351+00:00"
  },
  "publies": [
-  {
-   "ts": "2026-11-18T20:01:36.917534+00:00",
-   "categorie": "GAMING",
-   "titre": "Suivez le lancement de GTA 6 en direct",
-   "source_id": "web:google actu:CBMikgFBVV95cUxNaXFIdFJxbmg5NnNtbWMtZnJKX2FWX1h3U3FPX3ZsZFJUR1k5WFpIeWt3ekN5bDItNUI1R2FSb1BHMUFpTjIwUzJqNXlTNl9hM0tCQ3l1cVlRZjU3TlAzR2dzeFdnT1BqYy1QdE84NmRqVExHUXFlYjVGQVpPSXE1d0pNcFB0dzZkOVkxVFVsSDVoQQ",
-   "lien": "https://www.instagram.com/p/Df5UiqQjXAB/",
-   "reel": "https://www.instagram.com/reel/Df5UkwaCXvc/"
-  },
   {
    "ts": "2026-11-18T21:01:53.519354+00:00",
    "categorie": "GAMING",
@@ -3597,6 +3591,15 @@
    "lien": "https://www.instagram.com/p/DhIH_urDS7Y/",
    "reel": "https://www.instagram.com/reel/DhIICPaozhm/",
    "story": "17986238388128091"
+  },
+  {
+   "ts": "2026-12-19T13:01:53.176351+00:00",
+   "categorie": "GAMING",
+   "titre": "GTA 6 fait exploser le marché du jeu vidéo",
+   "source_id": "web:google news:CBMijAFBVV95cUxQQVF1NWxaXzNIRHNnTm92a045YURHZGxnMHE4YjdNTDNrN21tMXdNdzRVZmU0ZUJVd01tMkxqRlgyeVl6bjhhV2RKNzVQT3lISXZraEh4WGgyc2JNUklOVzVYVFRiVDRiNDljdmhhRUNxS0wzQnEzbDlfMzEteW85dmVZSHNPUjN0T3g0eQ",
+   "lien": "https://www.instagram.com/p/DhIZGmsjXLa/",
+   "reel": "https://www.instagram.com/reel/DhIZH6QhOY0/",
+   "story": "18140211833495132"
   }
  ],
  "x_mois": {
@@ -3604,6 +3607,6 @@
   "tweets": 2182
  },
  "x_recherches": {
-  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-19T08:02:09.672761+00:00"
+  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-19T13:02:11.168245+00:00"
  }
 }

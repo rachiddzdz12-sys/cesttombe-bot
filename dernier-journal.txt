@@ -5,17 +5,17 @@ Instagram · @cesttombe.actu (21 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 100 infos
+Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
-Web · BING ACTU VI → 11 infos
+Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 2 infos
-Web · IGN FRANCE → 8 infos
+Web · IGN FRANCE → 7 infos
 Web · JEUXVIDEO.COM → 6 infos
 Web · INSIDER GAMING → 0 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
@@ -23,49 +23,56 @@ Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: Ln9wcmclAKQwqqPJh, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: dXoogHYeZgHZlXC6f, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: fhHeMTkQdQmivJYhy, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: PiyGWbQEgnUXS9jFO, status: FAILED)."
   }
 }
-157 infos fraîches et jamais traitées (sur 431 lues)
-   0/10 ✗ pas une news « GTA 6 – comment affronter Satan en enfer et obtenir un boost permanent »
-   6/10 ✓ « How a bootleg console-only version of GTA VI got running on PCs, thank »
-   5/10 ✗ trop faible (mini 6) « Un test du portage non officiel de GTA VI VODKA v0.8.0 a montré 89 FPS »
-   8/10 ✗ déjà publiée « GTA 6 signe le plus gros lancement de l’histoire du jeu vidéo aux État »
-   4/10 ✗ trop faible (mini 6) « Playing GTA VI? You might hear this Montreal DJ’s work »
-   0/10 ✗ pas une news « GTA 6: New Unlimited Money Glitch Lets You Make Millions Using a Ladde »
-   7/10 ✓ « Actualité jeu vidéo du 19 décembre 2026 : GTA VI affole les compteurs, »
-   7/10 ✗ déjà publiée « Les développeurs du portage PC de GTA 6 reçoivent une mise en demeure, »
-   0/10 ✗ pas une news « Guide GTA 6 : où trouver la Kolt & Associates Vatra SMG à l’Entrepôt d »
-   0/10 ✗ pas une news « GTA 6 : comment débloquer (et réussir) l’événement SAW ? »
-   4/10 ✗ trop faible (mini 6) « 'When you hit pause on GTA 6 you hear our music' - Welsh brothers reve »
-   6/10 ✓ « GTA 6 sur PC : le piratage pousserait Rockstar à avancer la sortie, et »
-   6/10 ✓ « Les lieux possibles des futurs DLC de GTA 6 dévoilés »
-   6/10 ✗ déjà publiée « GTA 6 : un joueur découvre un glitch complètement fou qui lui permet d »
-   0/10 ✗ pas une news « Brooks Boatworks Walkthrough - GTA 6 Guide »
-   0/10 ✗ pas une news « Where to Find the Grotti Status RSX Tow Truck in GTA 6 »
-   0/10 ✗ pas une news « Where to Find the Unique Albany Cotton Candy Devanity in GTA 6 »
-   0/10 ✗ pas une news « Where to Find the Ascot Queen Bee Paragon (Unique Vehicle) »
-   0/10 ✗ pas une news « Where to Find the Unique Benefactor Red Queen Dubsta in GTA 6 »
-   7/10 ✓ « Newzoo, novembre : GTA VI en tête des consoles, Fortnite n°1 sur PC »
-GAMING · 5 infos retenues, meilleure : « Actualité jeu vidéo du 19 décembre 2026 : GTA VI affole les compteurs, Halo s’in » (7/10)
-  article · s2pmag.ch
-  article · 6000 caractères lus
-  photo · 1 image(s) : 1672x941
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: XkS4Sd3YU3jtAelDu, status: FAILED)."
+  }
+}
+93 infos fraîches et jamais traitées (sur 333 lues)
+   1/10 ✗ pas une news « FIX369 Is Building a 900+ Video GTA 6 Help Library for Gamers Worldwid »
+   6/10 ✓ « Eagle-Eyed GTA 6 Fan Spots Secret Cal Folder »
+   9/10 ✓ « GTA VI and a Zelda remake just gave the video game market its best Nov »
+   4/10 ✗ pas une news « GTA 6: The 78 best Easter eggs and secrets found in Leonida so far »
+   2/10 ✗ pas une news « GTA 6: How to Get the Vapid Truth and Justice Caracara »
+   9/10 ✓ « Ramsey: '13% of America Took the Day Off to Play a Video Game' as GTA  »
+   8/10 ✗ déjà publiée « How a bootleg console-only version of GTA VI got running on PCs, thank »
+   3/10 ✗ pas une news « Il y a plus de 20 ans, une génération entière a bâti sa culture musica »
+   2/10 ✗ pas une news « GTA 6: This Free Hot Rod Disappears If You Ignore Halifax »
+   1/10 ✗ pas une news « La Cascara Motel Walkthrough - GTA 6 Guide »
+   4/10 ✗ pas une news « GTA 6 – comment découvrir les vestiges de l’Atlantide, la cité sous-ma »
+   2/10 ✗ pas une news « How to Get the Free Black Eagle Import M306 TMR Rifle in GTA 6 »
+   2/10 ✗ pas une news « Where to Find the Cockroach Xtreme 556 Assault Rifle in GTA 6 »
+   2/10 ✗ pas une news « Where to Find the Convict Kalinga .50 Pistol in GTA 6 »
+   2/10 ✗ pas une news « GTA 6 Soldier’s Combat Knife Location in the Rusted Tank on Bobcat Key »
+   2/10 ✗ pas une news « GTA 6 Turnt Nipper .38 Location: Free Pistol in Bobcat Bight »
+   2/10 ✗ pas une news « Where to Find Donnie’s Knife and Cap After Swamped in GTA 6 »
+   8/10 ✗ déjà publiée « GTA 6 Wins Best PS5 Game as Lucia Edges Jason for Best New Character »
+   7/10 ✓ « PlayStation Players Voted GTA 6 the Best PS5 Game of 2026 »
+   8/10 ✓ « GTA 6 Dev Archive Heads to the French National Library »
+GAMING · 5 infos retenues, meilleure : « GTA VI and a Zelda remake just gave the video game market its best November ever » (9/10)
+  article · techspot.com
+  article · 2276 caractères lus
+  photo · 1 image(s) : 1920x1080
+  contexte · 1 complément(s) : GTA BOOM
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche « Grand Theft Auto VI gameplay trailer » trop vague : pas de vidéo
+  vidéo · recherche « GTA 6 gameplay trailer » trop vague : pas de vidéo
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.12 · PAS PROPRE
-  carrousel prêt : « GTA 6 propulse les ventes et Halo vise le cinéma » (4 slides)
-  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (9.8 s)
-  reel · 11.4 s · 7 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhIH_urDS7Y/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhIICPaozhm/
+  couverture · photo1 · zoom 1.4 · propre
+  carrousel prêt : « GTA 6 fait exploser le marché du jeu vidéo » (3 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (7.2 s)
+  reel · 8.8 s · 5 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhIZGmsjXLa/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhIZH6QhOY0/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
