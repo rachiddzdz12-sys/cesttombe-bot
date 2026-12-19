@@ -1,1 +1,72 @@
-Pas de post : dernier post il y a 59 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 1 infos
+Web · IGN FRANCE → 7 infos
+Web · JEUXVIDEO.COM → 7 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: dAzpOELJwfFQvXTzq, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: tBYsSvgx4QnelcnOB, status: FAILED)."
+  }
+}
+132 infos fraîches et jamais traitées (sur 433 lues)
+   0/10 ✗ pas une news « Guide GTA 6 : 10 scènes secrètes manquables à déclencher »
+   6/10 ✓ « Justice Scores Career-Best Australian Chart Position With Grand Theft  »
+   0/10 ✗ pas une news « GTA 6: Best Car Customization and Upgrades Guide »
+   0/10 ✗ pas une news « GTA 6 devient moins cher quelques semaines après son lancement »
+   0/10 ✗ pas une news « GTA 6 Ultimate Edition Shop Has Easy-to-Miss Unlockables »
+   0/10 ✗ pas une news « GTA 6: All Snapmatic Animal Locations and Rewards »
+   5/10 ✗ trop faible (mini 6) « The FPS Review Weekender: GTA 6 on PC Could Be Rough for Ryzen 5 3600  »
+   0/10 ✗ pas une news « FIX369 Is Building a 900+ Video GTA 6 Help Library for Gamers Worldwid »
+   6/10 ✓ « Les mods de GTA 6 se multiplient sur une version PC non officielle »
+   0/10 ✗ pas une news « How to Get 1010 Cheetah in GTA 6 Without Snapmatic Murals »
+   7/10 ✓ « GTA 6 : Le morceau des Real Dimez sort sur Apple Music, et Jason est d »
+   6/10 ✗ déjà publiée « Of course AI can’t make GTA VI »
+   6/10 ✓ « I played GTA 6 in a luxury Dolby Atmos listening room — here's why Spa »
+   0/10 ✗ pas une news « GTA 6: 10 Incredible Gameplay Moments You Might’ve Missed »
+   8/10 ✓ « GTA 6 : ces trois lieux intrigants pourraient dévoiler les prochaines  »
+   0/10 ✗ pas une news « Street Photography in GTA 6 Is a Contact Sport. Here's How to Survive  »
+   7/10 ✗ déjà publiée « GTA 6 : chez Epic Games, on pense qu’une IA pourrait faire le travail  »
+   0/10 ✗ pas une news « Getting Someone GTA 6 on PS5 for Christmas? Make Sure They Do This 1 F »
+   8/10 ✓ « GTA 6 I Les premiers mots de Manni L. Perez depuis la sortie du jeu »
+   0/10 ✗ pas une news « GTA 6 – comment découvrir les vestiges de l’Atlantide, la cité sous-ma »
+GAMING · 6 infos retenues, meilleure : « GTA 6 I Les premiers mots de Manni L. Perez depuis la sortie du jeu » (8/10)
+  article · rockstarmag.fr
+  article · 2140 caractères lus
+  photo · 1 image(s) : 1024x576
+  visuels · commons_personne « Manni L. Perez » → 4 image(s)
+  vidéo · recherche X « Manni L. Perez GTA 6 Game Awards » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Manni L. » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · PAS PROPRE
+  carrousel prêt : « Manni L. Perez officialise son rôle de Lucia dans GTA 6 » (4 slides)
+  voix · contrôle OK (94%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (5.5 s)
+  reel · 7.2 s · 5 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhIqW8zHAdB/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhIqYhKOFWE/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 4 s
