@@ -1,1 +1,52 @@
-Pas de post : dernier post il y a 176 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (15 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 4co4w19p87Wdo5WXe, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 1jgpHo73huGUkSZkL, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: Qcz7b5VD7qzhpNxMs, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: kqn70wtqkb1vhaeYi, status: FAILED)."
+  }
+}
+4 infos fraîches et jamais traitées (sur 36 lues)
+   4/10 ✗ trop faible (mini 6) « KOKO’S de triangle des Bermudes qui sort son hit dans le temps additio »
+   0/10 ✗ pas une news « En 2025, près de 9 millions de tests de dépistage du VIH ont été réali »
+   6/10 ✓ « Pour ceux : face à l’extreme droite, une campagne pour viser à s’inscr »
+   3/10 ✗ pas une news « Heuss L’enfoiré et la cuisine 😭 »
+RAP FR · 1 infos retenues, meilleure : « Pour ceux : face à l’extreme droite, une campagne pour viser à s’inscrire sur le » (6/10)
+  photo · 1 image(s) : 720x1280
+  visuels · deezer « Médine » → 5 image(s)
+  vidéo · recherche X « Medine Pour ceux 2027 » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Medine ceux » : rien qui montre vraiment le sujet
+  vidéo · @medine_officiel : pas de vidéo récente liée à l'info
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « Pour ceux : la campagne de Médine pour 2027 » (5 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (7.3 s)
+  reel LE BRUIT · 8.5 s · 4 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhL4ObzjIa2/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhL4Qccs6lI/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 3 s
