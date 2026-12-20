@@ -6,8 +6,8 @@ Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 102 infos
-Web · BING ACTU → 2 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
@@ -23,51 +23,56 @@ Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: MWCgNYX1AajOEa3OP, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: IL3ZJvGtFrkwhwB0e, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: rdC3aBj6zHiurDXlE, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: wXe36zFqEf8youf27, status: FAILED)."
   }
 }
-107 infos fraîches et jamais traitées (sur 421 lues)
-   0/10 ✗ pas une news « How to rob the Industrial Weed Grow while remaining Undetected in GTA  »
-   4/10 ✗ déjà publiée « What We Know About Iran’s Ban on GTA VI Over Violence and Nudity »
-   8/10 ✓ « GTA 6 : trois nouvelles localités pourraient arriver via un futur DLC, »
-   7/10 ✓ « GTA VI gets up to 120 FPS on PS5 Pro with open-source frame generation »
-   5/10 ✗ déjà publiée « Iran bans sale of GTA 6 over violence and nudity »
-   5/10 ✗ déjà publiée « L’Iran interdit GTA VI / Les autorités invoquent des scènes de violenc »
-   6/10 ✗ déjà publiée « Le jeu vidéo GTA VI interdit en Iran en raison de sa violence et de sc »
-   0/10 ✗ pas une news « GTA 6 : Où trouver le chapeau de Red Dead Redemption 2 ? »
-   5/10 ✗ trop faible (mini 6) « Non, oubliez ça : l’IA ne peut pas refaire GTA 6 ! »
-   6/10 ✓ « GTA 6 ne laisse aucune chance à la concurrence musicale »
-   0/10 ✗ pas une news « Grand Theft Auto VI has arrived »
-   0/10 ✗ pas une news « Grand Theft Auto VI Review: Rockstar Earns Its Long Wait »
-   0/10 ✗ pas une news « GTA 6: Complete Car List – All Cars and Standout Variants »
-   7/10 ✗ déjà publiée « L’Iran interdit « GTA VI » en raison de scènes de nudité, de consommat »
-   9/10 ✓ « Rockstar Games a repoussé le lancement du mode multijoueur de GTA 6 à  »
-   5/10 ✗ déjà publiée « Rockstar Games has delayed the launch of GTA 6 multiplayer to summer 2 »
-   3/10 ✗ déjà publiée « Shafaq News..Iran bans GTA VI sales over adult content »
-   3/10 ✗ déjà publiée « Iran bans GTA VI over violence, sexual content »
-   3/10 ✗ déjà publiée « Iran bans GTA VI as regulator cites criminal content »
-   6/10 ✓ « Fans use AI to run an unofficial version of GTA VI on PCs: Read Take-T »
-   0/10 ✗ pas une news « Philippine Star »
-   0/10 ✗ pas une news « Shrek 2 Remastered : Le célèbre ogre fait son retour 20 ans après et o »
-GAMING · 5 infos retenues, meilleure : « Rockstar Games a repoussé le lancement du mode multijoueur de GTA 6 à l'été 2027 » (9/10)
-  article · fr.gamegpu.com
-  article · 3879 caractères lus
-  photo · 1 image(s) : 1792x1008
-  visuels · steam « Grand Theft Auto VI » → 3 image(s)
-  vidéo · recherche « GTA 6 official trailer gameplay » trop vague : pas de vidéo
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: bT7EfAHcT17y216Nu, status: FAILED)."
+  }
+}
+116 infos fraîches et jamais traitées (sur 429 lues)
+   0/10 ✗ pas une news « GTA VI, montre connectée, enceinte Bluetooth… Les cadeaux high-tech de »
+   7/10 ✗ déjà publiée « GTA 6 sur PC : cette action juridique contre des ports non officiels c »
+   0/10 ✗ pas une news « Can You Save Ricky in GTA 6? Hometown Heroes Explained »
+   6/10 ✓ « GTA 6 sur PC : le portage Linux PengVIn atteint 97,2 % de jouabilité à »
+   8/10 ✓ « GTA 6 Becomes Best-Selling Game Ever on PS5 and Xbox Series in the US »
+   7/10 ✗ déjà publiée « GTA 6 PC Port Crackdown Intensifies as Take-Two Sends Cease-and-Desist »
+   8/10 ✗ déjà publiée « GTA 6 Online Reportedly Delayed Until Summer 2027 or Later »
+   7/10 ✗ déjà publiée « EXPLAINED | GTA 6 made $3.8 billion in a day. Why are Iran and Iraq ba »
+   0/10 ✗ pas une news « After GTA 6, How Long It Takes To 100% Fable Is Music To Our Ears »
+   7/10 ✗ déjà publiée « Iran Becomes Latest Country To Ban GTA 6 Sales »
+   6/10 ✗ déjà publiée « GTA 6 : streams interdits en Chine et glitch du tank »
+   6/10 ✓ « Unofficial GTA 6 Linux port clears 30 FPS — could let gamers play the  »
+   7/10 ✗ déjà publiée « GTA 6 interdit à la vente en Iran pour violence, nudité et drogue »
+   6/10 ✓ « Valentina’s Actor “Hopes” The Character Will Return For GTA 6 DLC »
+   7/10 ✗ déjà publiée « Iran Bans GTA VI Sales »
+   4/10 ✗ trop faible (mini 6) « Meccha Chameleon, 2e vente de 2026 derrière GTA 6 »
+   6/10 ✓ « GTA 6's Valentina Had “No Idea” If She Was Recording For GTA 5 Or 6 »
+   0/10 ✗ pas une news « GTA VI Best Game of the Year? 9 Picks Unverified »
+   0/10 ✗ pas une news « GTA VI: Come for the heist, stay for the story »
+   7/10 ✗ déjà publiée « GTA 6 PC Release Gets Official Update In Legal Action Against Unoffici »
+GAMING · 5 infos retenues, meilleure : « GTA 6 Becomes Best-Selling Game Ever on PS5 and Xbox Series in the US » (8/10)
+  article · mx.ibtimes.com
+  article · 2777 caractères lus
+  photo · 1 image(s) : 866x586
+  contexte · 3 complément(s) : @ROCKSTARGAMES, IGN FRANCE, SELECTRA
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche « Grand Theft Auto VI gameplay trailer » trop vague : pas de vidéo
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.25 · propre
-  carrousel prêt : « Rockstar repoussé le mode multijoueur de GTA 6 à 2027 » (5 slides)
-  voix · contrôle OK (100%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (9.9 s)
-  reel · 11.5 s · 7 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhKs3AvAFVT/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhKs4nEuPJ5/
+  couverture · photo1 · zoom 1.0 · PAS PROPRE
+  carrousel prêt : « GTA 6 devient le jeu le plus vendu sur PS5 et Xbox » (5 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.7 s)
+  reel · 11.4 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhK-Ep1D2Ow/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhK-KxDhctw/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : réponse en 4 s · texte sans accents ou sans apostrophes : réécriture demandée · gemini-flash-latest : réponse en 59 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
