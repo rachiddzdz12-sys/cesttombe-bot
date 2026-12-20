@@ -1,1 +1,55 @@
-Pas de post : dernier post il y a 115 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (15 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 43cTMNBEYsZksYSKp, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 3iNJtfC4xmxspEvv0, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: VKWqJhjmyki3qOyIX, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: ouh4nYBuq7Nbfuwn2, status: FAILED)."
+  }
+}
+6 infos fraîches et jamais traitées (sur 36 lues)
+   0/10 ✗ pas une news « Gagne 4 PLACES pour aller à KOEZIO avec tes potes (3 gagnants pour ce  »
+   0/10 ✗ pas une news « 🎥 Warner Bros. dévoile des images exclusives du tournage de Dune : Tro »
+   0/10 ✗ pas une news « Bon les gars, avouez-le, c’est un petit kiff de porter du rose quand m »
+   2/10 ✗ pas une news « Quelle personnalité publique aimeriez-vous voir devenir président(e) ? »
+   5/10 ✗ trop faible (mini 6) « Ce son sur le nouveau projet de ALKPOTE en feat avec INIFINIT est notr »
+   7/10 ✓ « SZA et Don Toliver seraient en train de préparer un projet en commun.  »
+RAP FR · 1 infos retenues, meilleure : « SZA et Don Toliver seraient en train de préparer un projet en commun.  » (7/10)
+  photo · 1 image(s) : 1088x1440
+  contexte · 2 complément(s) : Deezer (officiel)
+  visuels · deezer « SZA » → 4 image(s)
+  vidéo · recherche X « SZA Don Toliver » : rien qui montre vraiment le sujet
+  vidéo · recherche X « SZA Don » : rien qui montre vraiment le sujet
+  vidéo · @sza : compte introuvable ou trop petit, pas de vidéo officielle
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « SZA et Don Toliver préparent un projet commun » (3 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.0 s)
+  reel LE BRUIT · 9.2 s · 4 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhLcvchDhk7/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhLc1s8hl7Y/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 4 s
