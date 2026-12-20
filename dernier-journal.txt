@@ -1,1 +1,72 @@
-Pas de post : dernier post il y a 32 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (20 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 1 infos
+Web · IGN FRANCE → 7 infos
+Web · JEUXVIDEO.COM → 6 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: ZwEWyqC8EWBNHe7cO, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: IWyrGgp4CVLyPymX9, status: FAILED)."
+  }
+}
+130 infos fraîches et jamais traitées (sur 432 lues)
+   4/10 ✗ déjà publiée « L'Iran interdit GTA VI »
+   8/10 ✓ « GTA 6 Online Crossplay Between PS5 and Xbox Rumored in Alleged Datamin »
+   4/10 ✗ déjà publiée « Iran bans GTA VI over ‘unconventional relationships’ and sexual conten »
+   7/10 ✓ « GTA 6 aurait pu avoir trois héros comme GTA 5 »
+   8/10 ✓ « Un ancien braqueur juge le réalisme des braquages de GTA 6 »
+   4/10 ✗ déjà publiée « Iran bans GTA VI over violence and nudity, says gaming regulator »
+   7/10 ✓ « GTA VI : sur PC, un mod Fight Club ouvre des combats clandestins »
+   5/10 ✗ trop faible (mini 6) « « GTA VI » : un mois après, on n’est toujours pas revenu de Vice City »
+   3/10 ✗ pas une news « Can You Find Jason’s Childhood Home in GTA 6? »
+   5/10 ✗ déjà publiée « GTA VI est interdit en Iran pour ses scènes de nudité et de drogue, di »
+   1/10 ✗ pas une news « Robert Pattinson Is the New Bond, Beckham Family Feud and GTA VI Launc »
+   4/10 ✗ déjà publiée « GTA VI interdit en Iran en raison de ses contenus violents et sexuels »
+   8/10 ✓ « GTA 6 Leads the 2027 New York Game Awards With Eight Nominations »
+   4/10 ✗ déjà publiée « L’Iran interdit GTA VI au motif de sa violence et de scènes de nudité »
+   9/10 ✓ « Niko Bellic fait son retour dans GTA VI 18 ans après GTA IV. »
+   4/10 ✗ déjà publiée « Niko Bellic returns to GTA VI 18 years after GTA IV. »
+   2/10 ✗ pas une news « Did GTA 6 Really Deserve to Sweep The Game Awards? An Honest Review »
+   6/10 ✓ « GTA 6 PC Port: 1 DMCA Notice, 0 Confirmed C&D Letters »
+   5/10 ✗ pas une news « GTA 6 has a rare hidden leather jacket that you can only get in Chapte »
+   5/10 ✗ trop faible (mini 6) « Le portage LMB 0.6.3 de GTA VI fonctionne désormais en 5120x2160 avec  »
+GAMING · 7 infos retenues, meilleure : « Niko Bellic fait son retour dans GTA VI 18 ans après GTA IV. » (9/10)
+  article · fr.gamegpu.com
+  article · 3363 caractères lus
+  photo · 1 image(s) : 1920x1080
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 Niko Bellic cameo » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Niko Bellic » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · PAS PROPRE
+  carrousel prêt : « Niko Bellic fait son retour dans GTA 6 » (4 slides)
+  voix · contrôle OK (95%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.8 s)
+  reel · 11.4 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhLPGXujqy7/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhLPKAszcdw/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 6 s · gemini-flash-lite-latest : réponse en 5 s
