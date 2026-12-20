@@ -6,8 +6,8 @@ Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 100 infos
-Web · BING ACTU → 12 infos
+Web · GOOGLE NEWS → HTTP 429
+Web · BING ACTU → 2 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
@@ -16,58 +16,69 @@ Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 1 infos
 Web · IGN FRANCE → 7 infos
-Web · JEUXVIDEO.COM → 6 infos
+Web · JEUXVIDEO.COM → 5 infos
 Web · INSIDER GAMING → 0 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: huJ5RNeFV5dU6X8Nh, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: NqZat9JZB3dOFAxbJ, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: ZD0kXAT3qtjBCAWX1, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: gTNtdTkcK8oUz37i1, status: FAILED)."
   }
 }
-124 infos fraîches et jamais traitées (sur 430 lues)
-   6/10 ✗ déjà publiée « Iran bans sales of Grand Theft Auto VI over violence, sexual content »
-   0/10 ✗ pas une news « Lombank Downtown Safe Code in GTA 6 and Where to Find It »
-   4/10 ✗ pas une news « How GTA 6 Just Changed Open-World Storytelling Forever »
-   0/10 ✗ pas une news « GTA 6 ne devrait jamais être introuvable : ce site régale les joueurs  »
-   0/10 ✗ pas une news « GTA 6 : emplacement du Black Moth Kamacho (Watson Bay) »
-   0/10 ✗ pas une news « How To Get Jason's Original Car Back In GTA 6 (Vapid Ganado Location E »
-   7/10 ✗ déjà publiée « GTA 6’s Latest Exploit Allows Players To Register Boats & Tanks, Here’ »
-   4/10 ✗ pas une news « Is GTA 6 10 Years Ahead of Every Other Game? - Review Crew Clips »
-   8/10 ✓ « Rockstar Games a conçu la carte Leonida de GTA 6 en pensant aux extens »
-   8/10 ✗ déjà publiée « Rockstar Games designed the Leonida map in GTA 6 with future expansion »
-   0/10 ✗ pas une news « Guide GTA 6 : 3 véhicules blindés qui seront parfaits pour les braquag »
-   0/10 ✗ pas une news « Dynamic Traffic Colours - Modding GTA 5 Into GTA 6 »
-   6/10 ✗ déjà publiée « Xbox Wrongly Suspended GTA 6 Players Over An Achievement »
-   7/10 ✗ déjà publiée « Epic Games' COO claims AI can recreate GTA 6 in a couple of months »
-   7/10 ✓ « GTA VI : une base spatiale, un circuit et Key West effacés de la carte »
-   6/10 ✓ « Developer Austin has demonstrated the GTA VI SXE 1.0.5 port running at »
-   7/10 ✗ déjà publiée « GTA 6 Gets a Sideshow Collectibles Partnership as Cast Comments Stir S »
-   6/10 ✓ « What Do Bernie Mac, Trick Daddy, and Young Thug Have in Common? They A »
-   7/10 ✓ « La Xbox One S lance GTA 6 via Xbox Cloud Gaming avec un pack de 50 heu »
-   7/10 ✗ déjà publiée « Xbox One S launches GTA 6 via Xbox Cloud Gaming with a 50-hour bundle  »
-GAMING · 5 infos retenues, meilleure : « Rockstar Games a conçu la carte Leonida de GTA 6 en pensant aux extensions futur » (8/10)
-  article · fr.gamegpu.com
-  article · 2460 caractères lus
-  photo · 1 image(s) : 1920x1080
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 5XpHl4eyen0Y7wCaO, status: FAILED)."
+  }
+}
+49 infos fraîches et jamais traitées (sur 319 lues)
+   6/10 ✗ déjà publiée « GTA VI interdit en Iran, où le régulateur des jeux vidéo dénonce sa vi »
+   7/10 ✓ « PS Blog GOTY 2026 : GTA VI élu meilleur jeu PS5 »
+   6/10 ✗ déjà publiée « L'Iran interdit GTA VI pour sa violence et ses scènes de nudité »
+   5/10 ✗ trop faible (mini 6) « Jusqu’où va la science ? - Modéliser les effets du changement climatiq »
+   6/10 ✗ déjà publiée « «Contenus à caractère sexuel, consommation de drogues et d’alcool» : l »
+   6/10 ✓ « GTA 6 : les joueurs ont enfin percé le mystère de l’écran assombri »
+   6/10 ✗ déjà publiée « L’Iran interdit « GTA VI » »
+   7/10 ✓ « GTA VI : l’Iran interdit le jeu en raison de ses scènes de nudité, de  »
+   6/10 ✗ déjà publiée « "Violence et nudité" : l'Iran interdit GTA VI, la décision radicale qu »
+   6/10 ✗ déjà publiée « GTA 6 interdit en Iran : vente bloquée par la justice »
+   6/10 ✗ déjà publiée « Violence et nudité: l'Iran interdit la vente de GTA VI »
+   7/10 ✓ « GTA VI, sacré jeu de l’année début décembre, désormais interdit en Ira »
+   6/10 ✗ déjà publiée « GTA VI banni en Iran pour ses scènes de violence et de nudité »
+   6/10 ✗ déjà publiée « GTA 6 interdit en Iran en raison des scènes de violence et de nudité »
+   6/10 ✓ « GTA 6 : cette nouvelle astuce permet d’immatriculer un char d’assaut e »
+   7/10 ✓ « "GTA 6": l'Iran interdit le jeu vidéo en raison de ses scènes de viole »
+   6/10 ✗ déjà publiée « L'Iran interdit le jeu vidéo GTA VI au motif de sa violence et de scèn »
+   0/10 ✗ pas une news « GTA 6 (spoiler) : comment débloquer la meilleure fin pour Jason et Luc »
+   0/10 ✗ pas une news « GTA 6 : comment capturer le Bigfoot ? La quête du Skunk Ape pas à pas »
+   6/10 ✓ « Un joueur de GTA 6 sur PS5 a risqué de perdre sa licence numérique du  »
+GAMING · 7 infos retenues, meilleure : « PS Blog GOTY 2026 : GTA VI élu meilleur jeu PS5 » (7/10)
+  article · jeu.video
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « PS Blog GOTY 2026 : GTA VI élu meilleur jeu PS5 »
+  article · ouest-france.fr
+  article · 81 caractères lus
+  ⏭️ article illisible, info écartée : « GTA VI : l’Iran interdit le jeu en raison de ses scènes de n »
+  article · midilibre.fr
+  article · 3019 caractères lus
+  photo · 1 image(s) : 1200x675
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « GTA 6 Niko Bellic mission » : rien qui montre vraiment le sujet
-  vidéo · recherche X « Niko Bellic » : rien qui montre vraiment le sujet
+  vidéo · recherche « GTA VI gameplay trailer » trop vague : pas de vidéo
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.25 · propre
-  carrousel prêt : « La carte Leonida de GTA 6 conçue pour de futures extensions » (4 slides)
-  voix · contrôle OK (92%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (11.0 s)
-  voix · 11.0 s → accélérée ×1.00 (11.0 s)
-  reel · 12.7 s · 8 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhJJRpwDTeN/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhJJZuGh42w/
+  couverture · photo1 · zoom 1.0 · propre
+  slide 3 · photo3 : pas de zone parfaitement propre
+  carrousel prêt : « GTA VI interdit en Iran pour violence et nudité » (4 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (6.2 s)
+  reel · 7.9 s · 5 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhKbiZ4DS_M/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhKbln1BT1D/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : réponse en 2 s
