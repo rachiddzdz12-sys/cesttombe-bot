@@ -2,7 +2,7 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @cesttombe.actu (20 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Instagram · posts publiés par l'API sur 24 h : 15 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
@@ -13,7 +13,7 @@ Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
-Web · GTABASE → erreur : HTTPSConnectionPool(host='www.gtabase.com', port=443): Read timed out. (read timeout=25)
+Web · GTABASE → 30 infos
 Web · GAMEKULT → 1 infos
 Web · IGN FRANCE → 8 infos
 Web · JEUXVIDEO.COM → 7 infos
@@ -23,60 +23,56 @@ Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: z352F5c0JtfPpja6w, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: cZdtgXNjttrRVxXv8, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 3f62jbb95v0Ocm56K, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 2Kol1g6ZgiCY7i3wB, status: FAILED)."
   }
 }
-X · @recherche → refus Apify HTTP 400 : {
-  "error": {
-    "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: tciggbxQKstBOaRsN, status: FAILED)."
-  }
-}
-137 infos fraîches et jamais traitées (sur 402 lues)
-   2/10 ✗ pas une news « Every GTA 6 Safe House, Ranked »
-   5/10 ✗ trop faible (mini 6) « From Iran to Iraq: Why countries are banning GTA 6 despite its record- »
-   3/10 ✗ pas une news « GTA 6 : NPC Hunt cartographie les 2 076 cosmétiques PNJ »
-   3/10 ✗ pas une news « The Focus Of GTA 6's Story Was Right In Front Of Us This Whole Time »
-   5/10 ✗ déjà publiée « L’Iran interdit la diffusion de GTA VI »
-   5/10 ✗ déjà publiée « Iran bans sale, distribution of GTA 6 over violent, sexual content »
-   8/10 ✓ « GTA 6 Online : du datamining révèle crossplay, missions coopératives e »
-   2/10 ✗ pas une news « GTA 6 : six planques de Leonida pour dépasser 200 000 dollars de butin »
-   2/10 ✗ pas une news « 5 Best GTA 6 Side Missions (And How To Find Them) »
-   8/10 ✗ déjà publiée « GTA 6 Online leak includes PS5 Xbox crossplay, gambling, and subscript »
-   3/10 ✗ pas une news « Is It Snowing in GTA 6? Snow Weather Effect Explained »
-   2/10 ✗ pas une news « GTA 6 Tool Is a Goldmine for Rare Cosmetic Hunters »
-   5/10 ✗ déjà publiée « L'Iran interdit GTA VI... »
-   7/10 ✓ « « Cette génération a eu du mal à se sentir next-gen » : pour Ken Levin »
-   5/10 ✗ déjà publiée « Iran bans 'Grand Theft Auto' over concerns about adult content »
-   5/10 ✗ déjà publiée « Nudité, violences, consommation de drogues et d'alcool : en Iran, les  »
-   6/10 ✗ déjà publiée « GTA 6 | Des cartes à collectionner officielle sont disponibles avec Pa »
-   8/10 ✗ déjà publiée « New GTA 6 Online Details Leaked »
-   7/10 ✓ « GTA 6 a "offert une étincelle à toute l'industrie" selon le créateur d »
-   7/10 ✗ déjà publiée « GTA 6 a "offert une étincelle à toute l'industrie" selon le créateur d »
-GAMING · 3 infos retenues, meilleure : « GTA 6 Online : du datamining révèle crossplay, missions coopératives et PvP » (8/10)
-  article · big-n.fr
-  article · 194 caractères lus
-  ⏭️ article illisible, info écartée : « GTA 6 Online : du datamining révèle crossplay, missions coop »
-  article · pro-gamer.fr
-  article · 6000 caractères lus
+130 infos fraîches et jamais traitées (sur 432 lues)
+   6/10 ✓ « GTA 6 Online Crossplay: 1 Datamine, 0 Confirmations »
+   6/10 ✓ « GTA 6 Online leak suggests Rockstar has big plans for multiplayer and  »
+   5/10 ✗ trop faible (mini 6) « Rockstar Games a placé des publicités mises à jour pour GTA 6 dans le  »
+   4/10 ✗ déjà publiée « Rockstar Games has placed updated GTA 6 ads in the New York City subwa »
+   5/10 ✗ trop faible (mini 6) « gta-6-new-york-game-awards-nominations »
+   7/10 ✗ déjà publiée « GTA 6 banned in Iran over violence, nudity and “unconventional relatio »
+   2/10 ✗ pas une news « Unofficial GTA VI PC layer Vodka 0.8 adds PS5 Pro profile and fixes »
+   7/10 ✓ « Justice land their first UK Top 5 album with the ‘GTA VI’ score »
+   7/10 ✓ « GTA 5 actor says GTA 6's story is 'much better' »
+   0/10 ✗ pas une news « GTA 6: All PTT Youngin$ Robbery Locations, Safes, and Loot »
+   6/10 ✓ « GTA 6 Tops PS5, Xbox Series US Sales: 2 Platforms, 0 Units »
+   8/10 ✓ « La dépendance à GTA 6 fait des ravages : le tournage de cette série re »
+   5/10 ✗ déjà publiée « La dépendance à GTA 6 fait des ravages : le tournage de cette série re »
+   8/10 ✗ déjà publiée « GTA 6 Multiplayer Mode Release Window Rumor Leaves Gamers Disappointed »
+   5/10 ✗ déjà publiée « GTA 6 : l'Iran interdit le jeu en raison de ses scènes de violence et  »
+   7/10 ✓ « GTA 6 Still Holds 55% of Playtime, Open World Data Shows »
+   7/10 ✓ « 12 missions en coopération pour le mode en ligne trouvées dans les fic »
+   6/10 ✓ « GTA 6 Online : crossplay, lingots d'or et failles du leak »
+   6/10 ✗ déjà publiée « GTA 6 Reportedly Accounts for 55 Percent of Total Playtime, per Consul »
+   0/10 ✗ pas une news « Optimize Your Samsung TV For GTA 6: Boost Your Gaming Visuals! »
+GAMING · 9 infos retenues, meilleure : « La dépendance à GTA 6 fait des ravages : le tournage de cette série retardé à ca » (8/10)
+  article · jeuxvideo.com
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « La dépendance à GTA 6 fait des ravages : le tournage de cett »
+  article · weraveyou.com
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « Justice land their first UK Top 5 album with the ‘GTA VI’ sc »
+  article · gamingbible.com
+  article · 2997 caractères lus
   photo · 1 image(s) : 1200x675
-  contexte · 1 complément(s) : IGN FRANCE
-  visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « Ken Levine GTA 6 interview » : rien qui montre vraiment le sujet
-  vidéo · recherche X « Ken Levine » : rien qui montre vraiment le sujet
+  visuels · commons_personne « Ned Luke » → 4 image(s)
+  vidéo · recherche X « Ned Luke GTA 6 comments Party-chat » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Ned Luke » : rien qui montre vraiment le sujet
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.12 · PAS PROPRE
-  carrousel prêt : « GTA 6 réveille l'industrie selon Ken Levine » (4 slides)
-  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (10.1 s)
-  reel · 11.8 s · 7 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhLgWSGnIFC/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhLgXzCuTD9/
+  couverture · photo1 · zoom 1.12 · propre
+  carrousel prêt : « Ned Luke juge l'histoire de GTA 6 meilleure » (5 slides)
+  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.4 s)
+  reel · 11.1 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhLxIeUDLlX/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhLxKFIKhmC/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 5 s
