@@ -1,1 +1,78 @@
-Pas de post : quota du jour atteint (6 posts)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (20 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 1 infos
+Web · IGN FRANCE → 8 infos
+Web · JEUXVIDEO.COM → 7 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: e0MjvPNhzKNwwrkVh, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: w7kQdudfwKzJ6yvk1, status: FAILED)."
+  }
+}
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: fc5ZntPcfwPn9rGh0, status: FAILED)."
+  }
+}
+133 infos fraîches et jamais traitées (sur 434 lues)
+   8/10 ✓ « GTA 6 Online va beaucoup changer par rapport à GTA 5 Online, pour le m »
+   5/10 ✗ trop faible (mini 6) « A player benchmarked the VODKA 0.9.0 build of the Grand Theft Auto VI  »
+   2/10 ✗ pas une news « GTA 6: How to Find the Jet Ski Dog and Dog Island »
+   7/10 ✓ « GTA 6’s Future DLC Could Include Key West, Camp Enos and Sundown Beach »
+   6/10 ✓ « GTA 6 Online: Crossplay and Gold Bars Claims Examined »
+   6/10 ✓ « GTA 6 Crossplay: Xbox Datamine Does Not Confirm PS5–Xbox Multiplayer »
+   4/10 ✗ trop faible (mini 6) « Tests de VODKA 0.8.1 et Victory Bogdy 3.0.0 sur GTA VI avec un Ryzen 7 »
+   4/10 ✗ déjà publiée « VODKA 0.8.1 and Victory Bogdy 3.0.0 in GTA VI with Ryzen 7 7800X3D VOD »
+   7/10 ✗ déjà publiée « GTA 6 n’aura pas résisté longtemps aux speedrunners »
+   7/10 ✓ « GTA 6 : son succès se fait sentir dans les statistiques du commerce br »
+   2/10 ✗ pas une news « GTA 6 : où trouver toutes les montres de luxe pour compléter votre col »
+   3/10 ✗ pas une news « Xbox One S Can Stream GTA VI: 50 Cloud Hours, $11.99 »
+   8/10 ✗ déjà publiée « GTA 6 Has "Given a Spark to the Whole Industry," Says BioShock and Jud »
+   2/10 ✗ pas une news « Steam's smash-hit demon waifu drinking game has torn me away from GTA  »
+   4/10 ✗ trop faible (mini 6) « La version non officielle de GTA 6 produit entre 8 et 12 FPS sur une c »
+   4/10 ✗ déjà publiée « The unofficial version of GTA 6 produces between 8 and 12 FPS on a GeF »
+   7/10 ✓ « GTA 6 Online could finally let PS5 and Xbox players team up, according »
+   4/10 ✗ pas une news « Gagnez le vinyle de JUSTICE, la bande originale de GTA VI, avec Europe »
+   3/10 ✗ pas une news « GTA 6 Vapid Ganado review: half muscle car, half pickup, all rust buck »
+   6/10 ✓ « Nike finds a win in ‘Grand Theft Auto’ merch, even as it reports reven »
+GAMING · 7 infos retenues, meilleure : « GTA 6 Online va beaucoup changer par rapport à GTA 5 Online, pour le meilleur et » (8/10)
+  article · phonandroid.com
+  article · 2765 caractères lus
+  photo · 1 image(s) : 1080x675
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 Online leak crossplay » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Online crossplay » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Des codes de GTA 6 Online révèlent des ajouts » (4 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.7 s)
+  reel · 11.4 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhNAX_foeim/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhNAbiHy0Rk/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s
