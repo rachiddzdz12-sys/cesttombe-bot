@@ -1,1 +1,77 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (20 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 2 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 1 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 7 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: tLyNxLsU9lXnb5o61, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: yQSqmbYgtkrmRObfy, status: FAILED)."
+  }
+}
+141 infos fraîches et jamais traitées (sur 421 lues)
+   7/10 ✓ « Report: GTA 6 Still Takes Up 55% of Players’ Gaming Time Weeks After L »
+   7/10 ✓ « A dataminer claims to have discovered several details about GTA VI Onl »
+   0/10 ✗ pas une news « El Niño storms, GTA 6, natural burial cemetery »
+   8/10 ✓ « GTA 6 Online leak suggests PlayStation and Xbox players could finally  »
+   6/10 ✓ « GTA 6 Has Officially Been Banned In Another Country »
+   6/10 ✓ « BioShock Creator Believes GTA 6 Has Exposed One Big Problem with Moder »
+   6/10 ✓ « King Gizzard & The Lizard Wizard on their surprise ‘GTA 6’ hit: “Not s »
+   5/10 ✗ trop faible (mini 6) « Des passionnés ont accéléré le portage VODKA de GTA 6 à 120 FPS grâce  »
+   5/10 ✗ déjà publiée « Enthusiasts have sped up the GTA 6 VODKA port to 120 FPS using DLSS 3x »
+   7/10 ✓ « Un moddeur transforme la console dans GTA 6 en PS2 pour faire tourner  »
+   6/10 ✓ « GTA 6 VR Mod on Quest 3 Uses Xbox Emulation, Recommends Disabling Fram »
+   0/10 ✗ pas une news « Where to Find GTA 6's Christmas House and Is There Snow in GTA 6? »
+   6/10 ✓ « « On dirait une hallucination générée par IA » GTA 6 Online serait vic »
+   5/10 ✗ trop faible (mini 6) « GTA 6 : ces cartes à collectionner officielles Panini se vendent à pri »
+   5/10 ✗ trop faible (mini 6) « L'IA peut-elle créer un jeu comme GTA 6 en quelques mois comme suggéré »
+   0/10 ✗ pas une news « You Can Scan GTA 6’s Christmas House as a WAiNK Curiosity All Year »
+   6/10 ✓ « ‘GTA VI’ Comes to VR in Unofficial Mod (and why you might want to wait »
+   8/10 ✗ déjà publiée « GTA 6 Online : jouer entre amis sur PS5 et Xbox ? Ce que révèlent vrai »
+   7/10 ✓ « Les courses de GTA 6 sont faussées par un système de triche »
+   8/10 ✗ déjà publiée « GTA 6 Online : un leak évoque crossplay, casino et abonnement »
+   5/10 ✗ trop faible (mini 9) « Epic Games adore l’IA générative, mais compte bien vous sanctionner si »
+   3/10 ✗ trop faible (mini 9) « Après avoir manqué de respect à la communauté féminine de Like a Drago »
+   6/10 ✗ trop faible (mini 9) « Xbox et Skydance s’associent pour travailler sur un film Halo et une s »
+   6/10 ✗ trop faible (mini 9) « Sensor Tower: The Gaming Market in 2026 | GameDev Reports is powered b »
+GAMING · 11 infos retenues, meilleure : « GTA 6 Online leak suggests PlayStation and Xbox players could finally play toget » (8/10)
+  article · gamingbible.com
+  article · 4669 caractères lus
+  photo · 1 image(s) : 1200x675
+  contexte · 2 complément(s) : GTA BOOM
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « Grand Theft Auto VI Xbox leak crossplay » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Xbox crossplay » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Du crossplay entre Xbox et PlayStation repéré pour GTA 6 Online » (4 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.0 s)
+  reel · 10.7 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhNRlDGkU4v/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhNRmlgB3tQ/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 3 s
