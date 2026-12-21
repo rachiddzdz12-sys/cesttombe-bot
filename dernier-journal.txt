@@ -2,11 +2,11 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @cesttombe.actu (20 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Instagram · posts publiés par l'API sur 24 h : 16 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → 102 infos
+Web · GOOGLE ACTU → HTTP 503
+Web · GOOGLE NEWS → HTTP 503
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -15,73 +15,60 @@ Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 1 infos
-Web · IGN FRANCE → 6 infos
-Web · JEUXVIDEO.COM → 5 infos
+Web · IGN FRANCE → 7 infos
+Web · JEUXVIDEO.COM → 6 infos
 Web · INSIDER GAMING → 1 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: OyotbGfsZBmp9bqA6, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: YEi5HfPnd9U2CJ0bs, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: Nrt0ASFtNvxrBrJtP, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: g8Wt8nJRLf4DNh9k1, status: FAILED)."
   }
 }
-X · @recherche → refus Apify HTTP 400 : {
-  "error": {
-    "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: yGnoddTQupeTv4bTS, status: FAILED)."
-  }
-}
-175 infos fraîches et jamais traitées (sur 431 lues)
-   6/10 ✓ « Près de 90 % des joueurs n’ont pas fini GTA 6, un mois après sa sortie »
-   2/10 ✗ pas une news « GTA 6: Where to Find Those Gray Sweatpants for Jason »
-   9/10 ✓ « On le savait énorme, mais voir GTA 6 écraser 50 ans d'histoire du jeu  »
-   3/10 ✗ pas une news « GTA 6 lets Jason steal gym equipment, but you can’t actually keep it a »
-   5/10 ✗ déjà publiée « GTA 6 is the first "truly next-gen" game for PS5 and Xbox Series X, sa »
-   7/10 ✓ « GTA VI en réalité virtuelle : un mod amateur fait entrer Vice City dan »
-   6/10 ✗ déjà publiée « Iran Bans GTA VI Sales And Distribution Over Violence And Nudity: who  »
-   3/10 ✗ pas une news « A Reminder to Enable Offline Play on Your PS5 Before Taking GTA 6 on a »
-   5/10 ✗ trop faible (mini 6) « GTA 6 Has No Disc and an Offline Player Just Paid for It »
-   7/10 ✗ déjà publiée « GTA 6 Online could add premium currency and cross-platform play »
-   4/10 ✗ trop faible (mini 6) « South Floridians applaud 'Grand Theft Auto VI's depiction of Miami »
-   6/10 ✗ déjà publiée « GTA 6 : 90% des joueurs n'ont toujours pas fini le jeu, les arrêts mal »
-   3/10 ✗ pas une news « I Wanted To Complain About GTA 6 But Then I Stole A 747, Did A Loop-De »
-   2/10 ✗ pas une news « 5 Best GTA 6 Getaway Vehicles, Ranked »
-   1/10 ✗ pas une news « GTA 6 Blood, Sweat and Gear walkthrough »
-   6/10 ✓ « Rockstar Games Insider Comments on New GTA 6 Online Leak »
-   1/10 ✗ pas une news « GTA 6 Photo/Shoot walkthrough »
-   1/10 ✗ pas une news « GTA 6 Party Hard walkthrough »
-   7/10 ✗ déjà publiée « La carte de GTA 6 pourrait s’agrandir avec trois nouvelles zones dans  »
-   1/10 ✗ pas une news « GTA 6 Heavy Lifting walkthrough »
-   1/10 ✗ pas une news « How Small Gaming Channels Win YouTube Views at a Launch »
-   2/10 ✗ pas une news « How to Get the Vapid Anarchist Dominator »
-   3/10 ✗ trop faible (mini 9) « Esoteric Ebb : Ce mélange entre Disco Elysium et Donjons & Dragons aur »
-   5/10 ✗ trop faible (mini 9) « Capcom ne veut pas vous faire attendre 20 ans avant le prochain jeu On »
-   4/10 ✗ trop faible (mini 9) « Ken Levine n’est pas impliqué dans le remake de BioShock, mais 2K est  »
-GAMING · 4 infos retenues, meilleure : « On le savait énorme, mais voir GTA 6 écraser 50 ans d'histoire du jeu vidéo en 1 » (9/10)
-  article · jeuxvideo.com
-  article · 0 caractères lus
-  ⏭️ article illisible, info écartée : « On le savait énorme, mais voir GTA 6 écraser 50 ans d'histoi »
-  article · rom-game.fr
-  article · 4222 caractères lus
+32 infos fraîches et jamais traitées (sur 231 lues)
+   6/10 ✗ déjà publiée « Why GTA 6 Felt Like a Generational Leap to BioShock Creator Ken Levine »
+   2/10 ✗ pas une news « How to Get the Mercenary LMG 6 and Cargo H&L.38 Revolver in GTA 6 »
+   2/10 ✗ pas une news « How to Drain the Dawson Dam Reservoir for the Patriarch DRX in GTA 6 »
+   2/10 ✗ pas une news « Where to Find the Free Twin’s Laird 350 Sniper Rifle in GTA 6 »
+   2/10 ✗ pas une news « Where to Find the Stoner K17 MCD and the Big Day Motel Safe Code in GT »
+   2/10 ✗ pas une news « How to Get Raul's 1922 Pistol and Sunglasses After VCIA Takedown in GT »
+   2/10 ✗ pas une news « GTA 6 Gun Nut Sniper Location at the Surfside Dr Beach House »
+   2/10 ✗ pas une news « Where to Find EJ’s K17 Pistol in GTA 6’s Manifest Canyon »
+   2/10 ✗ pas une news « GTA 6 Black Eagle Kalinga.50 Pistol Location and Warehouse Door and Sa »
+   6/10 ✓ « GTA 6 Soundtrack Sells 94,281 Vinyl Copies in the US From Nov 20 to De »
+   7/10 ✗ déjà publiée « La plupart des joueurs de GTA 6 prennent leur temps, seuls 11% des fan »
+   5/10 ✗ trop faible (mini 6) « GTA 6 Player Says Jason Respawned With a Crooked Jaw After a Bike Cras »
+   8/10 ✓ « On le savait énorme, mais voir GTA 6 écraser 50 ans d'histoire du jeu  »
+   6/10 ✗ déjà publiée « GTA 6 is the first "truly next-gen" game for PS5 and Xbox Series X, sa »
+   5/10 ✗ trop faible (mini 6) « GTA 6 players plead with Rockstar: please make the cops do their job »
+   7/10 ✓ « GTA 6 Actor Addresses Potential ‘Ernesto and Raymond’ DLC »
+   2/10 ✗ pas une news « Avarus Monarque GTA 6 : Où trouver cette moto unique ? »
+   6/10 ✓ « Plongez avec nous dans les coulisses de la communauté speedrun de GTA  »
+   7/10 ✓ « New GTA Online Battle Royale Mode Made In FiveM »
+   7/10 ✓ « GTA 6 Online leak debunked as insider reveals Rockstar has “hidden” ev »
+GAMING · 6 infos retenues, meilleure : « On le savait énorme, mais voir GTA 6 écraser 50 ans d'histoire du jeu vidéo en 1 » (8/10)
+  article · 5109 caractères lus
   photo · 1 image(s) : 1200x675
-  contexte · 3 complément(s) : ROCKSTAR INTEL, ROM GAME, WORLDOFGEEK
-  visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « GTA 6 VR mod Quest 3 gameplay » : rien qui montre vraiment le sujet
-  vidéo · recherche X « VR mod » : rien qui montre vraiment le sujet
+  rédaction impossible pour « On le savait énorme, mais voir GTA 6 écraser 50 ans d'histoi » : réponse incomplète (titre ou slides manquants)
+  photo · 4 image(s) : 1380x680, 1380x720, 690x388, 1380x580
+  contexte · 1 complément(s) : GTABASE
+  visuels · steam « Grand Theft Auto V » → 4 image(s)
+  vidéo · recherche X « FiveM WARBREACH gameplay » : rien qui montre vraiment le sujet
+  vidéo · recherche X « FiveM WARBREACH » : rien qui montre vraiment le sujet
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.0 · PAS PROPRE
-  carrousel prêt : « GTA 6 en réalité virtuelle avec le Meta Quest 3 » (5 slides)
-  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (10.2 s)
-  reel · 11.9 s · 7 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhOFNQFFq2b/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhOFPXdBa2e/
+  couverture · photo1 · zoom 1.12 · propre
+  carrousel prêt : « Nouveau mode Battle Royale sur FiveM par KoZeuh » (4 slides)
+  voix · contrôle OK (93%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.7 s)
+  reel · 11.4 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhOWVDgmGpm/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhOWXNehgO8/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : réponse en 2 s · gemini-3.5-flash-lite : réponse en 3 s
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : réponse en 2 s
