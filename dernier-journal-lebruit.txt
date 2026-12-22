@@ -1,1 +1,55 @@
-Pas de post : dernier post il y a 143 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (15 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: WbJWqSey3cAwANenb, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: iQuEuHYxkDiqpSoLO, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: NhPPCkiSGNbmAdKjM, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 75wM3sux6pfSevdYh, status: FAILED)."
+  }
+}
+7 infos fraîches et jamais traitées (sur 36 lues)
+   4/10 ✗ trop faible (mini 6) « La connexion ZED x KLN est trop fluide 🔁 »
+   0/10 ✗ pas une news « 🗡️ Hyrule débarque enfin au cinéma avec The Legend of Zelda.  »
+   1/10 ✗ pas une news « Gagne un TATOUAGE avec le motif de ton choix par UNCHATATOO ✍️ »
+   0/10 ✗ pas une news « Lamine Yamal continue de cocher les cases du statut de superstar. Le j »
+   0/10 ✗ pas une news « 89 % des joueurs prennent leur temps pour finir GTA VI »
+   7/10 ✓ « PNL continue de se faire remarquer, même loin de la musique 👀 »
+   6/10 ✓ « ISS - Freestyle Booska P2F ⚡️ »
+RAP FR · 2 infos retenues, meilleure : « PNL continue de se faire remarquer, même loin de la musique 👀 » (7/10)
+  photo · 1 image(s) : 1080x1375
+  visuels · deezer « PNL » → 5 image(s)
+  vidéo · recherche X « PNL fan photo Ademo NOS » : rien qui montre vraiment le sujet
+  vidéo · recherche X « PNL fan » : rien qui montre vraiment le sujet
+  vidéo · @pnlmusic : pas de vidéo récente liée à l'info
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « Ademo et N.O.S de PNL aperçus avec des fans » (4 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.8 s)
+  reel LE BRUIT · 10.0 s · 5 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhQmyb3muaY/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhQm1AFi8wb/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : réponse en 11 s · texte sans accents ou sans apostrophes : réécriture demandée · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : surchargé (HTTP 503) · gemini-3-flash-preview : ReadTimeout après 60 s · gemini-3-flash-preview : surchargé (HTTP 503) · gemini-3.5-flash : surchargé (HTTP 503) · gemini-3.5-flash : réponse en 55 s
