@@ -1,1 +1,56 @@
-Pas de post : hors horaires (09:01 à Paris)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (15 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: tsDKK3ipw5szUKyEF, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: gd8zJOyAfNteUJsO5, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: udIbTRuLlUSsS4Fc1, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: DgZ6unlFHuhhbhlmh, status: FAILED)."
+  }
+}
+8 infos fraîches et jamais traitées (sur 36 lues)
+   4/10 ✗ trop faible (mini 6) « Chily c’est une galère sur scène 🤣 »
+   0/10 ✗ pas une news « 🪄 Daniel Radcliffe a tourné la page Harry Potter.  »
+   8/10 ✓ « Aya Nakamura et RK ont l’air de vivre leur meilleure vie en couple 💞 »
+   2/10 ✗ pas une news « Lacrim, Rim'K, Keblack et Didi B... Toute l'actu du jour est dans le F »
+   6/10 ✓ « Est-ce que le Stade de France est devenu une chicha ? L’IA a-t-elle sa »
+   5/10 ✗ trop faible (mini 6) « lafouine78 est de retour à la maison, chez lui à Trappes avec impulsta »
+   7/10 ✓ « Lil Wayne va avoir droit à son propre biopic »
+   8/10 ✓ « Tiakola arrête son concert à Abidjan 🥶 »
+RAP FR · 4 infos retenues, meilleure : « Aya Nakamura et RK ont l’air de vivre leur meilleure vie en couple 💞 » (8/10)
+  photo · 1 image(s) : 720x1280
+  visuels · deezer « Aya Nakamura » → 3 image(s)
+  visuels · deezer « RK » → 0 image(s)
+  vidéo · téléchargée (11 s, 2 Mo)
+  vidéo · 11 images analysées, texte incrusté sur 6
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « Aya Nakamura et RK s’affichent officiellement en couple » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.5 s)
+  reel LE BRUIT · 11.2 s · 5 plans · vidéo de la source en fond (cadre, 10.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhPzIOTlmHc/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhPzJ0QBmGH/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : réponse en 3 s · texte sans accents ou sans apostrophes : réécriture demandée · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3-flash-preview : réponse en 10 s
