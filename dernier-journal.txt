@@ -1,1 +1,80 @@
-Pas de post : dernier post il y a 89 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (20 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 15 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 0 infos
+Web · IGN FRANCE → 3 infos
+Web · JEUXVIDEO.COM → 5 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: DSZ5GrhzCOVrf9k7b, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: gAwXYb1nyGfJ49TSx, status: FAILED)."
+  }
+}
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 8cOKqVmCXH3XZLUwb, status: FAILED)."
+  }
+}
+159 infos fraîches et jamais traitées (sur 424 lues)
+   6/10 ✓ « En Floride, un fan de GTA VI tente de voler un pick-up et finit tasé p »
+   5/10 ✗ trop faible (mini 6) « Cincinnati native discusses voice acting role in GTA VI »
+   0/10 ✗ pas une news « Top 10 des meilleurs jeux en monde ouvert à faire après avoir fini GTA »
+   7/10 ✓ « James May Played GTA 6 For The First Time. It's Hilarious »
+   0/10 ✗ pas une news « ‘Grand Theft Auto VI’ meets agency life in this playable holiday card »
+   0/10 ✗ pas une news « Now We’ve All Fallen in Love With Weird NPCs in GTA 6, It’s the Perfec »
+   6/10 ✓ « GTA VI’s Best Ending Is Better Than Its Worst Chapter »
+   8/10 ✗ déjà publiée « GTA 6 : 1 mois après sa sortie record, seuls 11 % des joueurs ont fini »
+   7/10 ✓ « Grand Theft Auto VI affichait 60 images par seconde sur GeForce RTX 50 »
+   0/10 ✗ pas une news « How to find the GTA 6 Satan encounter »
+   0/10 ✗ pas une news « How to trigger the GTA 6 Satan encounter and go to Hell »
+   0/10 ✗ pas une news « Where to find the Peewees Billboards in GTA 6 to get a unique outfit a »
+   0/10 ✗ pas une news « Where to find the Peewees Billboards in GTA 6 to get a unique outfit a »
+   0/10 ✗ pas une news « 9 Open World Games To Play After Finishing GTA 6 »
+   6/10 ✓ « GTA 6's final safehouse is "poetic beauty," Rockstar lead says, becaus »
+   4/10 ✗ déjà publiée « GTA 6 players among those affected by Xbox network outage »
+   5/10 ✗ trop faible (mini 6) « Why GTA 6 lacks postgame? Full explanation »
+   8/10 ✓ « MORPH Streams GTA 6 From an Xbox Series X to a Pregnancy Test at Over  »
+   8/10 ✗ déjà publiée « MORPH Streams GTA 6 From an Xbox Series X to a Pregnancy Test at Over  »
+   6/10 ✓ « GTA 6 : le jeu sera-t-il disponible sur Nintendo Switch ou Switch 2 ? »
+   0/10 ✗ pas une news « Randy's Wish List - All Randy's Car Locations »
+GAMING · 7 infos retenues, meilleure : « MORPH Streams GTA 6 From an Xbox Series X to a Pregnancy Test at Over 12 FPS » (8/10)
+  article · gtaboom.com
+  article · 2905 caractères lus
+  photo · 1 image(s) : 1920x1079
+  contexte · 3 complément(s) : GTA BOOM, RÉALITÉ-VIRTUELLE.COM
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « MORPH GTA 6 pregnancy test » : rien qui montre vraiment le sujet
+  vidéo · recherche X « MORPH pregnancy » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.8 · PAS PROPRE
+  carrousel prêt : « GTA 6 fait tourner le jeu sur test de grossesse » (4 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.9 s)
+  reel · 11.5 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhQtUQID3km/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhQtWZlxP7s/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 7 s · gemini-flash-lite-latest : réponse en 4 s
