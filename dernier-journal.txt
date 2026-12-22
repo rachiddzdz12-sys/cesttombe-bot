@@ -1,1 +1,79 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (20 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 15 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 1 infos
+Web · IGN FRANCE → 4 infos
+Web · JEUXVIDEO.COM → 4 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: EyouL8h1gY4ydii6D, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: KjmwmO6ZTOaRMS1kt, status: FAILED)."
+  }
+}
+159 infos fraîches et jamais traitées (sur 429 lues)
+   6/10 ✓ « The GTA 6 Mapping Project Is Over, but for the People Behind It, the W »
+   0/10 ✗ pas une news « Guide GTA 6 : 12 rencontres aléatoires clés à Leonida »
+   6/10 ✓ « GTA 6 Online : ne vous emballez pas, cette énorme fuite sur le multijo »
+   7/10 ✓ « GTA 6 : une bande-son à plusieurs millions de dollars »
+   8/10 ✓ « The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, G »
+   0/10 ✗ pas une news « How to get the Scarface easter egg in GTA 6 »
+   8/10 ✗ déjà publiée « L'Iran interdit la vente de GTA VI sur tout son territoire »
+   0/10 ✗ pas une news « 12 GTA 6 Encounters Worth Dropping Everything For »
+   0/10 ✗ pas une news « After the Chaos of GTA 6, ANANTA Looks Ridiculously Refreshing »
+   7/10 ✓ « GTA 6 runs at up to 45 FPS on Steam Deck – with compromises, but nativ »
+   0/10 ✗ pas une news « Every AMD CPU Ranked for GTA 6: Best Ryzen Processors »
+   0/10 ✗ pas une news « GTA 6 sur PS5 : faites ce test avant de jouer sans Internet pendant le »
+   0/10 ✗ pas une news « What is the GTA 6 Apple Farm garage code to get the Declasse Applesauc »
+   0/10 ✗ pas une news « What is the GTA 6 Apple Farm garage code to get the Declasse Applesauc »
+   7/10 ✗ déjà publiée « Where are you in GTA 6? Only a fraction of players have managed to fin »
+   0/10 ✗ pas une news « 100 Hours in GTA 6 Made Me See Crimson Desert Differently »
+   6/10 ✗ déjà publiée « GTA 6 Online Leak: What We Know About the Crossplay and Gold Bars Clai »
+   7/10 ✗ déjà publiée « Un mois après la sortie, peu de gens ont terminé GTA 6 »
+   5/10 ✗ trop faible (mini 6) « Brad Fleischer explains how he plays Dunk in Grand Theft Auto VI »
+   7/10 ✗ déjà publiée « GTA 6 : près de 90 % des joueurs n’ont toujours pas terminé le jeu »
+   6/10 ✗ trop faible (mini 9) « Metacritic publie son top 10 des jeux de 2026 les moins bien notés sur »
+   0/10 ✗ pas une news « Pragmata : Capcom vous offre un nouveau DLC complètement loufoque pour »
+   6/10 ✗ trop faible (mini 9) « Le jeu mobile Destiny Rising ferme déjà ses portes tandis que Bungie p »
+   7/10 ✗ trop faible (mini 9) « Sur les réseaux sociaux, le compte PlayStation fait une jolie bourde s »
+GAMING · 5 infos retenues, meilleure : « The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influ » (8/10)
+  article · videogameschronicle.com
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s »
+  article · begeek.fr
+  article · 3219 caractères lus
+  photo · 1 image(s) : 1344x756
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 trailer music radio » : rien qui montre vraiment le sujet
+  vidéo · recherche X « music radio » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « GTA 6 : 16 millions de dollars pour la bande-son » (5 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.9 s)
+  reel · 11.6 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhP7W24GcG7/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhP7bs2BoLG/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : réponse en 2 s · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3-flash-preview : réponse en 35 s
