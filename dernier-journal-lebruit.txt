@@ -1,1 +1,50 @@
-Pas de post : dernier post il y a 209 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (15 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: p63KVzWsOvPeTvnN9, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: OWdjfyOyL6FZLTIRT, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: fWXiLUremjON8YeWM, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: yZbKCauaAo8ENxLrf, status: FAILED)."
+  }
+}
+3 infos fraîches et jamais traitées (sur 36 lues)
+   2/10 ✗ pas une news « Ses émotions ont prit le dessus 😭 »
+   0/10 ✗ pas une news « “Il y a tellement de similitudes entre le parcours de Stallone et celu »
+   6/10 ✓ « ISS - Freestyle Booska P2F ⚡️ »
+RAP FR · 1 infos retenues, meilleure : « ISS - Freestyle Booska P2F ⚡️ » (6/10)
+  photo · 1 image(s) : 1080x1920
+  visuels · deezer « ISS » → 5 image(s)
+  vidéo · recherche X « ISS freestyle Booska P2F » : rien qui montre vraiment le sujet
+  vidéo · recherche X « ISS freestyle » : rien qui montre vraiment le sujet
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « ISS lâche son freestyle Booska P2F sur YouTube » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (7.1 s)
+  reel LE BRUIT · 8.3 s · 4 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhRB66fGhbI/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhRB9AyNxFI/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : réponse en 43 s
