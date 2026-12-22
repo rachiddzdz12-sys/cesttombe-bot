@@ -2,11 +2,11 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @cesttombe.actu (20 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 16 / 100
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → HTTP 503
-Web · GOOGLE NEWS → HTTP 503
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -15,60 +15,63 @@ Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 1 infos
-Web · IGN FRANCE → 7 infos
-Web · JEUXVIDEO.COM → 6 infos
-Web · INSIDER GAMING → 1 infos
+Web · IGN FRANCE → 6 infos
+Web · JEUXVIDEO.COM → 4 infos
+Web · INSIDER GAMING → 2 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: YEi5HfPnd9U2CJ0bs, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 71MfffEaPsekCsEBp, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: g8Wt8nJRLf4DNh9k1, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 77bEe2xNgA2ycBdS7, status: FAILED)."
   }
 }
-32 infos fraîches et jamais traitées (sur 231 lues)
-   6/10 ✗ déjà publiée « Why GTA 6 Felt Like a Generational Leap to BioShock Creator Ken Levine »
-   2/10 ✗ pas une news « How to Get the Mercenary LMG 6 and Cargo H&L.38 Revolver in GTA 6 »
-   2/10 ✗ pas une news « How to Drain the Dawson Dam Reservoir for the Patriarch DRX in GTA 6 »
-   2/10 ✗ pas une news « Where to Find the Free Twin’s Laird 350 Sniper Rifle in GTA 6 »
-   2/10 ✗ pas une news « Where to Find the Stoner K17 MCD and the Big Day Motel Safe Code in GT »
-   2/10 ✗ pas une news « How to Get Raul's 1922 Pistol and Sunglasses After VCIA Takedown in GT »
-   2/10 ✗ pas une news « GTA 6 Gun Nut Sniper Location at the Surfside Dr Beach House »
-   2/10 ✗ pas une news « Where to Find EJ’s K17 Pistol in GTA 6’s Manifest Canyon »
-   2/10 ✗ pas une news « GTA 6 Black Eagle Kalinga.50 Pistol Location and Warehouse Door and Sa »
-   6/10 ✓ « GTA 6 Soundtrack Sells 94,281 Vinyl Copies in the US From Nov 20 to De »
-   7/10 ✗ déjà publiée « La plupart des joueurs de GTA 6 prennent leur temps, seuls 11% des fan »
-   5/10 ✗ trop faible (mini 6) « GTA 6 Player Says Jason Respawned With a Crooked Jaw After a Bike Cras »
-   8/10 ✓ « On le savait énorme, mais voir GTA 6 écraser 50 ans d'histoire du jeu  »
-   6/10 ✗ déjà publiée « GTA 6 is the first "truly next-gen" game for PS5 and Xbox Series X, sa »
-   5/10 ✗ trop faible (mini 6) « GTA 6 players plead with Rockstar: please make the cops do their job »
-   7/10 ✓ « GTA 6 Actor Addresses Potential ‘Ernesto and Raymond’ DLC »
-   2/10 ✗ pas une news « Avarus Monarque GTA 6 : Où trouver cette moto unique ? »
-   6/10 ✓ « Plongez avec nous dans les coulisses de la communauté speedrun de GTA  »
-   7/10 ✓ « New GTA Online Battle Royale Mode Made In FiveM »
-   7/10 ✓ « GTA 6 Online leak debunked as insider reveals Rockstar has “hidden” ev »
-GAMING · 6 infos retenues, meilleure : « On le savait énorme, mais voir GTA 6 écraser 50 ans d'histoire du jeu vidéo en 1 » (8/10)
-  article · 5109 caractères lus
-  photo · 1 image(s) : 1200x675
-  rédaction impossible pour « On le savait énorme, mais voir GTA 6 écraser 50 ans d'histoi » : réponse incomplète (titre ou slides manquants)
-  photo · 4 image(s) : 1380x680, 1380x720, 690x388, 1380x580
-  contexte · 1 complément(s) : GTABASE
-  visuels · steam « Grand Theft Auto V » → 4 image(s)
-  vidéo · recherche X « FiveM WARBREACH gameplay » : rien qui montre vraiment le sujet
-  vidéo · recherche X « FiveM WARBREACH » : rien qui montre vraiment le sujet
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: NvrEL4DOnZml1xt9N, status: FAILED)."
+  }
+}
+161 infos fraîches et jamais traitées (sur 431 lues)
+   0/10 ✗ pas une news « GTA 6 Vice City Walkthrough: Lucia and Jason Arrive »
+   0/10 ✗ pas une news « 'GTA 6' Exploit Lets Players Max Out Jason and Lucia's Relationship in »
+   6/10 ✓ « « Il s’agit de bien choisir nos combats » Les créateurs de The Witcher »
+   7/10 ✓ « GTA 6 Online Files Hint at 12 Co-Op Missions and 160 PvP Modes »
+   0/10 ✗ pas une news « GTA 6 Mission: Welcome to Vice City »
+   8/10 ✓ « GTA 6 : quelles nouveautés pourraient arriver en 2027 ? »
+   0/10 ✗ pas une news « Guide GTA 6 : soluce mission Moses et voiture gratuite »
+   0/10 ✗ pas une news « GTA 6 Mission: Afternoon Delight »
+   0/10 ✗ pas une news « GTA 6 : où trouver le crabe géant et quel est le code de Pelican Valle »
+   7/10 ✓ « Actualité gaming du 22 décembre 2026 : GTA VI continue de fasciner, Ni »
+   0/10 ✗ pas une news « GTA 6 Mission: Slam Dunk »
+   0/10 ✗ pas une news « GTA 6 Mission: Moses »
+   8/10 ✓ « GTA 6 rafle 9 trophées Platinum aux PlayStation Blog Game of the Year  »
+   7/10 ✓ « 'GTA 6' has snow, but there's a catch »
+   7/10 ✓ « REPORTAGE. La chasse à la "perle rare" pour Noël : entre la sortie de  »
+   7/10 ✓ « Ed Trucco Forgot He Voiced Ernesto in GTA VI »
+   6/10 ✓ « GTA 6 PC : le portage non officiel reçoit une grosse mise à jour avec  »
+   6/10 ✗ déjà publiée « Iran Bans GTA 6 Sales: $3.8B Launch, 0 Rockstar Reply »
+   4/10 ✗ trop faible (mini 6) « Take-Two Taking Five After GTA VI (TTWO) »
+   5/10 ✗ déjà publiée « Day 0 Update #609 – Epic Couldn’t Make GTA VI »
+GAMING · 9 infos retenues, meilleure : « GTA 6 : quelles nouveautés pourraient arriver en 2027 ? » (8/10)
+  article · begeek.fr
+  article · 3627 caractères lus
+  photo · 1 image(s) : 1344x756
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche « Grand Theft Auto VI trailer gameplay » trop vague : pas de vidéo
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.12 · propre
-  carrousel prêt : « Nouveau mode Battle Royale sur FiveM par KoZeuh » (4 slides)
-  voix · contrôle OK (93%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (9.7 s)
-  reel · 11.4 s · 7 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhOWVDgmGpm/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhOWXNehgO8/
+  couverture · photo1 · zoom 1.25 · propre
+  carrousel prêt : « GTA 6 : quelles nouveautés en 2027 ? » (5 slides)
+  voix · contrôle OK (100%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.5 s)
+  reel · 11.1 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhPlJyMGtL9/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhPlLs5u7Me/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 4 s
