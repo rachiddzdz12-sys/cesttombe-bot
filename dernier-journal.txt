@@ -17,63 +17,62 @@ Web · GTABASE → 30 infos
 Web · GAMEKULT → 1 infos
 Web · IGN FRANCE → 4 infos
 Web · JEUXVIDEO.COM → 4 infos
-Web · INSIDER GAMING → 2 infos
+Web · INSIDER GAMING → 0 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: EyouL8h1gY4ydii6D, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: X0p7u45RESJ9Dj0GX, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: KjmwmO6ZTOaRMS1kt, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: dJhUvK3iv3khjzbbY, status: FAILED)."
   }
 }
-159 infos fraîches et jamais traitées (sur 429 lues)
-   6/10 ✓ « The GTA 6 Mapping Project Is Over, but for the People Behind It, the W »
-   0/10 ✗ pas une news « Guide GTA 6 : 12 rencontres aléatoires clés à Leonida »
-   6/10 ✓ « GTA 6 Online : ne vous emballez pas, cette énorme fuite sur le multijo »
-   7/10 ✓ « GTA 6 : une bande-son à plusieurs millions de dollars »
-   8/10 ✓ « The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, G »
-   0/10 ✗ pas une news « How to get the Scarface easter egg in GTA 6 »
-   8/10 ✗ déjà publiée « L'Iran interdit la vente de GTA VI sur tout son territoire »
-   0/10 ✗ pas une news « 12 GTA 6 Encounters Worth Dropping Everything For »
-   0/10 ✗ pas une news « After the Chaos of GTA 6, ANANTA Looks Ridiculously Refreshing »
-   7/10 ✓ « GTA 6 runs at up to 45 FPS on Steam Deck – with compromises, but nativ »
-   0/10 ✗ pas une news « Every AMD CPU Ranked for GTA 6: Best Ryzen Processors »
-   0/10 ✗ pas une news « GTA 6 sur PS5 : faites ce test avant de jouer sans Internet pendant le »
-   0/10 ✗ pas une news « What is the GTA 6 Apple Farm garage code to get the Declasse Applesauc »
-   0/10 ✗ pas une news « What is the GTA 6 Apple Farm garage code to get the Declasse Applesauc »
-   7/10 ✗ déjà publiée « Where are you in GTA 6? Only a fraction of players have managed to fin »
-   0/10 ✗ pas une news « 100 Hours in GTA 6 Made Me See Crimson Desert Differently »
-   6/10 ✗ déjà publiée « GTA 6 Online Leak: What We Know About the Crossplay and Gold Bars Clai »
-   7/10 ✗ déjà publiée « Un mois après la sortie, peu de gens ont terminé GTA 6 »
-   5/10 ✗ trop faible (mini 6) « Brad Fleischer explains how he plays Dunk in Grand Theft Auto VI »
-   7/10 ✗ déjà publiée « GTA 6 : près de 90 % des joueurs n’ont toujours pas terminé le jeu »
-   6/10 ✗ trop faible (mini 9) « Metacritic publie son top 10 des jeux de 2026 les moins bien notés sur »
-   0/10 ✗ pas une news « Pragmata : Capcom vous offre un nouveau DLC complètement loufoque pour »
-   6/10 ✗ trop faible (mini 9) « Le jeu mobile Destiny Rising ferme déjà ses portes tandis que Bungie p »
-   7/10 ✗ trop faible (mini 9) « Sur les réseaux sociaux, le compte PlayStation fait une jolie bourde s »
-GAMING · 5 infos retenues, meilleure : « The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s ending, GTA 4 influ » (8/10)
-  article · videogameschronicle.com
-  article · 0 caractères lus
-  ⏭️ article illisible, info écartée : « The GTA 6 Spoiler Interview Pt. 2: Rockstar explains GTA 6’s »
-  article · begeek.fr
-  article · 3219 caractères lus
-  photo · 1 image(s) : 1344x756
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 98oyQh4INSCWr6YnC, status: FAILED)."
+  }
+}
+151 infos fraîches et jamais traitées (sur 427 lues)
+   6/10 ✓ « 'GTA VI' Star Manni L. Perez 'Overwhelmingly Grateful' for How Much He »
+   0/10 ✗ pas une news « How to Get Gloves in GTA 6 With Billy Mission Glitch »
+   7/10 ✓ « GTA 6 : le profil criminel est une mécanique centrale du jeu »
+   0/10 ✗ pas une news « Une astuce GTA 6 permet de maximiser la relation entre Jason et Lucia  »
+   4/10 ✗ trop faible (mini 6) « "GTA 6 nails" : la manucure inspirée du jeu vidéo qui affole les reche »
+   8/10 ✓ « GTA 6 Unplayable For Millions Following Major Outage »
+   8/10 ✓ « Omg, people have found hidden GTA 6 content that could point to a huge »
+   8/10 ✓ « GTA VI, Minecraft... Impossible de jouer à la Xbox ? Une panne mondial »
+   0/10 ✗ pas une news « 13,000 hours in GTA 5: GTA expert explains what it does better than GT »
+   7/10 ✓ « GTA 6 Actress Who Plays Mandy Didn’t Even Know She Was Working on the  »
+   0/10 ✗ pas une news « What we actually know about GTA 6 Online, because the game is getting  »
+   8/10 ✗ déjà publiée « Panne Xbox : Roblox, Rainbow Six et plus inaccessibles, GTA 6 égalemen »
+   8/10 ✓ « 60% of US PS5 owners played GTA 6 on launch day, along with over half  »
+   6/10 ✗ déjà publiée « ‘GTA 6’s Lucia actor reflects on her breakout year: “Exhausted, burnt  »
+   8/10 ✗ déjà publiée « Is GTA 6 Down Right Now? Xbox Outage Leaves Players Unable to Play »
+   0/10 ✗ pas une news « GTA 6's secret Vice City throwback is hidden behind a shipping contain »
+   7/10 ✓ « The Miami Heat broke NBA records by turning into GTA VI's Vice City Na »
+   7/10 ✓ « GTA 6 : un énorme DLC de 5 chapitres dès 2027 ? Ne vous faites pas avo »
+   6/10 ✓ « GTA 6 redeems the PS5's most neglected piece of hardware three years l »
+   7/10 ✗ déjà publiée « GTA 6 : 1 mois après sa sortie record, seuls 11 % des joueurs ont fini »
+GAMING · 10 infos retenues, meilleure : « GTA 6 Unplayable For Millions Following Major Outage » (8/10)
+  article · screenrant.com
+  article · 2873 caractères lus
+  photo · 1 image(s) : 1600x900
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « GTA 6 trailer music radio » : rien qui montre vraiment le sujet
-  vidéo · recherche X « music radio » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Xbox network outage GTA 6 » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Xbox network » : rien qui montre vraiment le sujet
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.0 · propre
-  carrousel prêt : « GTA 6 : 16 millions de dollars pour la bande-son » (5 slides)
-  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (9.9 s)
-  reel · 11.6 s · 7 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhP7W24GcG7/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhP7bs2BoLG/
+  couverture · photo1 · zoom 1.12 · propre
+  carrousel prêt : « Panne Xbox et GTA 6 injouable » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.8 s)
+  reel · 10.4 s · 6 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhQLAT7nhCT/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhQLCm8SkWn/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : réponse en 2 s · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3-flash-preview : réponse en 35 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s
