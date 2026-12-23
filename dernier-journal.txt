@@ -1,1 +1,79 @@
-Pas de post : quota du jour atteint (6 posts)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → HTTP 429
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 0 infos
+Web · IGN FRANCE → 3 infos
+Web · JEUXVIDEO.COM → 3 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: ygx25AfN2dF7IABbt, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: FkjaHl9nwbREKHCCf, status: FAILED)."
+  }
+}
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: VFXxL5PB7twzA1L0i, status: FAILED)."
+  }
+}
+80 infos fraîches et jamais traitées (sur 322 lues)
+   6/10 ✓ « « C’est un titre comme on en voit qu’une fois par génération » Réputé  »
+   3/10 ✗ pas une news « Alien GTA 6 : comment déclencher la rencontre avec l'OVNI et décrocher »
+   5/10 ✗ trop faible (mini 6) « Combien ça coûte de faire GTA 6 sur PC en une demie journée avec une I »
+   2/10 ✗ pas une news « What's on the Hard Drive in GTA 6, and Should You Answer Giorgio? »
+   4/10 ✗ déjà publiée « GTA VI indisponible officiellement sur PC, mais fonctionne sur un test »
+   5/10 ✗ déjà publiée « GTA 6 : seuls 11% des joueurs ont déjà fini l’histoire principale »
+   2/10 ✗ pas une news « GTA 6 sur PC : quelle date de sortie et peut-on déjà y jouer ? »
+   2/10 ✗ pas une news « GTA 6 : quels trophées se débloquent seuls et lesquels préparer dès le »
+   1/10 ✗ pas une news « Guide GTA 6 : nos astuces pour explorer Vice City et Leonida »
+   8/10 ✗ déjà publiée « GTA 6 Online : une fuite évoque le crossplay entre PS5 et Xbox, des ca »
+   6/10 ✓ « « GTA VI » et le personnage de Lucia, illustration de la défaite des m »
+   4/10 ✗ trop faible (mini 6) « REPORTAGE. Quand des résidents d'une maison pour seniors se challengen »
+   7/10 ✓ « Rob Nelson Reveals He Replayed GTA IV While Making GTA 6 »
+   6/10 ✓ « GTA 6 Beat Zelda at The Game Awards, but Famitsu Picked Ocarina of Tim »
+   8/10 ✗ déjà publiée « Take-Two fait retirer le populaire portage PC Vodka de GTA 6 et 2 441  »
+   7/10 ✗ déjà publiée « Le portage amateur de GTA 6 VODKA a dépassé les 40 FPS en 4K avant d'ê »
+   6/10 ✗ déjà publiée « GTA 6 is "a once in a generation title," says Fable creator Peter Moly »
+   4/10 ✗ trop faible (mini 6) « Un rétrogamer joue à GTA 6 sur SNES alors qu’une sortie sur Switch 2 r »
+   4/10 ✗ trop faible (mini 6) « Le directeur général d'IO Interactive pense que le report de GTA 6 a é »
+   5/10 ✗ déjà publiée « Xbox's December 22 Sign-In Outage Kept Some GTA 6 Players From Launchi »
+   6/10 ✗ trop faible (mini 9) « The Travis Scott Video Reportedly Shot in Little Haiti Is Real and "Lu »
+GAMING · 4 infos retenues, meilleure : « Rob Nelson Reveals He Replayed GTA IV While Making GTA 6 » (7/10)
+  article · 4115 caractères lus
+  photo · 1 image(s) : 1920x1080
+  contexte · 3 complément(s) : DEXERTO
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « Rob Nelson interview GTA 6 » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Rob Nelson » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Rob Nelson a rejoué à GTA 4 pour GTA 6 » (5 slides)
+  voix · contrôle OK (91%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (5.7 s)
+  reel · 7.3 s · 5 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhSKP46jhqW/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhSKWceMxY5/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : réponse en 7 s · gemini-3.5-flash-lite : réponse en 5 s
