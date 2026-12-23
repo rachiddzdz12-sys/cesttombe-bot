@@ -9,28 +9,26 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: wgVLXYysixgfOqgYs, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 0nUQbvYlhveAJQWYq, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: cwsNjLtuv7Ku9ADHv, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: QHo3pIgSbsY7U4c8b, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 6jcZY9AC6Hx5lLgmc, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: j4LXlV06E4hAZ5yfJ, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: tJzcncbznlRSD1gzF, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: fBb5fn948ZR2ZhrpC, status: FAILED)."
   }
 }
-1 infos fraîches et jamais traitées (sur 36 lues)
-   0/10 ✗ pas une news « “C’était Disneyland dans la vraie vie”  »
-RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : réponse en 1 s
+0 infos fraîches et jamais traitées (sur 36 lues)
+RAP FR · aucune info fraîche

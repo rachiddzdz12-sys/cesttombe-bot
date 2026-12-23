@@ -1,1 +1,76 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → HTTP 429
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 0 infos
+Web · IGN FRANCE → 4 infos
+Web · JEUXVIDEO.COM → 5 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: wr9DRg7iqIPpBT2tE, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: b0FvmxZ4o53tGsqFL, status: FAILED)."
+  }
+}
+90 infos fraîches et jamais traitées (sur 325 lues)
+   8/10 ✓ « Rockstar révèle les coulisses du caméo le plus fou de GTA 6 »
+   9/10 ✓ « GTA 6 : l’acteur jouant Boobie reçoit des menaces de mort »
+   6/10 ✓ « GTA 6 : Travis Scott se fait passer pour Jason dans un clip et les fan »
+   3/10 ✗ pas une news « Can You Drive the Tesla in GTA 6? What Happens When You Steal a Coil R »
+   1/10 ✗ pas une news « GTA 6 : votre garage mérite mieux que des véhicules choisis au hasard »
+   7/10 ✓ « GTA 6 : L'actrice de Mandy ignorait qu'elle travaillait sur le jeu de  »
+   2/10 ✗ pas une news « Toros GTA 6 : où trouver le SUV inspiré du Lamborghini Urus, conseillé »
+   5/10 ✗ trop faible (mini 6) « VODKA v0.9.1 pour GTA VI libère jusqu'à 30 % de temps CPU lors du rend »
+   6/10 ✓ « Cara Delevingne Is 55 Hours Into GTA 6 and Still on Chapter 3 »
+   9/10 ✗ déjà publiée « Des fans de Lucia menacent de mort l’acteur de Boobie Ike dans GTA 6 »
+   7/10 ✗ déjà publiée « GTA 6 : un mois après, tout le monde l'a acheté mais presque personne  »
+   4/10 ✗ pas une news « Map GTA 6 : tout savoir sur la carte de Leonida et ses lieux clés »
+   9/10 ✓ « Le DLC scénarisé de GTA 6 raconterait apparemment les derniers jours d »
+   9/10 ✗ déjà publiée « L'acteur qui incarne Boobie Ike dans GTA 6 affirme avoir reçu des mena »
+   9/10 ✗ déjà publiée « L'acteur qui incarne Boobie Ike dans GTA 6 affirme avoir reçu des mena »
+   9/10 ✗ déjà publiée « L'acteur Mike Forbes, connu pour son rôle dans GTA 6, a reçu des menac »
+   7/10 ✓ « GTA 6, dernier jeu conçu à 90 % par des humains ? »
+   8/10 ✓ « Le marché américain du jeu vidéo bat tous les records en novembre grâc »
+   8/10 ✗ déjà publiée « Rockstar explique pourquoi il a fait revenir CE personnage dans l'hist »
+   7/10 ✓ « Rockstar révèle avoir tenté de faire en sorte que l'endgame de GTA 6 s »
+GAMING · 9 infos retenues, meilleure : « GTA 6 : l’acteur jouant Boobie reçoit des menaces de mort » (9/10)
+  article · journaldugeek.com
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « GTA 6 : l’acteur jouant Boobie reçoit des menaces de mort »
+  article · fr.gamegpu.com
+  article · 2067 caractères lus
+  photo · 1 image(s) : 1920x1080
+  contexte · 3 complément(s) : ROCKSTAR INTEL, ROM GAME, WORLDOFGEEK
+  visuels · steam « Grand Theft Auto VI » → 3 image(s)
+  vidéo · recherche X « Tommy Vercetti Vice City GTA 6 » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Tommy Vercetti » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Un DLC sur Tommy Vercetti dans GTA 6 ? » (4 slides)
+  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.0 s)
+  reel · 10.6 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhS9mNLGHbq/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhS9niQOx8q/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 2 s
