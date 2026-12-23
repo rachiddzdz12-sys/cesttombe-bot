@@ -9,26 +9,28 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: lrPBDFXeMrFpUdnfs, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: qwE1N94peGmMZOvtC, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: PEBHGKbN4iyKgAuwO, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: q4hB9ocslc6VVTZhv, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: Y4fBoRo4vvCtnsV7U, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: jHFc8g8UTcUTc8tel, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: pKuJh98mYmuT1bFVH, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: AYfgFl8hr53ktERsa, status: FAILED)."
   }
 }
-0 infos fraîches et jamais traitées (sur 36 lues)
-RAP FR · aucune info fraîche
+1 infos fraîches et jamais traitées (sur 36 lues)
+   1/10 ✗ pas une news « Gagne une DOUDOUNE FINESSE au choix ❄️ »
+RAP FR · 0 infos retenues
+Gemini : gemini-flash-lite-latest : réponse en 9 s
