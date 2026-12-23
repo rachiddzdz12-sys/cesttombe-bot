@@ -1,1 +1,78 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 0 infos
+Web · IGN FRANCE → 3 infos
+Web · JEUXVIDEO.COM → 4 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 8ghgKpLvC6D7rjlFb, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: lxEfFnM9brm6pcenj, status: FAILED)."
+  }
+}
+154 infos fraîches et jamais traitées (sur 423 lues)
+   3/10 ✗ pas une news « How To Get The Rare GTA Online Liberty City Plate This Week »
+   7/10 ✓ « GTA Online Event Week: Christmas Weekly Update (December 23rd-29th) »
+   5/10 ✗ trop faible (mini 6) « GTA 6 | Le jeu pourrait faire grimper le tourisme à Miami »
+   8/10 ✓ « GTA 6's Boobie Ike Actor Says Fans Threatened Him Over Lucia »
+   6/10 ✓ « Dans Grand Theft Auto VI, les joueurs ont découvert la maison d'un thé »
+   8/10 ✓ « GTA 6 : une nouvelle rumeur évoque une énorme extension avec cinq chap »
+   2/10 ✗ pas une news « One Eyed Willies GTA 6 : Où trouver l'atelier tout-terrain exclusif à  »
+   8/10 ✗ déjà publiée « GTA 6 sur PC : Take-Two fait bloquer 2 441 dépôts GitHub, le développe »
+   7/10 ✓ « La console portable de Valve offre jusqu'à 45 images par seconde dans  »
+   7/10 ✗ déjà publiée « Valve's portable console delivers up to 45 frames per second in GTA 6' »
+   2/10 ✗ pas une news « Grand Theft Auto VI – Where to Find the Bravado King of Swing Youga »
+   8/10 ✗ déjà publiée « Panne Xbox : des joueurs privés de leurs propres jeux numériques penda »
+   6/10 ✓ « Cette chanson dans GTA 6 pourrait devenir votre meilleure alliée en ca »
+   7/10 ✗ déjà publiée « GTA 6 : les dessous d’une bande-son à plusieurs millions de dollars »
+   8/10 ✗ déjà publiée « Alors que des joueurs terminent déjà GTA 6 sur PC, Take-Two fait suppr »
+   7/10 ✓ « « C’est un titre comme on en voit qu’une fois par génération » Réputé  »
+   7/10 ✓ « Combien ça coûte de faire GTA 6 sur PC en une demie journée avec une I »
+   7/10 ✓ « Cara Delevingne Loves GTA 6 So Much That She's Played 55 Hours, Even T »
+   3/10 ✗ pas une news « What's on the Hard Drive in GTA 6 , and Should You Answer Giorgio? »
+   8/10 ✗ déjà publiée « GTA VI indisponible officiellement sur PC, mais fonctionne sur un test »
+   6/10 ✗ trop faible (mini 9) « PlatinumGames met fin au développement de Project G.G., jeu de super-h »
+   5/10 ✗ trop faible (mini 9) « Sonic Racing CrossWorlds démarrera l’année avec un DLC Evangelion »
+   3/10 ✗ pas une news « On a joué à Animula Nook, un Animal Crossing lilliputien qui doit enco »
+   8/10 ✗ trop faible (mini 9) « Hollow Knight Silksong aura droit à une seconde extension en 2027, et  »
+   4/10 ✗ trop faible (mini 9) « Zen Internet Broadband Traffic Record: 1.04 Tbps »
+GAMING · 9 infos retenues, meilleure : « GTA Online Event Week: Christmas Weekly Update (December 23rd-29th) » (7/10)
+  photo · 4 image(s) : 960x1200, 1024x576, 1024x576, 2048x1152
+  contexte · 3 complément(s) : GTABASE, ROCKSTAR INTEL
+  visuels · steam « Grand Theft Auto Online » → 0 image(s)
+  vidéo · recherche X « GTA Online Liberty City plate Torero » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Online Liberty » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo2 · zoom 1.0 · propre
+  slide 3 · photo4 : pas de zone parfaitement propre
+  slide 4 · photo1 : pas de zone parfaitement propre
+  carrousel prêt : « GTA Online : mise à jour de Noël et plaque rare » (5 slides)
+  voix · contrôle OK (100%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.5 s)
+  reel · 10.1 s · 6 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhSbQlHGyfA/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhSbSl2BBV3/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3-flash-preview : réponse en 30 s · gemini-3-flash-preview : réponse en 9 s
