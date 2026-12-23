@@ -1,1 +1,50 @@
-Pas de post : dernier post il y a 178 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (16 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: Qaoy8gJyPXJkTvTiI, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: KPqqVR6reEAvnVqaH, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: TCQUiiR9mZsrlQCyj, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: MnWUpndRhDbOXLove, status: FAILED)."
+  }
+}
+1 infos fraîches et jamais traitées (sur 36 lues)
+   8/10 ✓ « Laylow interprète "SIGN" en direct 🎤 »
+RAP FR · 1 infos retenues, meilleure : « Laylow interprète "SIGN" en direct 🎤 » (8/10)
+  photo · 1 image(s) : 1320x2347
+  visuels · deezer « Laylow » → 6 image(s)
+  vidéo · téléchargée (32 s, 3 Mo)
+  vidéo · 32 images analysées, texte incrusté sur 7
+  couverture LE BRUIT · video@10s · plein
+  carrousel prêt : « Laylow interprète son titre "SIGN" en direct » (3 slides)
+  voix · contrôle OK (93%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (4.6 s)
+  vidéo · 14 images analysées, texte incrusté sur 0
+  vidéo · temps forts : 7 passages (8s, 14s, 19s, 21s, 23s, 26s, 28s) sur 32 s
+  reel LE BRUIT · 12.7 s · 2 plans · vidéo de la source en fond (plein, 12.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhTmoGbjkE2/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhTmpm_hJr-/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s
