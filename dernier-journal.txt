@@ -1,1 +1,80 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 0 infos
+Web · IGN FRANCE → 3 infos
+Web · JEUXVIDEO.COM → 4 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: JXbQ0WjkBcAo1MgVm, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: ZdcvylhgwQMW0J02S, status: FAILED)."
+  }
+}
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: qyoBDNsPr0a9rjlhp, status: FAILED)."
+  }
+}
+160 infos fraîches et jamais traitées (sur 423 lues)
+   5/10 ✗ trop faible (mini 6) « GTA 3 veteran: "We were concerned we were working on something that wa »
+   6/10 ✓ « When Will GTA 6 Online Come Out? GTA 6 Online Release Date (Polymarket »
+   8/10 ✓ « Emergency physicians call for GTA 6 makers to remove hospital violence »
+   3/10 ✗ pas une news « GTA 6 on SNES: 4 MB Fan Demo, Switch 2 Unconfirmed »
+   6/10 ✓ « Un passionné a lancé GTA VI sur la console PS5 en 4K à 60 FPS en utili »
+   2/10 ✗ pas une news « Which VIP guests should you pick during 'Headliners' in GTA 6? »
+   7/10 ✓ « All the GTA 6 features that Rockstar savagely axed, just to rub salt i »
+   8/10 ✓ « The most impressive part of GTA 6, according to other game developers: »
+   8/10 ✗ déjà publiée « The most impressive part of GTA 6, according to other game developers »
+   7/10 ✓ « Un Américain accusé d’avoir braqué son partenaire de GTA 6 pour voler  »
+   1/10 ✗ pas une news « How to Shoot One-Handed in GTA 6 »
+   2/10 ✗ pas une news « GTA 6: Safe Word | Gameplay Walkthrough (4K) »
+   8/10 ✓ « Rockstar révèle les coulisses du caméo le plus fou de GTA 6 »
+   2/10 ✗ pas une news « GTA 6: Company Property | Gameplay Walkthrough (4K) »
+   2/10 ✗ pas une news « GTA 6: Security Expert Gameplay Walkthrough (4K) »
+   2/10 ✗ pas une news « GTA 6: Credit Check | Gameplay Walkthrough (4K) »
+   2/10 ✗ pas une news « GTA 6: Crosstown Traffic | Gameplay Walkthrough (4K) »
+   6/10 ✓ « The GTA VI detail that has Portland transit riders doing a double take »
+   9/10 ✓ « Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Dow »
+   1/10 ✗ pas une news « GTA 6 Team Building walkthrough »
+   6/10 ✗ trop faible (mini 9) « The Gaming Industry in 2026 by the Numbers — An Overview by GamesIndus »
+GAMING · 9 infos retenues, meilleure : « Travis Scott teams up with ‘GTA 6’ Lucia actor for ‘Burn This Shit Down’ music v » (9/10)
+  article · nme.com
+  article · 2124 caractères lus
+  photo · 1 image(s) : 2000x1270
+  contexte · 1 complément(s) : GTA BOOM
+  visuels · deezer « Travis Scott » → 5 image(s)
+  vidéo · recherche X « Travis Scott Manni L Perez Burn This Shit Down » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Travis Scott » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.25 · propre
+  carrousel prêt : « Travis Scott et l'actrice de Lucia dans un clip » (5 slides)
+  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (7.8 s)
+  reel · 9.5 s · 6 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhTO-UPo2_N/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhTPAmEuwJg/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 7 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : réponse en 3 s
