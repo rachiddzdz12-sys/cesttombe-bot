@@ -9,28 +9,44 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: h3WcfmM4mv5Km5CSE, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: r7UVPRZIjlAqErkpo, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: zThWHqF1aof6NZjWB, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: EXCQ44ocVEKm8Vxk2, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: UTibkoGpgLEbNGe59, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 2w25nDSnokR9gdKhw, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: iufWvOwSepWSje36e, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 3nnDbxfntnR9lv2AA, status: FAILED)."
   }
 }
 1 infos fraîches et jamais traitées (sur 36 lues)
-   1/10 ✗ pas une news « Merci ❤️ »
-RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : réponse en 7 s
+  10/10 ✓ « Gazo et Freeze Corleone frappent fort 🤯 »
+RAP FR · 1 infos retenues, meilleure : « Gazo et Freeze Corleone frappent fort 🤯 » (10/10)
+  photo · 1 image(s) : 1080x1375
+  contexte · 2 complément(s) : Deezer (officiel)
+  visuels · deezer « Gazo » → 5 image(s)
+  vidéo · recherche X « Gazo Freeze Corleone Palantir clip » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Gazo Freeze » : rien qui montre vraiment le sujet
+  vidéo · officielle @gazo_officiel (https://www.instagram.com/reel/DhQiclromU5/)
+  vidéo · téléchargée (18 s, 2 Mo)
+  vidéo · 18 images analysées, texte incrusté sur 7
+  couverture LE BRUIT · video@0s · haut
+  carrousel prêt : « Gazo et Freeze Corleone dévoilent le clip de Palantir » (4 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.9 s)
+  reel LE BRUIT · 12.7 s · 5 plans · vidéo de la source en fond (cadre, 12.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhTLOnRD5rH/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhTLQm0Bz0q/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 7 s · gemini-flash-lite-latest : réponse en 3 s
