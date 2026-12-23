@@ -9,26 +9,43 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: CQCGbSwzWwjT1gPmm, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 1ngUoMIcHLeEiHEkr, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: GlgRrP87skcU7NmQa, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: x2GBAggSuT7r74mo5, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: rPE4DrDrt1w43vu45, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: DlY8tfhP5wawLyyLY, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 8XwpVeIK5Io4XSjPW, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: Yij3jnmoKjVPJvIIb, status: FAILED)."
   }
 }
-0 infos fraîches et jamais traitées (sur 36 lues)
-RAP FR · aucune info fraîche
+1 infos fraîches et jamais traitées (sur 36 lues)
+   6/10 ✓ « Tiakola a mis le feu pour son concert à Libreville 🤯 »
+RAP FR · 1 infos retenues, meilleure : « Tiakola a mis le feu pour son concert à Libreville 🤯 » (6/10)
+  photo · 1 image(s) : 720x1280
+  contexte · 1 complément(s) : Deezer (officiel)
+  visuels · deezer « Tiakola » → 5 image(s)
+  vidéo · téléchargée (30 s, 8 Mo)
+  vidéo · 30 images analysées, texte incrusté sur 14
+  couverture LE BRUIT · video@10s · plein
+  carrousel prêt : « Tiakola enflammé son concert à Libreville » (3 slides)
+  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (6.4 s)
+  vidéo · 14 images analysées, texte incrusté sur 5
+  vidéo · temps forts : 7 passages (3s, 8s, 11s, 14s, 18s, 20s, 25s) sur 30 s
+  reel LE BRUIT · 12.7 s · 4 plans · vidéo de la source en fond (cadre, 12.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhSer5kCXkT/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhSeupVBRCY/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : réponse en 2 s
