@@ -1,14 +1,5 @@
 {
  "vus": {
-  "x:2129742687612162074": "2026-12-09T13:01:41.043372+00:00",
-  "web:insider gaming:https://insider-gaming.com/?p=245888": "2026-12-09T13:01:41.043372+00:00",
-  "web:gamesradar:QM5x2YcDEFCQhfagTYHTne": "2026-12-09T13:01:41.043372+00:00",
-  "web:gamesradar:YT9Rim2ThymZ6XzAHeDoLY": "2026-12-09T13:01:41.043372+00:00",
-  "web:insider gaming:https://insider-gaming.com/?p=245848": "2026-12-09T13:01:41.043372+00:00",
-  "web:gta boom:https://www.gtaboom.com/obsession-star-inde-navarrette-played-gta-6-to-calm-down-before-her-golden-globe-nomination-cb0c": "2026-12-09T13:01:41.043372+00:00",
-  "web:jeuxvideo.com:https://www.jeuxvideo.com/news/2119209/elegy-1990-gta-6-ou-trouver-cette-voiture-et-comment-recuperer-la-version-de-gta.htm": "2026-12-09T13:01:41.043372+00:00",
-  "ag:https://www.actugaming.net/?p=840955": "2026-12-09T13:01:41.043372+00:00",
-  "x:2130599584464568506": "2026-12-09T13:01:41.043372+00:00",
   "web:google news:CBMijgFBVV95cUxPMURnM1lrMXNiQWZ2bVIwY2ZoMnFiNU00c09iMm1JTG00TGg4eWRfNXpvNDcxUFIwSUd3OFl0WTdQSlJ0TWZ2MkVIZnM5OTZKSlljVGNXZWZkTmRDaVhCLVQ4MnBhbFdCUUZOOVFVOEJPZW1pLWswUDZSVUdHU0Foa0RCR1hxaWloWEFud0h3": "2026-12-09T15:31:36.643654+00:00",
   "web:google news:CBMioAFBVV95cUxPTUc4RkhhbGREcEdyeVpmZWxvNVEwZWRnOTloaGJQWEFZMWVwd256U1BLVFVINnZTSzM2ZWUwNXNmczZQOEpxY1FvbmE2dng1Rk1Gamp2eFlVRXdaaFR6NHhpU0ZYa2tmeG5VZzllR0MtajlBQ1JaRFFMUC1HWDBZcGtwTmE3VG9Ia0d3aC1GaXVHSEpqQkp6VUU4d0NYeW9u": "2026-12-09T15:31:36.643654+00:00",
   "web:gamesradar:ZKXsnfeQpEWQf85L3QdobU": "2026-12-09T15:31:36.643654+00:00",
@@ -881,18 +872,16 @@
   "ag:https://www.actugaming.net/?p=843609": "2026-12-23T10:31:38.724081+00:00",
   "ag:https://www.actugaming.net/?p=843699": "2026-12-23T10:31:38.724081+00:00",
   "web:google news:CBMimgFBVV95cUxOekV2UWFCRVBGOXRsY1VpR3psY3AtcFlVYVc4b2xRQXQ1VERoZHExSGRXWGl1dnVTcTd0ZVNFZmFYN0Mzd1hXYzV0V1hZOUVQemtkb1FybFdzQ0dubG1WcjhtTHBQVkVOZlBEQm9tbzM3d0VLelhadlFra05SUEk1XzROVFFBM1dLSXZBRm83R1NXWGdYUUwyRzlB": "2026-12-23T10:31:38.724081+00:00",
-  "web:rockstar intel:https://rockstarintel.com/?p=45736": "2026-12-23T10:31:38.724081+00:00"
+  "web:rockstar intel:https://rockstarintel.com/?p=45736": "2026-12-23T10:31:38.724081+00:00",
+  "web:google actu:CBMi5wFBVV95cUxQX2h2MzV6ckkxOGVWRVJhTDR0dUhGT2V6Sl9Wc0JEQVgyQ1pXYm8yNDM0R3pBME0zY05lQ0lNRFB4ZFkwNU4zYVQ0cWE3MmhwUjd0SWV2aG9fM3RoalRETlFNbldPbkU5YW9xcHI4VjB1MTBwRDVWbTQ2Z3c0V19FSWNqcHNPUDE3MWlISnFNaUlvNHNqQVI0c1dXdzdJYlNhYkgwcG9HM1JXQkpHZ1JHMTJCQ0E4dnR5QTVEMTFza2FTZHBMbkRIU1dQenBHVWIwcm50bUp1OWNJejBZRDVPQ0J1b1ZsOVk": "2026-12-23T13:01:55.705840+00:00",
+  "web:google news:CBMijAFBVV95cUxPRm9tQUJtS3o0a2tfdEJZaHRuaG9HNnNuSU1yT1VNUHFVdklydFF1d1ZKaGpPU1BqVHlzdG1QOVFmSzRWeFRadElHVmlQRkhVVWlteWxhMS1vSTFRSWUwd2JGX3lfY1NydWZQSWQ4VkR6bzh1czZENzkzWHhCYkhqM2xtU2tiQ2twbnhoSA": "2026-12-23T13:01:55.705840+00:00",
+  "web:google news:CBMihAFBVV95cUxQT2R3Wlk1MG91UVlyTHVUR3p5OTA5bXFmUXB4aXN2Zjg0alplVVBJaVI4RVcwM0t5XzR3TmJEYThRb0F6WDAzcjdCemxKOVhnSVFfWDNpYWwxUFhnbkkwRng2Rkh0amZlMHhvaEg0YVhQZnNwUDRVVEIzaVFhMFRyd19ULU0": "2026-12-23T13:01:55.705840+00:00",
+  "web:google actu:CBMi_wFBVV95cUxOa1gtM3d4ODVYU0NjWk1BM0R5VWg1VlNBcHBYTDZTbG5HZmJ6OHJoSzFkNE9VbU5JYkVWaHBRTV92NXROSWh3eWIwRG5DWVdfUEhPYWZvbXRkb3V5aHdNTm5ubmZuaE4xeHhDTmxONHA4ZTdqNDllZlNRamt3NV8yTkhDdWNiTHE5M2lQekVNU2tJX1lRbklTc3JYaUExbFI2akxaSVJlbEZUOTIxZHowVE9KNklJY21zQlNYbHNwSEE5c2RGelVlUzV5N01sbDlfVnBpYnVzSUxObHNfV1NQdVRPQ3ZaRmYzMWo5ZktaWVJqMU1UbkNsaE5ZeVFiOUE": "2026-12-23T13:01:55.705840+00:00",
+  "web:google news:CBMisgFBVV95cUxOdkloTVFOQUpQMDhGX3ZCdU5INmUxdmdHR3RfWWlkU0I3VDdKQk9Wb3ZCeTNfT0ZWWExPTzQwN3VleDNnMEhqaEdVMWppQ2t6cWJtcUFXSlN0elZRZnhtVDdTUndOWWZTYWcxVlhBY1hBcHNWQ0FuSFEwQ2dwUjNmei13Z0VwU0pLb1ZLdmZZVDFXeE9kWVhLdWZ6X3R2TGRZc29pa0c0aFFTeHZZYmlxSjFn": "2026-12-23T13:01:55.705840+00:00",
+  "ag:https://www.actugaming.net/?p=843713": "2026-12-23T13:01:55.705840+00:00",
+  "web:ign france:https://fr.ign.com/grand-theft-auto-6/95043/rockstar-explique-pourquoi-il-a-fait-revenir-ce-personnage-dans-lhistoire-de-gta-6": "2026-12-23T13:01:55.705840+00:00"
  },
  "publies": [
-  {
-   "ts": "2026-11-20T12:01:37.691563+00:00",
-   "categorie": "GAMING",
-   "titre": "GTA VI Features Multiple Références to Red Dead Redemption",
-   "source_id": "x:2123741645938270621",
-   "lien": "https://www.instagram.com/p/Df9nIo5F6ud/",
-   "reel": "https://www.instagram.com/reel/Df9nK1GkwcX/",
-   "story": "18119508938042908"
-  },
   {
    "ts": "2026-11-20T13:01:44.145047+00:00",
    "categorie": "GAMING",
@@ -3575,6 +3564,15 @@
    "lien": "https://www.instagram.com/p/DhSbQlHGyfA/",
    "reel": "https://www.instagram.com/reel/DhSbSl2BBV3/",
    "story": "17923069200495670"
+  },
+  {
+   "ts": "2026-12-23T13:01:55.705840+00:00",
+   "categorie": "GAMING",
+   "titre": "Rockstar explique pourquoi Niko Bellic revient dans GTA 6",
+   "source_id": "web:ign france:https://fr.ign.com/grand-theft-auto-6/95043/rockstar-explique-pourquoi-il-a-fait-revenir-ce-personnage-dans-lhistoire-de-gta-6",
+   "lien": "https://www.instagram.com/p/DhSsWk5IeGs/",
+   "reel": "https://www.instagram.com/reel/DhSscobhgSu/",
+   "story": "18105934118662071"
   }
  ],
  "x_mois": {
@@ -3582,6 +3580,6 @@
   "tweets": 2182
  },
  "x_recherches": {
-  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-23T08:02:15.283074+00:00"
+  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-23T13:02:15.015704+00:00"
  }
 }
