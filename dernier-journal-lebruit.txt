@@ -9,28 +9,28 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: j3xyd9B4aksfMCbea, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: NBJCmOEX6N8UffuGj, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 8Xgn7vWI4rTpe36ni, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: QCSgZbWU1elARYZlU, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: ZgTsZxS4cp0H1uK5F, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: Pcf0U2XE3wREwpQ9n, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 78SI99apcuuBx4KSb, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: bvsejS6rzYiZE6dw3, status: FAILED)."
   }
 }
 1 infos fraîches et jamais traitées (sur 36 lues)
    6/10 ✗ déjà publiée « Travis Scott devient Jason dans le clip de « Burn This Sh*t Down » 🔥 »
 RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : réponse en 1 s
+Gemini : gemini-flash-lite-latest : réponse en 3 s
