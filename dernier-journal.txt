@@ -1,1 +1,81 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 15 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → HTTP 429
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 1 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 6 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: rU5FKWs746ICticte, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: vwmafGLOX09McJyHy, status: FAILED)."
+  }
+}
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: xjTUet3p5oQ1C3Wz4, status: FAILED)."
+  }
+}
+86 infos fraîches et jamais traitées (sur 330 lues)
+   4/10 ✗ trop faible (mini 6) « Jeux vidéo: ces grands-mères sont accros à GTA VI »
+   5/10 ✗ trop faible (mini 6) « GTA San Andreas technical director: "We were just trying to stay ahead »
+   6/10 ✓ « GTA 6 devrait recevoir 5 nouveaux chapitres gratuits en janvier : notr »
+   9/10 ✓ « GTA VI écrase le bilan 2026 du jeu vidéo, avec 55,4 millions de copies »
+   2/10 ✗ pas une news « Dans Grand Theft Auto VI, deux conteneurs renferment des armes rares e »
+   8/10 ✓ « GTA 6 sur PC : VODKA s’arrête, ce qui change pour les joueurs »
+   0/10 ✗ pas une news « Guide GTA 6 : 7 lieux de missions à revisiter (secrets) »
+   8/10 ✗ déjà publiée « GTA 6 sur PC : le projet VODKA est abandonné après une pression de Roc »
+   7/10 ✓ « Rétro 2026 : GTA VI, le produit culturel a pulvérisé tous les records  »
+   8/10 ✗ déjà publiée « VODKA arrête le développement de son portage non officiel de Grand The »
+   0/10 ✗ pas une news « Guide GTA 6 : Peacock Estates, voitures rares et collectibles »
+   7/10 ✗ déjà publiée « Un Youtubeur réussit à jouer à GTA 6 sur un test de grossesse modifié  »
+   6/10 ✓ « Game Informer et Polygon ont nommé GTA 6 le meilleur jeu de 2026 »
+   7/10 ✗ déjà publiée « GTA 6 sur un test de grossesse : le montage malin et absurde d’un bido »
+   6/10 ✗ déjà publiée « L’actrice de Lucia dans GTA 6 reprend du service dans le dernier clip  »
+   8/10 ✗ déjà publiée « Arrêt de Vodka : le développeur du portage PC de GTA 6 abandonne, deux »
+   8/10 ✗ déjà publiée « Take-Two a supprimé 2 441 dépôts contenant du code de GTA 6, mais le d »
+   7/10 ✓ « GTA 6 sur PC : impossible d’échapper à la chasse aux portages pirates »
+   6/10 ✓ « GTA 6 va vous surprendre jusqu'à la fin, mais vous n'imaginez pas tout »
+   7/10 ✗ déjà publiée « GTA 6 va vous surprendre jusqu'à la fin, mais vous n'imaginez pas tout »
+GAMING · 7 infos retenues, meilleure : « GTA VI écrase le bilan 2026 du jeu vidéo, avec 55,4 millions de copies » (9/10)
+  article · gagadget.com
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « GTA VI écrase le bilan 2026 du jeu vidéo, avec 55,4 millions »
+  article · kingofgeek.com
+  article · 4264 caractères lus
+  photo · 1 image(s) : 1682x976
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 VODKA PC port » : rien qui montre vraiment le sujet
+  vidéo · recherche X « VODKA PC » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Le projet VODKA de portage PC de GTA 6 abandonné » (3 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.8 s)
+  reel · 10.4 s · 6 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhV23iyDY5A/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhV2_7ygdSZ/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s

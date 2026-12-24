@@ -9,31 +9,28 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: ezNWhOEkVOgjRUPsJ, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: aVkioXCkUGyi7DIVa, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: DzqiW2Gefup5IjSWU, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: zqhRxQBIaJ8xd77yx, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: d5ZDw78az9Kt8T0vx, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: YZrdUOzE93iCIuVuA, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 0jnd6fd2Nw9jM7pHg, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 2J4zWmOdrmuX1t8Q5, status: FAILED)."
   }
 }
-4 infos fraîches et jamais traitées (sur 36 lues)
-   2/10 ✗ pas une news « Gagne 2 PASS 4 JOURS + l’accès au CAMPING des ARDENTES 2027 🎟️ »
-   3/10 ✗ pas une news « Les covers de rap français version Noël ❄️ »
-   0/10 ✗ pas une news « Dune 3 fait déjà un carton dans les salles IMAX 🎬 »
-   8/10 ✗ déjà publiée « Travis Scott devient Jason dans le clip de « Burn This Sh*t Down » 🔥 »
+1 infos fraîches et jamais traitées (sur 36 lues)
+   6/10 ✗ déjà publiée « Travis Scott devient Jason dans le clip de « Burn This Sh*t Down » 🔥 »
 RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : réponse en 1 s
+Gemini : gemini-flash-lite-latest : réponse en 4 s
