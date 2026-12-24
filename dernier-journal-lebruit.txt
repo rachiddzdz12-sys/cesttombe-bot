@@ -1,1 +1,39 @@
-Pas de post : dernier post il y a 119 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (16 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: ezNWhOEkVOgjRUPsJ, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: DzqiW2Gefup5IjSWU, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: d5ZDw78az9Kt8T0vx, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 0jnd6fd2Nw9jM7pHg, status: FAILED)."
+  }
+}
+4 infos fraîches et jamais traitées (sur 36 lues)
+   2/10 ✗ pas une news « Gagne 2 PASS 4 JOURS + l’accès au CAMPING des ARDENTES 2027 🎟️ »
+   3/10 ✗ pas une news « Les covers de rap français version Noël ❄️ »
+   0/10 ✗ pas une news « Dune 3 fait déjà un carton dans les salles IMAX 🎬 »
+   8/10 ✗ déjà publiée « Travis Scott devient Jason dans le clip de « Burn This Sh*t Down » 🔥 »
+RAP FR · 0 infos retenues
+Gemini : gemini-flash-lite-latest : réponse en 1 s
