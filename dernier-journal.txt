@@ -1,1 +1,65 @@
-Pas de post : dernier post il y a 43 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 1 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 8 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: ZamMSC41BOG9dbmfA, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: Pr5ezrxh2FclvQxgK, status: FAILED)."
+  }
+}
+156 infos fraîches et jamais traitées (sur 432 lues)
+   2/10 ✗ pas une news « Guide GTA 6 : les 44 coques de téléphone, prix et magasins »
+   3/10 ✗ pas une news « How To Register Advanced Tracker Cars in GTA 6—Keep Stolen Cars & Remo »
+   5/10 ✗ trop faible (mini 6) « GTA 6 Snow Update Now Feels Unlikely, So a Modder Did It Themselves »
+   4/10 ✗ trop faible (mini 6) « GTA VI et l’influence croissante du marketing de la malbouffe dans le  »
+   6/10 ✓ « GTA 6 : les radios du jeu auraient pu être très différentes »
+   7/10 ✗ déjà publiée « Travis Scott Drops 'Burn This Sh*t Down' Video Starring GTA VI's Lucia »
+   6/10 ✓ « GTA 6 on PC: VODKA developer ends support for the project »
+   3/10 ✗ pas une news « All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Loca »
+   6/10 ✓ « Game Informer et Polygon ont nommé GTA 6 le meilleur jeu de 2026 »
+   2/10 ✗ pas une news « Best GTA 6 Scoop Container Locations – Unique Supercars and Legendary  »
+   2/10 ✗ pas une news « GTA 6: how to unlock the Personal Best achievement and trophy »
+   8/10 ✓ « GTA 6 : des urgentistes demandent à Rockstar de bannir la violence des »
+   3/10 ✗ pas une news « Guide GTA 6 : réussir le Tailgate Glitch (PS5 & Xbox) »
+   6/10 ✗ déjà publiée « GTA 6's Best Unofficial PC Port Quietly Ends Development »
+   5/10 ✗ trop faible (mini 6) « Data Mining Shows That Over Two Dozen Songs Were Cut From GTA VI's "Th »
+   3/10 ✗ pas une news « Time To Find The Christmas House In Grand Theft Auto 6 »
+   4/10 ✗ trop faible (mini 6) « The top five games of 2026 - that are not GTA 6 »
+   7/10 ✓ « Rockstar Games a joué des tours aux joueurs de GTA 6 avec des mèmes su »
+   7/10 ✗ déjà publiée « L’actrice de Lucia dans GTA 6 reprend du service dans le dernier clip  »
+   8/10 ✗ déjà publiée « Arrêt de Vodka : le développeur du portage PC de GTA 6 abandonne, deux »
+   3/10 ✗ trop faible (mini 9) « Justice explose les écoutes avec « Flower in a Hurricane » »
+   0/10 ✗ pas une news « Toute l’équipe d’ActuGaming vous souhaite de passer un joyeux Noël ! »
+GAMING · 5 infos retenues, meilleure : « GTA 6 : des urgentistes demandent à Rockstar de bannir la violence des hôpitaux » (8/10)
+  article · lien Google Actualités non décodé : titre seul
+  ⏭️ article illisible, info écartée : « GTA 6 : des urgentistes demandent à Rockstar de bannir la vi »
+  article · lien Google Actualités non décodé : titre seul
+  ⏭️ article illisible, info écartée : « Rockstar Games a joué des tours aux joueurs de GTA 6 avec de »
+  article · lien Google Actualités non décodé : titre seul
+  ⏭️ article illisible, info écartée : « GTA 6 : les radios du jeu auraient pu être très différentes »
+Gemini : gemini-flash-lite-latest : réponse en 4 s
