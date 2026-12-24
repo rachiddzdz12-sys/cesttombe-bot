@@ -1,1 +1,53 @@
-Pas de post : dernier post il y a 195 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (16 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 8hcF37mXWWLypyk5f, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: dcyhzqZwqSkp8Aes9, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: iYk8RLaYmQUYgaCvC, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: nGgnVKPLVeOujhPOd, status: FAILED)."
+  }
+}
+4 infos fraîches et jamais traitées (sur 36 lues)
+   9/10 ✓ « Ninho rejoint Orelsan sur scène à l’Accor Arena pour interpréter "Mill »
+   0/10 ✗ pas une news « Le flow des joueurs du PSG en Dior est beaucoup trop impactant 🔵🔴 »
+   0/10 ✗ pas une news « Joe Russo rappelle à qui s’adressent vraiment les films Marvel.  »
+   7/10 ✗ déjà publiée « Travis Scott devient Jason dans le clip de « Burn This Sh*t Down » 🔥 »
+RAP FR · 1 infos retenues, meilleure : « Ninho rejoint Orelsan sur scène à l’Accor Arena pour interpréter "Millions" 🎤 » (9/10)
+  photo · 1 image(s) : 1320x2347
+  visuels · deezer « Ninho » → 4 image(s)
+  vidéo · téléchargée (49 s, 15 Mo)
+  vidéo · 40 images analysées, texte incrusté sur 15
+  couverture LE BRUIT · video@8s · plein
+  carrousel prêt : « Ninho rejoint Orelsan sur scène à l'Accor Arena » (4 slides)
+  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (5.6 s)
+  vidéo · 14 images analysées, texte incrusté sur 3
+  vidéo · temps forts : 7 passages (27s, 30s, 34s, 37s, 40s, 42s, 45s) sur 49 s
+  reel LE BRUIT · 12.7 s · 3 plans · vidéo de la source en fond (cadre, 12.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhVYCn8EQ-y/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhVYE83iBmi/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : réponse en 4 s
