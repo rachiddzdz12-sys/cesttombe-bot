@@ -1,1 +1,78 @@
-Pas de post : quota du jour atteint (6 posts)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE NEWS → HTTP 429
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 0 infos
+Web · IGN FRANCE → 3 infos
+Web · JEUXVIDEO.COM → 5 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 1OJROCx8MdTWeYN9K, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: jGSduUByWYRVd1g0n, status: FAILED)."
+  }
+}
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 7cp1PEBKKD8LWzZM9, status: FAILED)."
+  }
+}
+22 infos fraîches et jamais traitées (sur 224 lues)
+   4/10 ✗ pas une news « GTA 6 : les raisons qui ont poussé Rockstar Games à faire revenir Niko »
+   8/10 ✗ déjà publiée « À 35 ans, la star du rap Travis Scott s'offre Lucia de GTA 6 pour reco »
+   8/10 ✗ déjà publiée « Travis Scott Releases Live-Action GTA VI Music Video Starring Lucia Ac »
+   7/10 ✓ « Game devs can't get over the NPCs in GTA 6: "Like actual people you me »
+   8/10 ✗ déjà publiée « 13 millions de joueurs ne pouvaient plus jouer à GTA 6, cette panne il »
+   6/10 ✓ « The most impressive part of GTA 6, according to other game developers »
+   7/10 ✗ déjà publiée « GTA 6 : même si les ventes de Xbox Series explosent, voici pourquoi la »
+   6/10 ✓ « Cara Delevingne Is 55 Hours Into GTA 6 and Still on Chapter 3 »
+   8/10 ✓ « L'acteur qui incarne Boobie Ike dans GTA 6 affirme avoir reçu des mena »
+   8/10 ✗ déjà publiée « 13 millions de joueurs ne pouvaient plus jouer à GTA 6, cette panne il »
+   8/10 ✓ « Rockstar révèle avoir tenté de faire en sorte que l'endgame de GTA 6 s »
+   8/10 ✗ déjà publiée « Boobie Ike actor says Lucia fans sent death threats over how his chara »
+   8/10 ✗ déjà publiée « « Des messages de haine au hasard » : un acteur de GTA VI raconte avoi »
+   2/10 ✗ pas une news « One Eyed Willies GTA 6 : Où trouver l'atelier tout-terrain exclusif à  »
+   7/10 ✗ déjà publiée « GTA 6 : même si les ventes de Xbox Series explosent, voici pourquoi la »
+   7/10 ✗ déjà publiée « GTA 6 : 1 mois après sa sortie record, seuls 11 % des joueurs ont fini »
+   7/10 ✓ « Combien ça coûte de faire GTA 6 sur PC en une demie journée avec une I »
+   7/10 ✓ « GTA 6 : L'actrice de Mandy ignorait qu'elle travaillait sur le jeu de  »
+   6/10 ✓ « GTA 6 Beat Zelda at The Game Awards, but Famitsu Picked Ocarina of Tim »
+   7/10 ✓ « GTA 6 is "a once in a generation title," says Fable creator Peter Moly »
+GAMING · 9 infos retenues, meilleure : « L'acteur qui incarne Boobie Ike dans GTA 6 affirme avoir reçu des menaces de mor » (8/10)
+  article · 6000 caractères lus
+  photo · 1 image(s) : 1200x675
+  contexte · 2 complément(s) : DEXERTO, LE PARISIEN
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « Mike Forbs Boobie Ike GTA 6 interview » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Mike Forbs » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Menaces de mort sur un acteur de GTA 6 » (4 slides)
+  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.0 s)
+  reel · 9.7 s · 6 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhUutmbjZBa/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhUuvsyMLfp/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 4 s
