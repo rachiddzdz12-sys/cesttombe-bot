@@ -2,10 +2,10 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @cesttombe.actu (21 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Instagram · posts publiés par l'API sur 24 h : 15 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE ACTU → 100 infos
 Web · GOOGLE NEWS → 100 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
@@ -23,41 +23,50 @@ Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 1mSzy3ETk1VI8Zvro, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: ZUp1SWxBwqNBEfSzG, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: eOQnMhgNmRzwzaY6W, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: zufG0iYJqw5K5V2u3, status: FAILED)."
   }
 }
-X · @recherche → refus Apify HTTP 400 : {
-  "error": {
-    "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: Kb19nnW1wCqd5QVWd, status: FAILED)."
-  }
-}
-100 infos fraîches et jamais traitées (sur 330 lues)
-   0/10 ✗ pas une news « Casa Guardia Safe Code in GTA 6 and Where to Find It »
-   7/10 ✗ déjà publiée « Travis Scott Releases “BURN THIS SHIT DOWN” Video With GTA VI Star »
-   2/10 ✗ pas une news « There may be no snow in Leonida this year, but you can still celebrate »
-   2/10 ✗ pas une news « All the GTA 6 Christmas easter eggs to enjoy this holiday »
-   1/10 ✗ pas une news « Leonida Is Massive, But Here Are Some GTA 6 Spots You Won't Want To Mi »
-   8/10 ✗ déjà publiée « GTA 6 va vous surprendre jusqu'à la fin, mais vous n'imaginez pas tout »
-   0/10 ✗ pas une news « Cadeau de dernière minute : il reste un moyen très simple de mettre GT »
+144 infos fraîches et jamais traitées (sur 430 lues)
+   2/10 ✗ pas une news « Vous offrez GTA VI à Noël ? Faites ceci ce soir, avant de le mettre so »
+   6/10 ✓ « An unofficial multiplayer GTA VI project can host up to 512 players on »
+   7/10 ✓ « GTA 6 unofficial PC port VODKA is shutting down just days after a majo »
+   7/10 ✓ « All Unreleased GTA VI Vehicles List Revealed »
+   5/10 ✗ trop faible (mini 6) « GTA 6 Cut Mission Feature Restored by Modder, But Fans Aren't Happy »
+   6/10 ✓ « GTA 6 sur PC : impossible d’échapper à la chasse aux portages pirates »
+   0/10 ✗ pas une news « GTA 6 : tous les cheat codes, leurs effets et comment les activer »
+   3/10 ✗ pas une news « Five clever hidden features the GTA 6 developers would love you to fin »
+   6/10 ✗ déjà publiée « Travis Scott Releases “BURN THIS SHIT DOWN” Video With GTA VI Star »
+   6/10 ✗ déjà publiée « GTA 6 sur un test de grossesse : le montage malin et absurde d’un bido »
+   6/10 ✗ déjà publiée « GTA 6 va vous surprendre jusqu'à la fin, mais vous n'imaginez pas tout »
+   7/10 ✗ déjà publiée « GTA 6 va vous surprendre jusqu'à la fin, mais vous n'imaginez pas tout »
+   8/10 ✓ « GTA VI : un streamer français termine le jeu en 43 heures sans dormir »
+   8/10 ✗ déjà publiée « GTA VI : un joueur français termine le jeu vidéo d’une seule traite ap »
+   8/10 ✗ déjà publiée « Un acteur de GTA 6 visé par des menaces de mort en raison du comportem »
+   1/10 ✗ pas une news « Cadeau de dernière minute : il reste un moyen très simple de mettre GT »
    6/10 ✗ déjà publiée « Content creator gets ‘Grand Theft Auto VI’ onto a pregnancy test »
-   0/10 ✗ pas une news « Where to Find All 21 GTA 6 WAiNK Scans in Lummox County »
-   0/10 ✗ pas une news « GTA 6 WAiNK Locations in Lummox County for Stops 88 to 108 »
-   0/10 ✗ pas une news « Where to Find All 23 GTA 6 WAiNK Scans in Kelly and Leonard Counties »
-   0/10 ✗ pas une news « Where to Find All 23 GTA 6 WAiNK Scans in Kelly and Leonard Counties »
-   0/10 ✗ pas une news « GTA 6 WAiNK Locations in Vice-Dale County: Stops 27 to 64 »
-   0/10 ✗ pas une news « GTA 6 WAiNK Locations in Vice-Dale County: Stops 27 to 64 »
-   0/10 ✗ pas une news « All 26 GTA 6 WAiNK Locations in Mariana County »
-   0/10 ✗ pas une news « GTA 6 WAiNK Locations: All 108 Scans and Trophy Guide »
-   0/10 ✗ pas une news « GTA 6 WAiNK Locations: All 108 Scans and Trophy Guide »
-   5/10 ✗ trop faible (mini 6) « Scott the Woz Says GTA 6 Needed a Smaller Budget »
-   4/10 ✗ trop faible (mini 6) « One to Watch in 2027: The Grand Theft Auto VI Effect on Sports (and Sp »
-   5/10 ✗ trop faible (mini 6) « GTA 5 vehicles have been completely transformed through GTA 6 coded mo »
-GAMING · 0 infos retenues
-Gemini : gemini-flash-lite-latest : réponse en 2 s
+   6/10 ✓ « GTA 6 : les développeurs ont longtemps hésité sur le début du chapitre »
+   5/10 ✗ trop faible (mini 6) « De GTA 6 à Cairn : retour sur les jeux qui nous ont marqués en 2026 »
+   8/10 ✓ « Avec "GTA 6", Justice signe un exploit historique et fait mieux que Da »
+   4/10 ✗ trop faible (mini 9) « Activision réagit aux ventes de Modern Warfare 4 en 2026 »
+GAMING · 7 infos retenues, meilleure : « All Unreleased GTA VI Vehicles List Revealed » (7/10)
+  photo · 2 image(s) : 1024x576, 1280x720
+  contexte · 2 complément(s) : GAMESRADAR, ROCKSTAR INTEL
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 cut vehicles datamine » : rien qui montre vraiment le sujet
+  vidéo · recherche X « cut vehicles » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Des véhicules coupés de GTA VI découverts dans les fichiers » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (6.9 s)
+  reel · 8.5 s · 5 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhVS5z4CVLo/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhVS7GHJgbi/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 3 s
