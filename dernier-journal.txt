@@ -1,1 +1,75 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (21 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 15 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 1 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 7 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: aBF7HdaVr4x7lIHaA, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: gdQd7X2o6km3lojMt, status: FAILED)."
+  }
+}
+137 infos fraîches et jamais traitées (sur 431 lues)
+   6/10 ✗ déjà publiée « The VODKA port's author has removed his website and posts about Grand  »
+   5/10 ✗ trop faible (mini 6) « Where Is GTA 6 Online? What Vice City’s Map Clues Tell Us About a Summ »
+   7/10 ✓ « GTA VI Online multiplayer for 512 players released — modders managed w »
+   4/10 ✗ trop faible (mini 6) « Why GTA 6 Is Winning Over Female Gamers »
+   2/10 ✗ pas une news « GTA VI: Growing Up Hardened »
+   3/10 ✗ pas une news « GTA 6 Fastest Cars: Top Speed and Street Rating Rankings »
+   6/10 ✓ « 27 Songs Reportedly Cut From 'Grand Theft Auto VI' Metal Station, With »
+   8/10 ✓ « À 67 ans, le mythique créateur de Fable Peter Molyneux est sous le cho »
+   8/10 ✗ déjà publiée « À 67 ans, le mythique créateur de Fable Peter Molyneux est sous le cho »
+   7/10 ✓ « Despite all of GTA 6's details, throwing dog poop at NPCs is one Rocks »
+   7/10 ✗ déjà publiée « Of all the GTA 6 details, throwing dog poop at NPCs is one Rockstar bo »
+   6/10 ✗ déjà publiée « Gamer Streams Live GTA 6 Gameplay onto a Modified Clearblue Pregnancy  »
+   7/10 ✓ « GTA 6 : non, un DLC solo avec Niko Bellic n'arrivera pas en janvier 20 »
+   6/10 ✓ « La technologie DLSS 5 a transformé les graphismes de GTA VI sur PC en  »
+   6/10 ✗ déjà publiée « DLSS 5 technology has transformed the graphics of GTA VI on PC into an »
+   6/10 ✗ déjà publiée « GTA Online reçoit une généreuse mise à jour de Noël, mais les joueurs  »
+   6/10 ✓ « 27 Metal Songs May Have Been Cut From ‘GTA 6’ After Slayer’s Kerry Kin »
+   1/10 ✗ pas une news « From GTA VI to the World Cup: Report reveals how antisemitism crept in »
+   5/10 ✗ trop faible (mini 6) « GTA 6 Fans Might Want To Mark January 19 In Their Calendars »
+   4/10 ✗ trop faible (mini 6) « From GTA 6 to Miu Miu, Fashion Is Suddenly on Miami Time »
+GAMING · 7 infos retenues, meilleure : « À 67 ans, le mythique créateur de Fable Peter Molyneux est sous le choc face à G » (8/10)
+  article · jeuxvideo.com
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « À 67 ans, le mythique créateur de Fable Peter Molyneux est s »
+  article · ixbt.games
+  article · 1652 caractères lus
+  photo · 1 image(s) : 1600x900
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « Grand Theft Auto VI gameplay mod » : rien qui montre vraiment le sujet
+  vidéo · recherche X « mod » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.6 · propre
+  carrousel prêt : « Un projet multijoueur non officiel pour 512 joueurs sur GTA VI » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.0 s)
+  reel · 10.6 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhWICxVmpwY/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhWID-CxIGX/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 4 s · gemini-flash-lite-latest : réponse en 4 s
