@@ -2,10 +2,10 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @cesttombe.actu (21 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Instagram · posts publiés par l'API sur 24 h : 15 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
-Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE ACTU → HTTP 429
 Web · GOOGLE NEWS → 100 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
@@ -23,43 +23,52 @@ Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: ZamMSC41BOG9dbmfA, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 8SsEEHHkpsDsLvxAH, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: Pr5ezrxh2FclvQxgK, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: D7wblwBg3DSNflJFN, status: FAILED)."
   }
 }
-156 infos fraîches et jamais traitées (sur 432 lues)
-   2/10 ✗ pas une news « Guide GTA 6 : les 44 coques de téléphone, prix et magasins »
-   3/10 ✗ pas une news « How To Register Advanced Tracker Cars in GTA 6—Keep Stolen Cars & Remo »
-   5/10 ✗ trop faible (mini 6) « GTA 6 Snow Update Now Feels Unlikely, So a Modder Did It Themselves »
-   4/10 ✗ trop faible (mini 6) « GTA VI et l’influence croissante du marketing de la malbouffe dans le  »
-   6/10 ✓ « GTA 6 : les radios du jeu auraient pu être très différentes »
-   7/10 ✗ déjà publiée « Travis Scott Drops 'Burn This Sh*t Down' Video Starring GTA VI's Lucia »
-   6/10 ✓ « GTA 6 on PC: VODKA developer ends support for the project »
-   3/10 ✗ pas une news « All GTA 6 Permanent Stat Boosts For Health, Focus & Stamina—Every Loca »
-   6/10 ✓ « Game Informer et Polygon ont nommé GTA 6 le meilleur jeu de 2026 »
-   2/10 ✗ pas une news « Best GTA 6 Scoop Container Locations – Unique Supercars and Legendary  »
-   2/10 ✗ pas une news « GTA 6: how to unlock the Personal Best achievement and trophy »
-   8/10 ✓ « GTA 6 : des urgentistes demandent à Rockstar de bannir la violence des »
-   3/10 ✗ pas une news « Guide GTA 6 : réussir le Tailgate Glitch (PS5 & Xbox) »
-   6/10 ✗ déjà publiée « GTA 6's Best Unofficial PC Port Quietly Ends Development »
-   5/10 ✗ trop faible (mini 6) « Data Mining Shows That Over Two Dozen Songs Were Cut From GTA VI's "Th »
-   3/10 ✗ pas une news « Time To Find The Christmas House In Grand Theft Auto 6 »
-   4/10 ✗ trop faible (mini 6) « The top five games of 2026 - that are not GTA 6 »
-   7/10 ✓ « Rockstar Games a joué des tours aux joueurs de GTA 6 avec des mèmes su »
-   7/10 ✗ déjà publiée « L’actrice de Lucia dans GTA 6 reprend du service dans le dernier clip  »
-   8/10 ✗ déjà publiée « Arrêt de Vodka : le développeur du portage PC de GTA 6 abandonne, deux »
-   3/10 ✗ trop faible (mini 9) « Justice explose les écoutes avec « Flower in a Hurricane » »
-   0/10 ✗ pas une news « Toute l’équipe d’ActuGaming vous souhaite de passer un joyeux Noël ! »
-GAMING · 5 infos retenues, meilleure : « GTA 6 : des urgentistes demandent à Rockstar de bannir la violence des hôpitaux » (8/10)
+85 infos fraîches et jamais traitées (sur 332 lues)
+   6/10 ✓ « ‘Grand Theft Auto VI’ Loves Sports »
+   5/10 ✗ trop faible (mini 6) « GTA 6's Police Searches May Not Be as Realistic as They Seem »
+   8/10 ✗ déjà publiée « Travis Scott Drops 'Burn This Sh*t Down' Video Starring GTA VI's Lucia »
+   7/10 ✓ « GTA 6 on PC: VODKA developer ends support for the project »
+   7/10 ✗ déjà publiée « GTA 6's Best Unofficial PC Port Quietly Ends Development »
+   2/10 ✗ pas une news « GTA 6 Counties Guide: Every Leonida Region and Landmark »
+   2/10 ✗ pas une news « Where to Find Peacock Estates in GTA 6 – All Rare Cars and Collectible »
+   6/10 ✓ « An unofficial multiplayer GTA VI project can host up to 512 players on »
+   7/10 ✗ déjà publiée « GTA 6 unofficial PC port VODKA is shutting down just days after a majo »
+   7/10 ✗ déjà publiée « All Unreleased GTA VI Vehicles List Revealed »
+   6/10 ✓ « Grand Theft Auto VI Unofficial PC Port Tequila Hits Version 6.0 in One »
+   8/10 ✗ déjà publiée « Travis Scott Releases “BURN THIS SHIT DOWN” Video With GTA VI Star »
+   8/10 ✗ déjà publiée « GTA 6 va vous surprendre jusqu'à la fin, mais vous n'imaginez pas tout »
+   6/10 ✗ déjà publiée « Content creator gets ‘Grand Theft Auto VI’ onto a pregnancy test »
+   8/10 ✗ déjà publiée « GTA 6 Actor Officially Confirms Receiving Death Threats For a Bizarre  »
+   2/10 ✗ pas une news « GTA 6’s hidden car questline is annoying af: All the locations of Wyma »
+   7/10 ✗ déjà publiée « Every GTA 6 reference in Travis Scott’s new music video, with side-by- »
+   5/10 ✗ trop faible (mini 6) « YouTuber Scott The Woz says GTA 6 would still be “incredible” with a m »
+   2/10 ✗ pas une news « Scan All Peewees Billboard For Some Exclusive Merch In GTA 6 »
+   2/10 ✗ pas une news « GTA 6: Trying To Outrun A Vapid Caracara With A Jeep Gladiator Is Laug »
+GAMING · 4 infos retenues, meilleure : « GTA 6 on PC: VODKA developer ends support for the project » (7/10)
   article · lien Google Actualités non décodé : titre seul
-  ⏭️ article illisible, info écartée : « GTA 6 : des urgentistes demandent à Rockstar de bannir la vi »
-  article · lien Google Actualités non décodé : titre seul
-  ⏭️ article illisible, info écartée : « Rockstar Games a joué des tours aux joueurs de GTA 6 avec de »
-  article · lien Google Actualités non décodé : titre seul
-  ⏭️ article illisible, info écartée : « GTA 6 : les radios du jeu auraient pu être très différentes »
-Gemini : gemini-flash-lite-latest : réponse en 4 s
+  ⏭️ article illisible, info écartée : « GTA 6 on PC: VODKA developer ends support for the project »
+  article · defector.com
+  article · 6000 caractères lus
+  photo · 1 image(s) : 1920x1080
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « Grand Theft Auto VI sports Miami » : rien qui montre vraiment le sujet
+  vidéo · recherche X « sports Miami » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.8 · PAS PROPRE
+  carrousel prêt : « Grand Theft Auto VI intègre des équipes de sport de Miami » (3 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.4 s)
+  reel · 10.0 s · 6 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhVlrEcjzgM/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhVlsVLhKF1/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
