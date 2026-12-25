@@ -9,26 +9,28 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 2Aw446I8zuuY5GrSt, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: cDiURaYJ5yuVu3UIJ, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: EREo0e9J7m4DCsloC, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: d8yRypGzimCNLll8L, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: s2acyOkYhuaG5hs03, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: VCaaVOWQdzxbQ4P8l, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: Tj0lTtjIhLi9iGcWY, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 3oJ2dKgy9m67FbV7o, status: FAILED)."
   }
 }
-0 infos fraîches et jamais traitées (sur 36 lues)
-RAP FR · aucune info fraîche
+1 infos fraîches et jamais traitées (sur 36 lues)
+   4/10 ✗ déjà publiée « ISS - Freestyle Booska P2F ⚡️ »
+RAP FR · 0 infos retenues
+Gemini : gemini-flash-lite-latest : réponse en 1 s
