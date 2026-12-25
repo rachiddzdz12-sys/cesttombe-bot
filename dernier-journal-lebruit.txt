@@ -9,28 +9,42 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: xnRAqjoR4KBBM3AH3, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 6iLtMsNrVSWEoRm2i, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: AYKT9L5kfwPicOIN0, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: GFGeGDTqOASxDGFS9, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: f0uWlG4bbGoOcGlDZ, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: k4er2eChNluMkDklU, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: YFpK7gzqQUmigIRhE, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: iv8awFB8jEkZdmP9y, status: FAILED)."
   }
 }
-1 infos fraîches et jamais traitées (sur 36 lues)
-   4/10 ✗ déjà publiée « ISS - Freestyle Booska P2F ⚡️ »
-RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : réponse en 3 s
+2 infos fraîches et jamais traitées (sur 36 lues)
+   6/10 ✓ « Le casting XXL sur l’album de l’Allemand 😮‍💨 »
+   5/10 ✗ déjà publiée « ISS - Freestyle Booska P2F ⚡️ »
+RAP FR · 1 infos retenues, meilleure : « Le casting XXL sur l’album de l’Allemand 😮‍💨 » (6/10)
+  photo · 1 image(s) : 1080x1375
+  visuels · deezer « L'Allemand » → 6 image(s)
+  vidéo · recherche X « L'Allemand album studio » : rien qui montre vraiment le sujet
+  vidéo · recherche X « L'Allemand studio » : rien qui montre vraiment le sujet
+  vidéo · @lallemand_fficiel : compte introuvable ou trop petit, pas de vidéo officielle
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « Le casting XXL sur l'album de L'Allemand » (3 slides)
+  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.7 s)
+  reel LE BRUIT · 9.9 s · 5 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhX8wHdjT6Z/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhX8xknh2UT/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 3 s
