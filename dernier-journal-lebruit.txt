@@ -2,39 +2,33 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @le.bruit.rap (17 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 6 / 100
+Instagram · posts publiés par l'API sur 24 h : 3 / 100
 Rap · @rap.minute → 12 posts lus
 Rap · @rapfractusofficiel → 12 posts lus
 Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: CfwcEz6ZXFeahFRmA, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: gteZOZgxaQHZ1TLc4, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: vm8hFA0wZicRJTUlj, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: wQXhz2MDRzGzdvWqY, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 0Wk1RBjz2RmNYIZ9q, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: RKhg6ztU6N2s9qxKO, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: sjyHKMBycTxHeI63T, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: RPMztzdwnZL0eGso7, status: FAILED)."
   }
 }
-5 infos fraîches et jamais traitées (sur 36 lues)
-   0/10 ✗ pas une news « (info dans l'image) »
-   0/10 ✗ pas une news « C’est trop cedricdoumbe 🤯🤯🤯 »
-   0/10 ✗ pas une news « La réaction de Cédric Doumbé après sa victoire face à Jake Paul 🤯🤯🤯 »
-   0/10 ✗ pas une news « (info dans l'image) »
-   0/10 ✗ pas une news « 🚨CÉDRIC DOUMBE VIENT DE DÉTRUIRE JAKE PAUL !!! K.O 6ÈME ROUND !!! »
-RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 1 s
+0 infos fraîches et jamais traitées (sur 36 lues)
+RAP FR · aucune info fraîche
