@@ -16,63 +16,59 @@ Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 1 infos
 Web · IGN FRANCE → 5 infos
-Web · JEUXVIDEO.COM → 6 infos
-Web · INSIDER GAMING → 2 infos
+Web · JEUXVIDEO.COM → 5 infos
+Web · INSIDER GAMING → 3 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: vskarLuiY2gckHWUk, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: lRewril1qyItJ7ilJ, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: goKw7ibMhdIb2AS4f, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 0ed6n4F4bZdaNtkz6, status: FAILED)."
   }
 }
-X · @recherche → refus Apify HTTP 400 : {
-  "error": {
-    "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: kha2YzLdtHh17gAww, status: FAILED)."
-  }
-}
-110 infos fraîches et jamais traitées (sur 430 lues)
-   4/10 ✗ pas une news « Travis Scott Teams Up With GTA VI Star Manni L. Perez for New Music Vi »
-   6/10 ✓ « Le développeur Suspect a porté une version non officielle de GTA VI su »
-   6/10 ✗ déjà publiée « Developer Suspect has ported an unofficial GTA VI port to a dedicated  »
-   3/10 ✗ pas une news « Grand Theft Auto 6: Every Gang And Faction, Explained »
-   2/10 ✗ pas une news « Did you get GTA VI for Christmas? Here are eight weird things to do »
-   1/10 ✗ pas une news « Where To Find Non-Lethal Weapons In GTA 6 »
-   2/10 ✗ pas une news « Found GTA 6 Under the Christmas Tree? Don’t Start Playing Before Readi »
-   8/10 ✓ « Take-Two Stock Is Lower Than the Day Before GTA 6 Launch Despite It Ma »
-   8/10 ✗ déjà publiée « Take-Two Stock Is Lower Than the Day Before GTA 6 Launch Despite It Ma »
-   2/10 ✗ pas une news « GTA 6 : où trouver les trois personnes disparues et démasquer le tueur »
-   5/10 ✗ trop faible (mini 6) « Dans un portage non officiel de Grand Theft Auto VI, des joueurs ont c »
-   2/10 ✗ pas une news « The inflatable races and playing GTA 6 at work | Good Day Holiday Show »
-   6/10 ✓ « Tequila 0.6.0 remplace Project Vodka et permet de faire tourner Grand  »
-   6/10 ✗ déjà publiée « Tequila 0.6.0 replaces Project Vodka and runs Grand Theft Auto VI on R »
-   3/10 ✗ pas une news « Can Jason & Lucia Cheat On Each Other in GTA 6? »
-   3/10 ✗ pas une news « Can Jason & Lucia Cheat On Each Other in GTA 6? »
-   5/10 ✗ trop faible (mini 6) « 'GTA 6' has snow, but there's a catch »
-   6/10 ✓ « GTA VI Is Already Running on PC! Conclusions After Launching the Game »
-   6/10 ✓ « Grand Theft Auto VI sur Darner tourne à environ 40 FPS natifs en 4K su »
-   6/10 ✗ déjà publiée « Grand Theft Auto VI on Darner runs at around 40 native FPS at 4K on a  »
-GAMING · 5 infos retenues, meilleure : « Take-Two Stock Is Lower Than the Day Before GTA 6 Launch Despite It Making $3.79 » (8/10)
-  article · aol.com
-  article · 5572 caractères lus
-  photo · 1 image(s) : 1280x960
+107 infos fraîches et jamais traitées (sur 430 lues)
+   8/10 ✓ « Akamai Says It Delivered Nearly 2 Exabytes of GTA 6 While Blocking Doz »
+   8/10 ✗ déjà publiée « Akamai Says It Delivered Nearly 2 Exabytes of GTA 6 While Blocking Doz »
+   4/10 ✗ pas une news « All GTA 6 Chapters Ranked From Worst To Best »
+   4/10 ✗ pas une news « All GTA 6 Chapters Ranked From Worst To Best »
+   7/10 ✓ « Take-Two files SixM trademark, as GTA 6 Online PC mod with same name r »
+   6/10 ✗ déjà publiée « VODKA Creator Ends GTA VI PC Project After Take-Two Notice »
+   5/10 ✗ trop faible (mini 6) « Developer CNF has released new screenshots of the Grand Theft Auto VI  »
+   2/10 ✗ pas une news « GTA 6 Phone Apps: How to Unlock Every One for Jason and Lucia »
+   6/10 ✓ « New Rockstar Trademark Hints at Major GTA 6 Online Features »
+   7/10 ✓ « Mallory Wu Kept GTA 6 Secret for Six Years and Doubled for Its Two Lea »
+   7/10 ✗ déjà publiée « Mallory Wu Body-Doubled for Lucia and Jason in GTA 6 on Top of Playing »
+   3/10 ✗ pas une news « Your GTA 6 Ultimate Edition Guide: First Chapter Bonuses Revealed! »
+   1/10 ✗ pas une news « GRAND THEFT AUTO VI - YouTube »
+   3/10 ✗ pas une news « En 2026, ce trentenaire achète une PS5 uniquement pour GTA 6 et retrou »
+   3/10 ✗ pas une news « Guide GTA 6 : tous les gangs et factions de Leonida expliqués (territo »
+   2/10 ✗ pas une news « KPop Demon Hunters Meets GTA 6 In New Open-World Game Coming January 2 »
+   2/10 ✗ pas une news « MakeUseOf's best of 2026: wonderful headphones, incredible wearables,  »
+   4/10 ✗ pas une news « GTA 6's Combat Looks Like A Blast »
+   5/10 ✗ trop faible (mini 6) « Le développeur Suspect a porté une version non officielle de GTA VI su »
+   5/10 ✗ déjà publiée « Developer Suspect has ported an unofficial GTA VI port to a dedicated  »
+GAMING · 4 infos retenues, meilleure : « Akamai Says It Delivered Nearly 2 Exabytes of GTA 6 While Blocking Dozens of DDo » (8/10)
+  article · gtaboom.com
+  article · 4801 caractères lus
+  photo · 1 image(s) : 1920x1080
+  contexte · 1 complément(s) : GTA BOOM
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche « GTA 6 gameplay » trop vague : pas de vidéo
+  vidéo · recherche X « Akamai GTA 6 launch traffic » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Akamai launch » : rien qui montre vraiment le sujet
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.6 · PAS PROPRE
-  carrousel prêt : « Take-Two en baisse malgré le lancement record de GTA 6 » (5 slides)
+  couverture · photo1 · zoom 1.8 · PAS PROPRE
+  carrousel prêt : « GTA 6 a généré 2 exaoctets de données au lancement » (5 slides)
   voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (11.2 s)
-  voix · 11.2 s → accélérée ×1.02 (11.0 s)
+  voix · Gemini (Aoede) (11.3 s)
+  voix · 11.3 s → accélérée ×1.03 (11.0 s)
   reel · 12.6 s · 8 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhYYSI7H1bV/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhYYTp9Rq62/
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhYptwDj07o/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhYpv-6uU9p/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 4 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 4 s · gemini-flash-lite-latest : réponse en 2 s · texte sans accents ou sans apostrophes : réécriture demandée · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3-flash-preview : réponse en 9 s
