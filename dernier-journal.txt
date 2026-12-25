@@ -6,7 +6,7 @@ Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → HTTP 429
+Web · GOOGLE NEWS → 100 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -16,57 +16,63 @@ Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 1 infos
 Web · IGN FRANCE → 5 infos
-Web · JEUXVIDEO.COM → 8 infos
-Web · INSIDER GAMING → 3 infos
+Web · JEUXVIDEO.COM → 6 infos
+Web · INSIDER GAMING → 2 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: YjOvmpdgqzVBlGedf, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: vskarLuiY2gckHWUk, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: F3Saite01TaRmgmvg, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: goKw7ibMhdIb2AS4f, status: FAILED)."
   }
 }
-62 infos fraîches et jamais traitées (sur 333 lues)
-   0/10 ✗ pas une news « GTA 6 : voici comment semer les policiers sans perdre votre butin »
-   5/10 ✗ trop faible (mini 6) « Un nouveau mod open-source a permis d'accélérer les temps de chargemen »
-   4/10 ✗ trop faible (mini 6) « GTA 6 PC : VODKA ferme, Jaxe vise les Radeon RX 400/500 »
-   3/10 ✗ pas une news « Best of beauté : Bella Hadid, visage d’un futur best-seller, GTA VI s’ »
-   6/10 ✓ « GTA 6 pourrait devenir le dernier jeu à être créé à 90 % par des humai »
-   7/10 ✓ « GTA 6 : la vérité sur les 5 nouveaux chapitres »
-   0/10 ✗ pas une news « Here's the best way to play through every chapter in GTA 6 »
-   5/10 ✗ trop faible (mini 6) « Jaxe v2026.12.24.2 a lancé le portage de GTA VI sur cartes graphiques. »
-   6/10 ✓ « Une version PC non officielle de Grand Theft Auto VI avec DLSS 5 surpa »
-   0/10 ✗ pas une news « GTA 6 : comment affronter Satan et récupérer le fusil à pompe Hellspaw »
-   7/10 ✗ déjà publiée « Manni L. Perez revient dans le rôle de Lucia dans un nouveau clip de G »
-   6/10 ✓ « GTA 6 : cette activité inattendue attire même les non-joueurs »
-   0/10 ✗ pas une news « Bloqué dans GTA 6 ? Tous nos guides, astuces et secrets réunis au même »
-   5/10 ✗ trop faible (mini 6) « Le portage CNF de Grand Theft Auto VI a atteint plus de 40 FPS en 4K n »
-   7/10 ✓ « GTA 6 : l’actrice de Mandy réagit au succès viral de son personnage »
-   8/10 ✓ « GTA 6 : une extension en préparation ? Ce que l’on sait vraiment »
-   5/10 ✗ trop faible (mini 6) « Jacqueline, 82, Gets Her Own Xbox for GTA 6 After Asking for a Console »
-   6/10 ✓ « GTA Online Christmas Week 2 Adds a Claimable Clique and Keeps the Free »
-   7/10 ✗ déjà publiée « GTA 6 : Manni L. Perez retrouve Lucia chez Travis Scott »
-   0/10 ✗ pas une news « GTA 6 : comment affronter Satan et récupérer le fusil à pompe Hellspaw »
-GAMING · 7 infos retenues, meilleure : « GTA 6 : une extension en préparation ? Ce que l’on sait vraiment » (8/10)
-  article · fr.cnet.com
-  article · 2861 caractères lus
-  photo · 1 image(s) : 1200x675
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: kha2YzLdtHh17gAww, status: FAILED)."
+  }
+}
+110 infos fraîches et jamais traitées (sur 430 lues)
+   4/10 ✗ pas une news « Travis Scott Teams Up With GTA VI Star Manni L. Perez for New Music Vi »
+   6/10 ✓ « Le développeur Suspect a porté une version non officielle de GTA VI su »
+   6/10 ✗ déjà publiée « Developer Suspect has ported an unofficial GTA VI port to a dedicated  »
+   3/10 ✗ pas une news « Grand Theft Auto 6: Every Gang And Faction, Explained »
+   2/10 ✗ pas une news « Did you get GTA VI for Christmas? Here are eight weird things to do »
+   1/10 ✗ pas une news « Where To Find Non-Lethal Weapons In GTA 6 »
+   2/10 ✗ pas une news « Found GTA 6 Under the Christmas Tree? Don’t Start Playing Before Readi »
+   8/10 ✓ « Take-Two Stock Is Lower Than the Day Before GTA 6 Launch Despite It Ma »
+   8/10 ✗ déjà publiée « Take-Two Stock Is Lower Than the Day Before GTA 6 Launch Despite It Ma »
+   2/10 ✗ pas une news « GTA 6 : où trouver les trois personnes disparues et démasquer le tueur »
+   5/10 ✗ trop faible (mini 6) « Dans un portage non officiel de Grand Theft Auto VI, des joueurs ont c »
+   2/10 ✗ pas une news « The inflatable races and playing GTA 6 at work | Good Day Holiday Show »
+   6/10 ✓ « Tequila 0.6.0 remplace Project Vodka et permet de faire tourner Grand  »
+   6/10 ✗ déjà publiée « Tequila 0.6.0 replaces Project Vodka and runs Grand Theft Auto VI on R »
+   3/10 ✗ pas une news « Can Jason & Lucia Cheat On Each Other in GTA 6? »
+   3/10 ✗ pas une news « Can Jason & Lucia Cheat On Each Other in GTA 6? »
+   5/10 ✗ trop faible (mini 6) « 'GTA 6' has snow, but there's a catch »
+   6/10 ✓ « GTA VI Is Already Running on PC! Conclusions After Launching the Game »
+   6/10 ✓ « Grand Theft Auto VI sur Darner tourne à environ 40 FPS natifs en 4K su »
+   6/10 ✗ déjà publiée « Grand Theft Auto VI on Darner runs at around 40 native FPS at 4K on a  »
+GAMING · 5 infos retenues, meilleure : « Take-Two Stock Is Lower Than the Day Before GTA 6 Launch Despite It Making $3.79 » (8/10)
+  article · aol.com
+  article · 5572 caractères lus
+  photo · 1 image(s) : 1280x960
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « Grand Theft Auto VI Niko Bellic » : rien qui montre vraiment le sujet
-  vidéo · recherche X « Niko Bellic » : rien qui montre vraiment le sujet
+  vidéo · recherche « GTA 6 gameplay » trop vague : pas de vidéo
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.12 · propre
-  carrousel prêt : « GTA 6 : des extensions et Niko Bellic envisagés » (5 slides)
-  voix · contrôle OK (95%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (8.5 s)
-  reel · 10.1 s · 6 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhYHDiPGmaK/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhYHGdZB_i0/
+  couverture · photo1 · zoom 1.6 · PAS PROPRE
+  carrousel prêt : « Take-Two en baisse malgré le lancement record de GTA 6 » (5 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (11.2 s)
+  voix · 11.2 s → accélérée ×1.02 (11.0 s)
+  reel · 12.6 s · 8 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhYYSI7H1bV/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhYYTp9Rq62/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 5 s
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 4 s · gemini-flash-lite-latest : réponse en 2 s

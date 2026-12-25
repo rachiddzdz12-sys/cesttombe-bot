@@ -1,1 +1,55 @@
-Pas de post : dernier post il y a 89 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (17 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 3 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: HhlAOKBKTUcLOOJvA, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 6JRcb0kY9sK1TaZma, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: aDNe4uwNnPGBaXfxq, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: W0wdx8kzUbEK5xDT3, status: FAILED)."
+  }
+}
+4 infos fraîches et jamais traitées (sur 36 lues)
+   8/10 ✓ « Internet réagit à « Code Noir » de Gazo et Freeze Corleone 💿 »
+   2/10 ✗ pas une news « « Ça, c’est des musiques qui te donnent envie de faire des bêtises » 👊 »
+   0/10 ✗ pas une news « Gagne une JACKET + 1 autre pièce au choix de la marque SIDE ARTS ❄️ »
+   7/10 ✗ déjà publiée « ISS - Freestyle Booska P2F ⚡️ »
+RAP FR · 1 infos retenues, meilleure : « Internet réagit à « Code Noir » de Gazo et Freeze Corleone 💿 » (8/10)
+  photo · 1 image(s) : 1080x1375
+  contexte · 3 complément(s) : @RAP.MINUTE, Deezer (officiel)
+  visuels · deezer « Gazo » → 5 image(s)
+  vidéo · recherche X « Gazo Freeze Corleone Palantir clip » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Gazo Freeze » : rien qui montre vraiment le sujet
+  vidéo · officielle @gazo_officiel (https://www.instagram.com/reel/DhQiclromU5/)
+  vidéo · téléchargée (18 s, 2 Mo)
+  vidéo · 18 images analysées, texte incrusté sur 7
+  couverture LE BRUIT · video@0s · haut
+  carrousel prêt : « Gazo et Freeze Corleone sortent l'album Code Noir » (5 slides)
+  voix · contrôle OK (95%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (10.1 s)
+  reel LE BRUIT · 12.7 s · 5 plans · vidéo de la source en fond (cadre, 12.7 s) · voix + son de la vidéo
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhYYuuemutS/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhYYwrLtuqx/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 4 s · gemini-flash-lite-latest : réponse en 5 s
