@@ -1,1 +1,73 @@
-Pas de post : dernier post il y a 118 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (22 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 4 infos
+Web · INSIDER GAMING → 3 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: seCW1aPZpGw4wUhRw, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: jgm8vDjbQQJetv7Na, status: FAILED)."
+  }
+}
+77 infos fraîches et jamais traitées (sur 430 lues)
+   7/10 ✓ « À 82 ans, Jacqueline rêvait d’une PlayStation pour jouer à GTA 6, Micr »
+   8/10 ✓ « GTA 6 : SixM, le successeur de FiveM pour le roleplay ? »
+   7/10 ✓ « Une comparaison entre GTA 6 (versions 2021 et 2026) révèle une refonte »
+   5/10 ✗ trop faible (mini 6) « A comparison of GTA 6 2021 and 2026 reveals a major overhaul of Lucia' »
+   3/10 ✗ pas une news « Is the GTA VI NFT Scam Mission a Joke or a Warning? »
+   1/10 ✗ pas une news « Grand Theft Auto VI – Where to Find Emilio’s Lectro »
+   7/10 ✗ déjà publiée « GTA 6 : Boobie Ike déplaît aux joueurs, son acteur reçoit des menaces »
+   2/10 ✗ pas une news « These Grocery Getters In GTA 6 Can Make The Cops Eat Dust In A Pursuit »
+   1/10 ✗ pas une news « Grand Theft Auto VI – Where to Find Dwnply’s Schutzen »
+   7/10 ✗ déjà publiée « Un acteur de GTA VI visé par des menaces de mort à cause de son person »
+   5/10 ✗ trop faible (mini 6) « Shinji Mikami (Resident Evil) a tellement aimé GTA 3 qu'il a convaincu »
+   1/10 ✗ pas une news « Playtime - Games, How to get Marc Marquez's Ducati in GTA 6 »
+   6/10 ✗ déjà publiée « GTA 6 sur PC : VODKA jette l’éponge »
+   3/10 ✗ pas une news « GTA 6 : ces chansons qui donnent une autre dimension aux missions »
+   7/10 ✓ « NVIDIA DLSS 5 transforme les banlieues nuageuses de Grand Theft Auto V »
+   5/10 ✗ trop faible (mini 6) « NVIDIA DLSS 5 turns Grand Theft Auto VI's cloudy suburbs into a real-w »
+   7/10 ✓ « An unofficial PC port of GTA 6 turned 6 FPS on a GeForce RTX 5060 8GB  »
+   6/10 ✓ « GTA 6 Mission Replay Restored by Modder Speclizer »
+   6/10 ✓ « An unofficial port of GTA VI from developer CNF delivers 90 FPS on a G »
+   7/10 ✗ déjà publiée « Akamai Delivered Nearly 2 Exabytes of GTA 6 at Launch »
+   3/10 ✗ trop faible (mini 9) « EA Sports FC 27 dévoile la seconde équipe Winter Wildcards »
+GAMING · 7 infos retenues, meilleure : « GTA 6 : SixM, le successeur de FiveM pour le roleplay ? » (8/10)
+  article · xboxygen.com
+  article · 2749 caractères lus
+  photo · 1 image(s) : 1280x720
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 SixM roleplay » : rien qui montre vraiment le sujet
+  vidéo · recherche X « SixM roleplay » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.12 · propre
+  carrousel prêt : « Take-Two dépose la marque SixM pour GTA 6 » (4 slides)
+  voix · contrôle OK (94%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.0 s)
+  reel · 10.6 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhaJopMj-7K/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhaJqYgRmxu/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : réponse en 27 s · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 2 s
