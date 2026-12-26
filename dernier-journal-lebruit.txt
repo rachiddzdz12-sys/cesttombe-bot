@@ -9,29 +9,26 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: IVDXJDN2zvkX0npQ7, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 3vZ9gBCmEAIidVk9o, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: qavrz95eFq3nW2MKu, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: vHIRp5ylKX916PEyr, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: PbdwKhc5dbk5V0nrV, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: MuyJThJvgNMXCEer9, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 4gT9gSkSgRCkywbUc, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: hhwVrSRWBt07F8HL6, status: FAILED)."
   }
 }
-2 infos fraîches et jamais traitées (sur 36 lues)
-   0/10 ✗ pas une news « 3000€ de cadeaux à gagner dans notre Calendrier de l’Avent cette année »
-   4/10 ✗ pas une news « Archives 2026 : la rencontre entre IShowSpeed et El Grande Toto 🇲🇦 »
-RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : réponse en 4 s
+0 infos fraîches et jamais traitées (sur 36 lues)
+RAP FR · aucune info fraîche
