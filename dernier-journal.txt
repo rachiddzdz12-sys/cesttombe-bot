@@ -23,52 +23,56 @@ Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: lRewril1qyItJ7ilJ, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: vylPi1oRXsI6dRs3T, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 0ed6n4F4bZdaNtkz6, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: CRMmLzogSecMDxhQA, status: FAILED)."
   }
 }
-107 infos fraîches et jamais traitées (sur 430 lues)
-   8/10 ✓ « Akamai Says It Delivered Nearly 2 Exabytes of GTA 6 While Blocking Doz »
-   8/10 ✗ déjà publiée « Akamai Says It Delivered Nearly 2 Exabytes of GTA 6 While Blocking Doz »
-   4/10 ✗ pas une news « All GTA 6 Chapters Ranked From Worst To Best »
-   4/10 ✗ pas une news « All GTA 6 Chapters Ranked From Worst To Best »
-   7/10 ✓ « Take-Two files SixM trademark, as GTA 6 Online PC mod with same name r »
-   6/10 ✗ déjà publiée « VODKA Creator Ends GTA VI PC Project After Take-Two Notice »
-   5/10 ✗ trop faible (mini 6) « Developer CNF has released new screenshots of the Grand Theft Auto VI  »
-   2/10 ✗ pas une news « GTA 6 Phone Apps: How to Unlock Every One for Jason and Lucia »
-   6/10 ✓ « New Rockstar Trademark Hints at Major GTA 6 Online Features »
-   7/10 ✓ « Mallory Wu Kept GTA 6 Secret for Six Years and Doubled for Its Two Lea »
-   7/10 ✗ déjà publiée « Mallory Wu Body-Doubled for Lucia and Jason in GTA 6 on Top of Playing »
-   3/10 ✗ pas une news « Your GTA 6 Ultimate Edition Guide: First Chapter Bonuses Revealed! »
-   1/10 ✗ pas une news « GRAND THEFT AUTO VI - YouTube »
-   3/10 ✗ pas une news « En 2026, ce trentenaire achète une PS5 uniquement pour GTA 6 et retrou »
-   3/10 ✗ pas une news « Guide GTA 6 : tous les gangs et factions de Leonida expliqués (territo »
-   2/10 ✗ pas une news « KPop Demon Hunters Meets GTA 6 In New Open-World Game Coming January 2 »
-   2/10 ✗ pas une news « MakeUseOf's best of 2026: wonderful headphones, incredible wearables,  »
-   4/10 ✗ pas une news « GTA 6's Combat Looks Like A Blast »
-   5/10 ✗ trop faible (mini 6) « Le développeur Suspect a porté une version non officielle de GTA VI su »
-   5/10 ✗ déjà publiée « Developer Suspect has ported an unofficial GTA VI port to a dedicated  »
-GAMING · 4 infos retenues, meilleure : « Akamai Says It Delivered Nearly 2 Exabytes of GTA 6 While Blocking Dozens of DDo » (8/10)
-  article · gtaboom.com
-  article · 4801 caractères lus
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: se1mfOOdusV9AWuwT, status: FAILED)."
+  }
+}
+85 infos fraîches et jamais traitées (sur 430 lues)
+   6/10 ✗ déjà publiée « GTA 6 sur PC : VODKA jette l’éponge »
+   5/10 ✗ trop faible (mini 6) « GTA VI sur les Smart TV Samsung »
+   2/10 ✗ pas une news « Best PS5 Games: GTA VI, Astro Bot, Tekken 8 and More »
+   6/10 ✓ « GTA 6 : ces chansons qui donnent une autre dimension aux missions »
+   5/10 ✗ trop faible (mini 6) « GTA 6 : pourquoi l’histoire des cinq chapitres supplémentaires gratuit »
+   6/10 ✓ « NVIDIA DLSS 5 transforme les banlieues nuageuses de Grand Theft Auto V »
+   6/10 ✗ déjà publiée « NVIDIA DLSS 5 turns Grand Theft Auto VI's cloudy suburbs into a real-w »
+   5/10 ✗ trop faible (mini 6) « Un portage non officiel de GTA 6 sur PC a permis d'atteindre 84 FPS su »
+   5/10 ✗ déjà publiée « An unofficial PC port of GTA 6 turned 6 FPS on a GeForce RTX 5060 8GB  »
+   6/10 ✓ « GTA 6 Mission Replay Restored by Modder Speclizer »
+   8/10 ✓ « Former Rockstar Dev Says GTA VI May Be Last 90% Human-Built Game »
+   5/10 ✗ trop faible (mini 6) « Is the SixM beta official? No, the GTA 6 multiplayer mods using the na »
+   5/10 ✗ trop faible (mini 6) « Un portage non officiel de GTA VI réalisé par le développeur CNF offre »
+   5/10 ✗ déjà publiée « An unofficial port of GTA VI from developer CNF delivers 90 FPS on a G »
+   4/10 ✗ trop faible (mini 6) « South Florida native lends voice to ‘Grand Theft Auto VI’ »
+   4/10 ✗ trop faible (mini 6) « Voice of GTA VI character Arlo talks to Local 10 News »
+   7/10 ✗ déjà publiée « Akamai Delivered Nearly 2 Exabytes of GTA 6 at Launch »
+   5/10 ✗ trop faible (mini 6) « “I wouldn’t give money to Rockstar”: Blogger points out inconsistencie »
+   6/10 ✓ « What is SixM? Take-Two's new trademark fuels GTA 6 Online talk, but no »
+   2/10 ✗ pas une news « Micro Theft ESP32 is the perfect game for tinkerers who have GTA 6 FOM »
+GAMING · 5 infos retenues, meilleure : « Former Rockstar Dev Says GTA VI May Be Last 90% Human-Built Game » (8/10)
+  article · a90skid.com
+  article · 2643 caractères lus
   photo · 1 image(s) : 1920x1080
-  contexte · 1 complément(s) : GTA BOOM
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « Akamai GTA 6 launch traffic » : rien qui montre vraiment le sujet
-  vidéo · recherche X « Akamai launch » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Rockstar Games office GTA 6 development » : rien qui montre vraiment le sujet
+  vidéo · recherche X « office development » : rien qui montre vraiment le sujet
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.8 · PAS PROPRE
-  carrousel prêt : « GTA 6 a généré 2 exaoctets de données au lancement » (5 slides)
-  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (11.3 s)
-  voix · 11.3 s → accélérée ×1.03 (11.0 s)
-  reel · 12.6 s · 8 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhYptwDj07o/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhYpv-6uU9p/
+  couverture · photo1 · zoom 1.25 · propre
+  carrousel prêt : « GTA 6 sera le dernier jeu fait à 90 pour cent par des humains » (4 slides)
+  voix · contrôle OK (94%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (7.2 s)
+  reel · 8.8 s · 5 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhZ4aGej9S9/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhZ4htjqbSX/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 4 s · gemini-flash-lite-latest : réponse en 2 s · texte sans accents ou sans apostrophes : réécriture demandée · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3-flash-preview : réponse en 9 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
