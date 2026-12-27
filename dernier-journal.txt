@@ -1,1 +1,74 @@
-Pas de post : dernier post il y a 77 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (23 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 1 infos
+Web · INSIDER GAMING → 1 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: gHZyBPIOUwf2ukgo2, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: XoO23RsgGXvpu8riu, status: FAILED)."
+  }
+}
+64 infos fraîches et jamais traitées (sur 325 lues)
+   0/10 ✗ pas une news « Where To Find The Christmas House And Boat In GTA 6 »
+   6/10 ✓ « One GTA 6 Story Mission is a Certified 10/10 (And Seven Are 9.9/10s) »
+   5/10 ✗ trop faible (mini 6) « GTA 6 Player Makes An Incredibly Unnerving Discovery in Chapter 2 »
+   0/10 ✗ pas une news « The best games like GTA 6 that you can play right now »
+   0/10 ✗ pas une news « The best games like GTA 6 that you can play right now »
+   0/10 ✗ pas une news « Where to Get Adrenaline in GTA 6 – Best Farming Location »
+   6/10 ✓ « My GTA 6 ending had me questioning everything - this is why it’s so pe »
+   0/10 ✗ pas une news « GTA 6: How many cars can you own and can you buy a house? »
+   7/10 ✗ déjà publiée « GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims »
+   7/10 ✗ déjà publiée « GTA 6 Update Has Secretly Fixed Vignette Effect, Dataminer Claims »
+   6/10 ✓ « 'GTA VI' Star Manni L. Perez 'Grateful' for How Much Life Changed in 2 »
+   7/10 ✓ « New GTA 6 Online Feature Would Be a Game-Changer »
+   8/10 ✗ déjà publiée « ER Doctors Urge Rockstar to Ban Hospital Violence in Grand Theft Auto  »
+   7/10 ✓ « 'GTA 6' star shares harsh opinion about grown men playing video games »
+   7/10 ✗ déjà publiée « GTA 6 Online Crossplay Rumour for PS5 and Xbox Hits a Snag as All Four »
+   6/10 ✗ déjà publiée « Fewer Than 1 in 5 Tracked PS5 Players Have Finished GTA 6 More Than Fi »
+   6/10 ✗ déjà publiée « Fewer Than 1 in 5 Tracked PS5 Players Have Finished GTA 6 More Than Fi »
+   0/10 ✗ pas une news « [Review] GTA 6 Gyms: When a Trip Across Vice City Is Worth It »
+   0/10 ✗ pas une news « [Review] GTA 6 Ultimate Edition: The Buggy Steals the Show from the Ch »
+   0/10 ✗ pas une news « GTA 6 JoySystem: Why Game Night With Cal Is Cut Short »
+   5/10 ✗ trop faible (mini 9) « Was 2026 the biggest year in gaming to date? »
+GAMING · 5 infos retenues, meilleure : « New GTA 6 Online Feature Would Be a Game-Changer » (7/10)
+  article · opencritic.com
+  article · 1211 caractères lus
+  photo · 1 image(s) : 1600x900
+  contexte · 2 complément(s) : GTABASE, ROCKSTAR INTEL
+  visuels · steam « Grand Theft Auto VI » → 3 image(s)
+  vidéo · recherche X « GTA 6 Online marketplace leak » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Online marketplace » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Un marché en ligne prévu dans GTA 6 » (4 slides)
+  voix · contrôle OK (100%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (6.6 s)
+  reel · 8.3 s · 5 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhdNZahib5h/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhdNb6kqRIe/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 2 s · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 6 s
