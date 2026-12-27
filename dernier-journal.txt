@@ -1,1 +1,72 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (22 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 1 infos
+Web · INSIDER GAMING → 9 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: PjuL0evOJzmTml5Ln, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: WEJGfhielhUWUrdej, status: FAILED)."
+  }
+}
+61 infos fraîches et jamais traitées (sur 333 lues)
+   6/10 ✓ « GTA: San Andreas gets a free GTA 6-style overhaul with features even R »
+   7/10 ✗ déjà publiée « GTA 6 PC port VODKA shuts down, leaving PC and Steam gamers still wait »
+   6/10 ✗ déjà publiée « GTA 6 PC players are still waiting, but one YouTuber has found a way t »
+   7/10 ✓ « What did Michael Jai White say about video games? The GTA 6 actor call »
+   8/10 ✓ « GTA 6's $3.79B Day One Tops IBTimes 2026 List »
+   7/10 ✗ déjà publiée « Michael Jai White starred in game of the year GTA 6, now he says playi »
+   5/10 ✗ trop faible (mini 6) « The absence of genuine sex workers in GTA 6: An explanation of Rocksta »
+   5/10 ✗ trop faible (mini 6) « The $999 GeForce RTX 2080 Ti graphics card confidently maintains 71 FP »
+   6/10 ✓ « CNF's unofficial GTA VI port delivers 64 FPS in native 4K with DLAA on »
+   7/10 ✗ déjà publiée « "Unacceptable": ACEP asks Rockstar to remove hospital violence from GT »
+   6/10 ✓ « The developers of Vodka Continued 1.1.2-beta.2 have accelerated GTA VI »
+   7/10 ✗ déjà publiée « ER Doctors Ask Rockstar to Ban Hospital Violence in 'GTA 6' »
+   3/10 ✗ pas une news « Eclipse glasses to Grand Theft Auto VI – what we bought in 2026 »
+   8/10 ✓ « Accusé de triche sur son défi platine de GTA VI, Michou répond aux cri »
+   7/10 ✓ « GTA 6 Online promet d'être énorme, tout simplement. A quoi s'attendre  »
+   8/10 ✗ déjà publiée « Iran bans GTA VI over drug use, sexual content and "unconventional rel »
+   3/10 ✗ pas une news « Justin Smirlies: After playing ‘Grand Theft Auto’ for 25 years, I’ve g »
+   6/10 ✗ déjà publiée « GTA 6’s Latest Patch Hides a New Customization Option in Its Settings »
+   6/10 ✓ « GTA 6 Players Need to Circle January 4 on Their Calendars »
+   2/10 ✗ pas une news « All Bulletproof Car Locations In GTA 6 & Where To Find Them »
+GAMING · 8 infos retenues, meilleure : « GTA 6's $3.79B Day One Tops IBTimes 2026 List » (8/10)
+  article · shattered.io
+  article · 6000 caractères lus
+  photo · 1 image(s) : 1440x810
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche « Grand Theft Auto VI gameplay trailer » trop vague : pas de vidéo
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.4 · propre
+  carrousel prêt : « GTA 6 atteint 3,79 milliards de dollars de ventes » (4 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (13.5 s)
+  voix · 13.5 s → accélérée ×1.22 (11.1 s)
+  reel · 12.7 s · 8 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhcuQ__DkeD/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhcuXPKOFax/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : réponse en 5 s
