@@ -1,1 +1,78 @@
-Pas de post : dernier post il y a 29 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (22 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 1 infos
+Web · INSIDER GAMING → 1 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: slQUhjFZGjbfEemRM, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: rBrEIeJwpH3i7j8mR, status: FAILED)."
+  }
+}
+113 infos fraîches et jamais traitées (sur 425 lues)
+   2/10 ✗ pas une news « GTA 6, comment le choix du tatouage redessine la carte de Leonida »
+   2/10 ✗ pas une news « GTA 6, pourquoi le mini-golf compte plus que les grands parcours »
+   2/10 ✗ pas une news « GTA 6, pourquoi les stands de rue échappent parfois au compteur »
+   1/10 ✗ pas une news « GTA 6, comment réussir les vols sur la tranche à Vice City »
+   5/10 ✗ trop faible (mini 6) « GTA 6, ce que cachent les trois photos de Port Gellhorn »
+   5/10 ✗ trop faible (mini 6) « GTA 6, ce que les 25 gares racontent de la place de Vice City »
+   1/10 ✗ pas une news « GTA 6, où scanner les cinq affiches des playlists cachées »
+   8/10 ✗ déjà publiée « Rockstar faces pressure to remove hospital violence from GTA 6 after m »
+   8/10 ✓ « « Il n'y aura plus jamais rien de tel » : GTA 6 pourrait bien marquer  »
+   8/10 ✓ « GTA 6 Story DLC Rumors: Five New Chapters In Early 2027 »
+   3/10 ✗ pas une news « GTA 6: When your lawyer is sus »
+   6/10 ✓ « GTA 6: Rockstar Explains Why You Can't Cheat on Lucia »
+   8/10 ✓ « Modder Shrinks Xbox Series S Into Coat Pocket Handheld Running GTA VI »
+   7/10 ✓ « GTA VI has flowers, feelings and a female lead. Some gamers are furiou »
+   6/10 ✓ « 2026 Video Game News Recap: GTA VI, EA, Layoffs »
+   7/10 ✓ « Le lanceur Suspect 3.0.0 mis à jour transforme le portage amateur de G »
+   7/10 ✗ déjà publiée « The updated Suspect 3.0.0 launcher turns the fan-made GTA VI port into »
+   6/10 ✗ déjà publiée « GTA 6 patch adds a long-requested vignette option, but it’s hidden fro »
+   8/10 ✗ déjà publiée « 38,000 Doctors Demand Rockstar Ban Violence Inside GTA 6 Hospitals »
+   6/10 ✓ « The GTA 6 Map Is Absolutely Huge »
+   8/10 ✗ déjà publiée « Take-Two Files a SixM Trademark for Multiplayer Mod and Server Softwar »
+GAMING · 8 infos retenues, meilleure : « « Il n'y aura plus jamais rien de tel » : GTA 6 pourrait bien marquer la fin d'u » (8/10)
+  article · jeuxvideo.com
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « « Il n'y aura plus jamais rien de tel » : GTA 6 pourrait bie »
+  article · tech.yahoo.com
+  article · 3488 caractères lus
+  photo · 1 image(s) : 1200x675
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 Jason Lucia Leonida map » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Jason Lucia » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · PAS PROPRE
+  slide 3 · photo5 : pas de zone parfaitement propre
+  carrousel prêt : « GTA 6 : rumeur d'un DLC solo avec cinq chapitres » (4 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (11.4 s)
+  voix · 11.4 s → accélérée ×1.04 (11.0 s)
+  reel · 12.6 s · 8 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dhdvoz-jTUx/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dhdvq7jqvua/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : réponse en 2 s
