@@ -15,64 +15,67 @@ Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 2 infos
-Web · IGN FRANCE → 5 infos
-Web · JEUXVIDEO.COM → 1 infos
+Web · IGN FRANCE → 6 infos
+Web · JEUXVIDEO.COM → 2 infos
 Web · INSIDER GAMING → 1 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: slQUhjFZGjbfEemRM, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: cs5eCt6UgLYW2u0qM, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: rBrEIeJwpH3i7j8mR, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: eRedCgSBQvufPn5cY, status: FAILED)."
   }
 }
-113 infos fraîches et jamais traitées (sur 425 lues)
-   2/10 ✗ pas une news « GTA 6, comment le choix du tatouage redessine la carte de Leonida »
-   2/10 ✗ pas une news « GTA 6, pourquoi le mini-golf compte plus que les grands parcours »
-   2/10 ✗ pas une news « GTA 6, pourquoi les stands de rue échappent parfois au compteur »
-   1/10 ✗ pas une news « GTA 6, comment réussir les vols sur la tranche à Vice City »
-   5/10 ✗ trop faible (mini 6) « GTA 6, ce que cachent les trois photos de Port Gellhorn »
-   5/10 ✗ trop faible (mini 6) « GTA 6, ce que les 25 gares racontent de la place de Vice City »
-   1/10 ✗ pas une news « GTA 6, où scanner les cinq affiches des playlists cachées »
-   8/10 ✗ déjà publiée « Rockstar faces pressure to remove hospital violence from GTA 6 after m »
-   8/10 ✓ « « Il n'y aura plus jamais rien de tel » : GTA 6 pourrait bien marquer  »
-   8/10 ✓ « GTA 6 Story DLC Rumors: Five New Chapters In Early 2027 »
-   3/10 ✗ pas une news « GTA 6: When your lawyer is sus »
-   6/10 ✓ « GTA 6: Rockstar Explains Why You Can't Cheat on Lucia »
-   8/10 ✓ « Modder Shrinks Xbox Series S Into Coat Pocket Handheld Running GTA VI »
-   7/10 ✓ « GTA VI has flowers, feelings and a female lead. Some gamers are furiou »
-   6/10 ✓ « 2026 Video Game News Recap: GTA VI, EA, Layoffs »
-   7/10 ✓ « Le lanceur Suspect 3.0.0 mis à jour transforme le portage amateur de G »
-   7/10 ✗ déjà publiée « The updated Suspect 3.0.0 launcher turns the fan-made GTA VI port into »
-   6/10 ✗ déjà publiée « GTA 6 patch adds a long-requested vignette option, but it’s hidden fro »
-   8/10 ✗ déjà publiée « 38,000 Doctors Demand Rockstar Ban Violence Inside GTA 6 Hospitals »
-   6/10 ✓ « The GTA 6 Map Is Absolutely Huge »
-   8/10 ✗ déjà publiée « Take-Two Files a SixM Trademark for Multiplayer Mod and Server Softwar »
-GAMING · 8 infos retenues, meilleure : « « Il n'y aura plus jamais rien de tel » : GTA 6 pourrait bien marquer la fin d'u » (8/10)
-  article · jeuxvideo.com
-  article · 0 caractères lus
-  ⏭️ article illisible, info écartée : « « Il n'y aura plus jamais rien de tel » : GTA 6 pourrait bie »
-  article · tech.yahoo.com
-  article · 3488 caractères lus
-  photo · 1 image(s) : 1200x675
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: rVo0mBEsN4phwaFnY, status: FAILED)."
+  }
+}
+114 infos fraîches et jamais traitées (sur 427 lues)
+   7/10 ✓ « Best Video Games of 2026: GTA VI Wins 7 Awards »
+   6/10 ✓ « “GTA 6 Online“ : quelles sont les rumeurs du mode multijoueurs ? »
+   8/10 ✗ déjà publiée « Les urgentistes américains demandent à Rockstar de retirer la violence »
+   8/10 ✗ déjà publiée « Les urgentistes américain demandent à Rockstar de retirer la violence  »
+   6/10 ✓ « GTA 6 13 Different Endings: Factors That Could Ruin Your Best Choice a »
+   8/10 ✓ « GTA VI : le jeu de tous les records arrive sur les TV Samsung, sans co »
+   2/10 ✗ pas une news « How to get Nagasaki Street Blazer in GTA 6? (quad bike location) »
+   5/10 ✗ trop faible (mini 6) « GTA VI et le marketing de la malbouffe : les marques de restauration r »
+   8/10 ✓ « GTA 6 PC frôle les 60 FPS en 4K avec une RTX 5090, mais souffre encore »
+   5/10 ✗ déjà publiée « GTA VI : comment le titre de Rockstar Games illustre l’influence crois »
+   7/10 ✓ « J'ai joué 120 heures à GTA 6 : voici ce qui manque dans le jeu »
+   7/10 ✗ déjà publiée « J'ai joué 120 heures à GTA 6 : voici ce qui manque dans le jeu »
+   7/10 ✓ « Nexus Mods affirme que la date de sortie de GTA 6 sur PC sera bientôt  »
+   1/10 ✗ pas une news « GTA 6 Mission: Read the Label »
+   1/10 ✗ pas une news « GTA 6 Mission: Climbing the Cellerichain »
+   1/10 ✗ pas une news « GTA 6 Mission: Mami Knows Best »
+   1/10 ✗ pas une news « GTA 6 Mission: Top Billing »
+   6/10 ✓ « Les jeux vidéo préférés du « Monde » en 2026 : « GTA VI », « Cairn »,  »
+   1/10 ✗ pas une news « GTA 6 Mission: Boobie Time »
+   5/10 ✗ trop faible (mini 6) « Soulja Boy Asks Rockstar Games to Make a Soulja Boy Video Game After P »
+   3/10 ✗ pas une news « No PlayStation, no problem: Cloud gaming gets a second chance »
+   6/10 ✗ trop faible (mini 9) « A Modder Shrunk an Xbox Series S Into a Handheld That Fits in a Coat P »
+   7/10 ✗ déjà publiée « Take-Two Files a SixM Trademark for Multiplayer Mod and Server Softwar »
+GAMING · 8 infos retenues, meilleure : « GTA VI : le jeu de tous les records arrive sur les TV Samsung, sans console ! » (8/10)
+  article · blog.son-video.com
+  article · 3837 caractères lus
+  photo · 1 image(s) : 1280x720
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « GTA 6 Jason Lucia Leonida map » : rien qui montre vraiment le sujet
-  vidéo · recherche X « Jason Lucia » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 Samsung TV cloud gaming » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Samsung TV » : rien qui montre vraiment le sujet
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.0 · PAS PROPRE
-  slide 3 · photo5 : pas de zone parfaitement propre
-  carrousel prêt : « GTA 6 : rumeur d'un DLC solo avec cinq chapitres » (4 slides)
+  couverture · photo1 · zoom 1.12 · propre
+  carrousel prêt : « GTA 6 jouable sur les télés Samsung sans console » (4 slides)
   voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (11.4 s)
-  voix · 11.4 s → accélérée ×1.04 (11.0 s)
-  reel · 12.6 s · 8 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/Dhdvoz-jTUx/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dhdvq7jqvua/
+  voix · Gemini (Aoede) (7.9 s)
+  reel · 9.5 s · 6 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhfB3vblQdi/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhfB5FMhiEJ/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 5 s · gemini-flash-lite-latest : réponse en 2 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
