@@ -1,1 +1,75 @@
-Pas de post : dernier post il y a 59 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (22 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 15 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 6 infos
+Web · JEUXVIDEO.COM → 7 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: cBf9ljpWVvvBx5V9P, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: BP9lHi0yT9mw7rgIm, status: FAILED)."
+  }
+}
+129 infos fraîches et jamais traitées (sur 433 lues)
+   2/10 ✗ pas une news « Top 5 des meilleurs jeux AAA de 2026 : de GTA 6 à 007 First Light, le  »
+   3/10 ✗ pas une news « Most Popular Video Games of 2026: Roblox, Minecraft and Grand Theft Au »
+   8/10 ✗ déjà publiée « GTA 6 : 38 000 médecins américains exigent le retrait des fusillades d »
+   6/10 ✗ déjà publiée « GTA 6 Actor Calls Video Games 'Wasted Time' »
+   1/10 ✗ pas une news « Yacht Undaunted GTA 6 : emplacement, butin et arme secrète sous la coq »
+   7/10 ✓ « GTA 6 : la « Weird Florida » au cœur du nouvel univers de Rockstar Gam »
+   5/10 ✗ trop faible (mini 6) « GTA 6 Money Glitch Is The Fastest Yet & Earns $10 Million in 5 Minutes »
+   1/10 ✗ pas une news « GTA 6 : où trouver les monuments, curiosités et sculptures à scanner a »
+   7/10 ✗ déjà publiée « Red Dead Redemption 3 : un jeu qui pourrait être plus rapide à produir »
+   8/10 ✗ déjà publiée « GTA 6 recevra des DLC scénarisés, similaires à Episodes from Liberty C »
+   5/10 ✗ trop faible (mini 6) « New GTA 6 Money Glitch Makes $200K Every 20 Seconds »
+   7/10 ✓ « Bien avant GTA 6, Rockstar préparait un autre jeu à Miami… mais le pro »
+   1/10 ✗ pas une news « GTA 6's 1010 Grotti Cheetah Can Be Unlocked Even After Chapter 3 »
+   4/10 ✗ trop faible (mini 6) « Jason from GTA 6's favourite album of the year is by Fat Dog »
+   6/10 ✓ « Un clone d’Airbnb découvert dans GTA 6 – les joueurs se demandent à qu »
+   1/10 ✗ pas une news « GTA 6 Starlet Motel Is Not The Same After Chapter 2 »
+   1/10 ✗ pas une news « Tortue Boite de la Côte du Golf GTA 6 : Où trouver cet animal pour les »
+   1/10 ✗ pas une news « Tortue Boite de la Côte du Golf GTA 6 : Où trouver cet animal pour les »
+   6/10 ✗ déjà publiée « Le portage PC non officiel de GTA 6 renaît malgré les efforts de Take- »
+   6/10 ✗ déjà publiée « GTA 6 unofficial PC Port returns as Vodka Continued after original pro »
+   2/10 ✗ pas une news « Swift-Kelce wedding, a $3.8 billion video game launch define 2026 in e »
+   8/10 ✗ déjà publiée « Take-Two Files a SixM Trademark for Multiplayer Mod and Server Softwar »
+GAMING · 3 infos retenues, meilleure : « GTA 6 : la « Weird Florida » au cœur du nouvel univers de Rockstar Games » (7/10)
+  article · begeek.fr
+  article · 3892 caractères lus
+  photo · 1 image(s) : 1200x675
+  visuels · steam « Grand Theft Auto VI » → 3 image(s)
+  vidéo · recherche X « Grand Theft Auto VI map Leonida » : rien qui montre vraiment le sujet
+  vidéo · recherche X « map Leonida » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.12 · propre
+  carrousel prêt : « GTA 6 explore la Weird Florida et ses marges » (5 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (11.2 s)
+  voix · 11.2 s → accélérée ×1.02 (11.0 s)
+  reel · 12.6 s · 8 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dhf1f96D24a/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dhf1iUVKrC2/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 3 s
