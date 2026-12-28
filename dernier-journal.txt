@@ -1,1 +1,76 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (22 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 6 infos
+Web · JEUXVIDEO.COM → 6 infos
+Web · INSIDER GAMING → 1 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: Iggf9fs2fhX3wS5sO, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 6OQqeVYoA8eQms9p7, status: FAILED)."
+  }
+}
+124 infos fraîches et jamais traitées (sur 431 lues)
+   7/10 ✓ « GTA 6's Latest Update Quietly Added A Much-Requested Feature »
+   7/10 ✓ « « Enfin ! » : GTA 6 pourrait bientôt corriger ce défaut qui exaspère l »
+   2/10 ✗ pas une news « Ranking Every Bulletproof Car in GTA 6 Worth Keeping »
+   2/10 ✗ pas une news « Ranking Every Bulletproof Car in GTA 6 Worth Keeping »
+   1/10 ✗ pas une news « A24’s R-Rated Florida Crime Thriller Is Practically GTA 6, and It Stre »
+   6/10 ✓ « GTA 6 Players Discover Abandoned Airbnb-Style Locations That Rockstar  »
+   6/10 ✓ « Le portage non officiel de GTA VI sur PC a reçu la mise à jour stable  »
+   6/10 ✗ déjà publiée « The unofficial PC port of GTA VI has received the stable update VODKA- »
+   8/10 ✓ « GTA 6 Online devrait bien avoir officiellement cette fonctionnalité qu »
+   7/10 ✗ déjà publiée « GTA 6: ER Doctors Ask Rockstar to Remove Hospital Violence »
+   7/10 ✓ « GTA 6 : bilan 1 mois, 89 % sans fin, PC et Online 2027 »
+   6/10 ✓ « Chronique Edito : Le plus GRAND MYSTÈRE de GTA 6 encore non résolu »
+   6/10 ✗ déjà publiée « Airbnb clone discovered in GTA 6 – players wonder what it's really for »
+   6/10 ✓ « Le plus GRAND MYSTÈRE de GTA 6 encore non résolu ! »
+   5/10 ✗ trop faible (mini 6) « Chronique Journal GTA : La plus belle histoire d'amour de GTA 6 »
+   5/10 ✗ déjà publiée « La plus belle histoire d'amour de GTA 6 »
+   4/10 ✗ pas une news « Chronique Hall of Game : Les 6 films dont GTA 6 s'inspire »
+   4/10 ✗ pas une news « Les 6 films dont GTA 6 s'inspire ! »
+   4/10 ✗ pas une news « Chronique Edito : Les PNJ de GTA 6 sont FOUS, c'est bien ou pas »
+   4/10 ✗ pas une news « Les PNJ de GTA 6 sont FOUS, c'est bien ou pas ? »
+   6/10 ✗ trop faible (mini 9) « Le réalisateur de Persona 5 et Metaphor ReFantazio travaille sur un no »
+   6/10 ✗ trop faible (mini 9) « Team Ninja : le réalisateur de Nioh travaille depuis des années sur un »
+   7/10 ✗ trop faible (mini 9) « Kingdom Hearts IV sera l’un des épisodes les plus généreux de la série »
+   8/10 ✗ déjà publiée « Take-Two Files a SixM Trademark for Multiplayer Mod and Server Softwar »
+GAMING · 8 infos retenues, meilleure : « GTA 6 Online devrait bien avoir officiellement cette fonctionnalité qui avait to » (8/10)
+  article · gameblog.fr
+  article · 2658 caractères lus
+  photo · 1 image(s) : 2560x1440
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 Online roleplay FiveM » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Online roleplay » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.12 · propre
+  carrousel prêt : « Take-Two dépose une marque pour GTA 6 Online » (4 slides)
+  voix · contrôle OK (94%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (7.6 s)
+  reel · 9.2 s · 6 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhfTTUtoDeb/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhfTYebBvUG/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 4 s
