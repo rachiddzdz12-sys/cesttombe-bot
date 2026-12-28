@@ -1,1 +1,53 @@
-Pas de post : dernier post il y a 179 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (17 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 63rmBTeZjyAJbTHBP, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: Ddhnrfmnlf7XNrj2u, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 9gkUv34vL3H47RtXl, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: W3RrniQk4J6ZlffX7, status: FAILED)."
+  }
+}
+4 infos fraîches et jamais traitées (sur 36 lues)
+   8/10 ✓ « Les 10 albums les plus vendus cette année en France 🏆 »
+   9/10 ✓ « Bientôt un feat entre Rohff et La Fouine ? 🤯 »
+   6/10 ✓ « La magie du multivers : Young Thug et Paul Pogba qui se checkent. Qui  »
+   9/10 ✗ déjà publiée « Le label de Tiakola publie un communiqué suite au drame de son concert »
+RAP FR · 3 infos retenues, meilleure : « Bientôt un feat entre Rohff et La Fouine ? 🤯 » (9/10)
+  photo · 1 image(s) : 1080x1375
+  contexte · 1 complément(s) : @RAPFRACTUSOFFICIEL
+  visuels · deezer « Rohff » → 6 image(s)
+  vidéo · recherche X « Rohff La Fouine Passe-Leur Le Salam » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Rohff La » : rien qui montre vraiment le sujet
+  vidéo · @rohff : compte introuvable ou trop petit, pas de vidéo officielle
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « Rohff tease un feat avec La Fouine sur Twitter » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.1 s)
+  reel LE BRUIT · 9.3 s · 5 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhfrIm0Fwv5/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhfrKVxB1FC/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 5 s
