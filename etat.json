@@ -1,18 +1,5 @@
 {
  "vus": {
-  "x:2132580706916184416": "2026-12-15T18:01:57.153875+00:00",
-  "x:2132357165621158322": "2026-12-15T18:01:57.153875+00:00",
-  "web:google actu:CBMigAFBVV95cUxOLUk3ajA5Tlk1LVNXSmU5OTFnZU5fYXc0WVZhUDMtSEZvbVlXMk5GTmhqZjcxa3dyaEdOdUVuMGsydjEyQk8xdU1QUjNXUFF5aWx1YWdYVkFCWVh0aGJadGZzNE5GaDhZNmE2dlhBRHZNeDdRVDZWYkh5T3hmNko2bg": "2026-12-15T18:01:57.153875+00:00",
-  "web:insider gaming:https://insider-gaming.com/?p=242171": "2026-12-15T18:01:57.153875+00:00",
-  "web:google actu:CBMiiwFBVV95cUxPUkhJTFhRNkJ4cTVVWERCRTk0RktUVzFkazRLLU0wbFhqNzd4bjBCamFtTlRCOTlTQnZQMUt4MGxHWDhtNlhacDFvT1BVNTVfWWJuTGpEWDByTnUwRk9vZjRVVlpuSGlMLWc1aHgwNXBrYmFJc3dvVGltbFNlQXN0X1dWTVItUU5feDl3": "2026-12-15T18:01:57.153875+00:00",
-  "web:gamesradar:f8vH8B5x9C2hdxRrso6h9F": "2026-12-15T18:01:57.153875+00:00",
-  "web:insider gaming:https://insider-gaming.com/?p=239361": "2026-12-15T18:01:57.153875+00:00",
-  "web:ign france:https://fr.ign.com/until-dawn-2/94878/until-dawn-2-ne-propose-pas-doptions-graphiques-et-tourne-a-30-fps-a-la-fois-sur-ps5-standard-et-ps5": "2026-12-15T18:01:57.153875+00:00",
-  "ag:https://www.actugaming.net/?p=843025": "2026-12-15T18:01:57.153875+00:00",
-  "ag:https://www.actugaming.net/?p=843012": "2026-12-15T18:01:57.153875+00:00",
-  "ag:https://www.actugaming.net/?p=843002": "2026-12-15T18:01:57.153875+00:00",
-  "ag:https://www.actugaming.net/?p=843009": "2026-12-15T18:01:57.153875+00:00",
-  "x:2132851926576296346": "2026-12-15T18:01:57.153875+00:00",
   "web:google news:CBMidEFVX3lxTE84WlBqU3FxNzNuaWxHWEVvSzBRbjZuRHdNaHV3ZzQyRTBOQWJZODd5MlpyN0JrTEFaM1RCVFB4MU9Ra3JEdkphZkVfUW9Yd1ppUkdSX3hESVg0UmxGN0NJMXhVVzFoNzZQNG5TZ3pxLVNiS0Jw": "2026-12-15T20:31:53.255000+00:00",
   "web:google actu:CBMiuAJBVV95cUxOZDVLcnRDOUpjVDJWd0xNbDAtVlg2OEcwel9RWlljMEhpX29DWEF4VFh4NEVQc2xhOFl0OGd2VFBGVFJpWkpPVUpLdVFNeVE5UG02T1RKaTRLQlBPaVRzYlVrUTNFRkc0NjFLLXU3YXg0TTlrXzlNQWw3aUhoSEFYSFRNS1FOZUJPQXdwTFA4UkczYlJMUU5jaXhEaFhxREdtQ2tuT1NjeWZEZ1ZuZXBrNVg2Q3lXbEJINlRHNXhoWm9UbTRNajBiTGtPakpjdy1mMnRzUTRpaFU5Ti00ZG50M002cDhFSkR5amZzOGNZTmNhSXdJcXNZLWtNWXA4ejJESjhMOHdleGdyR2h3amR2YkdocnhsQ2h3Z3pIVDBzTGlKdzk3RG1RdGJGdkRBN0h4eEh4YjdoTTI": "2026-12-15T20:31:53.255000+00:00",
   "web:google news:CBMijwFBVV95cUxPclAtSTFBQzk5TzdEU3R3ZUdVVnhZN0lOMFdMRUNISW9ETmtqeHp2bHptdURIUW56Qmo4MmdFa202ZUZOdmpyWW5zLTFiS21pakV4OXhFSERMZ19Ba0p0Z214THB2Zm1tSUVjaXlQLTA1d1l2dC01OVh4UXBOUkw4V1A5bXp0MHF6RFlBMU1kVQ": "2026-12-15T20:31:53.255000+00:00",
@@ -887,18 +874,16 @@
   "web:google news:CBMifEFVX3lxTE5jb0hYUXBYQm9NYUNVbXFmcjZPQWhibzB0emV3LTVlWnlUeGVUSk9sV1V2aW9kWVhZRFktSzRkV0ZPODAwSFB6eS1HOGgzekNqYVdEbzF0elhVVHYteV9KYjk2WmVVeS1CSWlFRnhfdlQ2Z3E4YWRDNjloTmM": "2026-12-29T16:02:11.137763+00:00",
   "web:google actu:CBMinwFBVV95cUxOWHBRVDk0OHlYTkttTGRaVDJ4Qjh6b1hsMmxmOW5KbkRpRkFBdWR3dndEZVJWUmtONEZaOVRBdzZGb1NEY2piejl1bHV3THJ3RWEtQm9XN251OU1wR0ZwM1lkSGNBUzB6ZGdhSWVOeG9ROFQ1STBLeTJSMTg3REx1OGhlc1FmN2VacmJBbmdiRTZVM091QnRIYVJtZU9ON28": "2026-12-29T16:02:11.137763+00:00",
   "web:google news:CBMieEFVX3lxTE9SUGFmdXZ6WDFoX0ZQVHVlNnVPNlYtanlGZjJOWVI1NGFETkxtbTRYR0xwZDRuVHpMSmEteEtQWjdMODdoUi1RLUhBVWY3Mlppdm1tZzhaMEdpRUN0eTRGdWwtVlhhakpySFRBTHJYdVB0dXdaR1NYWA": "2026-12-29T16:02:11.137763+00:00",
-  "web:google actu:CBMiuwFBVV95cUxPS25PNzhEMGRJcTU4dWJGdkNBc1R6MWpXM1B0WFk1U1B3aUU5WUc2TVFDcWt3bDFnalFMMU51VXFGRGFzMXowdTJmTmpzNkhsTS03akxSU0J1UXZWU19TdHNYNHRZTmkxNnphanp1emtkVnZkMnJjSk5HLWNUaUhqTDkyX3E4M2tfZnVTaW5BcTlkbkVsSlZickRjc0s2SHlGUUpLdW1IcWJOUjFfUXNNWnV5OUMyMElvUDJJ": "2026-12-29T16:02:11.137763+00:00"
+  "web:google actu:CBMiuwFBVV95cUxPS25PNzhEMGRJcTU4dWJGdkNBc1R6MWpXM1B0WFk1U1B3aUU5WUc2TVFDcWt3bDFnalFMMU51VXFGRGFzMXowdTJmTmpzNkhsTS03akxSU0J1UXZWU19TdHNYNHRZTmkxNnphanp1emtkVnZkMnJjSk5HLWNUaUhqTDkyX3E4M2tfZnVTaW5BcTlkbkVsSlZickRjc0s2SHlGUUpLdW1IcWJOUjFfUXNNWnV5OUMyMElvUDJJ": "2026-12-29T16:02:11.137763+00:00",
+  "web:gamesradar:qqe8n8XoAqocid6tPxDeCU": "2026-12-29T18:31:58.457948+00:00",
+  "web:gamesradar:4FqLSTViM65ivxpWZqGVTL": "2026-12-29T18:31:58.457948+00:00",
+  "web:google actu:CBMi0gFBVV95cUxQLTNETy1NVzJTOWRvOFBmQnFQTWcwWUNSVWRRdkhJYlpGUUQzS0hObFNCa09TN3VLdWhpdWVGeFE3dGpsV0h4ak0zallXWVJtM29ZZU92TkJRWVRFX2xmaFl0RmZ0RDg5bnBrWkZmdU1zSERtNkxYajFOQ0RoZGx4T0VXdERPUFF3a194MWR1bEhrTHlaN2JnQ1lJaXpCWFVLVUNMVnM4c2ktREdTRHl3cFg4UEVmVk5rc1haM3NsQXBVNHdFQS1iSGNlNGVVVTRwT0E": "2026-12-29T18:31:58.457948+00:00",
+  "web:jeuxvideo.com:https://www.jeuxvideo.com/news/2122003/fresques-1010-gta-6-ou-les-trouver-pour-obtenir-la-cheetah-et-le-garage-gratuit-du-chapitre-3.htm": "2026-12-29T18:31:58.457948+00:00",
+  "web:google actu:CBMi4AFBVV95cUxQblFTbUJSRkZ2dGozYzlMRVRzZnhNVHRnLUpScW5icVNYMzVLWUd1VkVjOEtzUFJPM0EweUc1NDIwbmprZlVWRnVpMTl2cjVDb08wRGViTjVZNGd2eTg1OERjWml0X3JiQklzSlA2OTl2TDFZRUVCbG5TYnNzaFpJRW5GLURiVFpFSWtlcVh4U3lqTlUwNGc3Ri1CdjJ5bUpZa3ZlYnRMV0czbXpTM0VyM2ktNU9objVHNnhyVW1YN0QtZ2hiM1hDRF9aR2VId1FsOEt2WVQ1ZFQ3Q0tqZHRCRg": "2026-12-29T18:31:58.457948+00:00",
+  "web:jeuxvideo.com:https://www.jeuxvideo.com/news/2121947/hyde-island-gta-6-comment-survivre-a-la-chasse-a-l-homme.htm": "2026-12-29T18:31:58.457948+00:00",
+  "web:rockstar intel:https://rockstarintel.com/?p=45833": "2026-12-29T18:31:58.457948+00:00"
  },
  "publies": [
-  {
-   "ts": "2026-11-22T18:01:48.248813+00:00",
-   "categorie": "GAMING",
-   "titre": "Un glitch de GTA VI permet de jouer en 60 FPS",
-   "source_id": "x:2124481772801135028",
-   "lien": "https://www.instagram.com/p/DgDaby0F5g6/",
-   "reel": "https://www.instagram.com/reel/DgDadtRgADL/",
-   "story": "18103063574430180"
-  },
   {
    "ts": "2026-11-22T19:01:33.165154+00:00",
    "categorie": "GAMING",
@@ -3585,6 +3570,15 @@
    "lien": "https://www.instagram.com/p/DhiduwJjOXx/",
    "reel": "https://www.instagram.com/reel/DhidwRfhZbW/",
    "story": "18131718691909819"
+  },
+  {
+   "ts": "2026-12-29T18:31:58.457948+00:00",
+   "categorie": "GAMING",
+   "titre": "GTA 6 vend 2,5 millions de copies à Noël",
+   "source_id": "web:rockstar intel:https://rockstarintel.com/?p=45833",
+   "lien": "https://www.instagram.com/p/Dhiu7-ijjGa/",
+   "reel": "https://www.instagram.com/reel/Dhiu9hDOCMi/",
+   "story": "18191277724421245"
   }
  ],
  "x_mois": {
@@ -3592,6 +3586,6 @@
   "tweets": 2182
  },
  "x_recherches": {
-  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-29T13:33:11.289686+00:00"
+  "(\"GTA 6\" OR \"GTA VI\") filter:native_video min_faves:5000": "2026-12-29T18:32:16.262898+00:00"
  }
 }
