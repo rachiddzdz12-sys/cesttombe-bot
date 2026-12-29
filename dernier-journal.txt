@@ -1,12 +1,12 @@
 Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
-Instagram · @cesttombe.actu (31 abonnés)
+Instagram · @cesttombe.actu (32 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 15 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
-Web · GOOGLE NEWS → HTTP 429
+Web · GOOGLE NEWS → 100 infos
 Web · BING ACTU → 12 infos
 Web · BING ACTU VI → 12 infos
 Web · ROCKSTAR INTEL → 10 infos
@@ -23,55 +23,54 @@ Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: BoUgI2BnFsHUTpotm, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: jJ4mVOsKZGnhqIBYf, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: hgUcauAQVmBF8RYRg, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: Kxr2lHTJ2y1gzf8Wk, status: FAILED)."
   }
 }
-X · @recherche → refus Apify HTTP 400 : {
-  "error": {
-    "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: qabVGbyBDSfXKOlph, status: FAILED)."
-  }
-}
-95 infos fraîches et jamais traitées (sur 329 lues)
-   4/10 ✗ trop faible (mini 6) « GTA San Andreas technical director: "We were just trying to stay ahead »
-   6/10 ✓ « GTA 6 : en 6 ans, cet acteur n'a pris qu'un seul selfie… Rockstar l'a  »
-   9/10 ✓ « GTA VI Had a Ridiculous Christmas And Here’s How Many Copies It Sold »
-   7/10 ✓ « GTA 6 : la nouvelle mise à jour fuite et s’attaque enfin à l’une des f »
-   5/10 ✗ trop faible (mini 6) « Rockstar hired someone to campaign "against" GTA 1 in the UK, which ga »
-   8/10 ✗ déjà publiée « Un acteur de GTA 6 attaque Rockstar en justice pour l’usage de son app »
-   7/10 ✓ « Rockstar Updates GTA VI To Silently Nerf Gameplay Mechanic »
-   6/10 ✓ « GTA VI sur PC : Tequila prend la relève de VODKA et atteint 45 images  »
-   6/10 ✗ déjà publiée « GTA 6, des urgentistes demandent à Rockstar de retirer la violence à l »
-   2/10 ✗ pas une news « Fresques 1010 GTA 6 : Où les trouver pour obtenir la Cheetah et le gar »
-   2/10 ✗ pas une news « Fresques 1010 GTA 6 : Où les trouver pour obtenir la Cheetah et le gar »
-   5/10 ✗ trop faible (mini 6) « Les 20 ans de l'iPhone, GTA VI Online et des appareils toujours plus c »
-   7/10 ✓ « GTA VI est «une perte de temps» pour Michael Jai White, l'interprète d »
-   8/10 ✗ déjà publiée « GTA VI Actor Suing Rockstar Over Main Character Appearance »
-   6/10 ✓ « A Real-World Transit Agency Appears in GTA VI »
-   6/10 ✗ déjà publiée « GTA 6 : pourquoi des médecins urgentistes demandent à Rockstar d'inter »
-   8/10 ✗ déjà publiée « GTA 6 : un acteur poursuit Rockstar Games en justice et affirme que le »
-   2/10 ✗ pas une news « Hyde Island GTA 6 : Comment survivre à la chasse à l'homme ? »
-   7/10 ✓ « Cut GTA VI Radio Songs List Revealed »
-   6/10 ✓ « Le correctif Suspect v3.1.1 pour le portage de GTA VI préserve les mod »
-GAMING · 9 infos retenues, meilleure : « GTA VI Had a Ridiculous Christmas And Here’s How Many Copies It Sold » (9/10)
-  photo · 1 image(s) : 1280x720
-  contexte · 3 complément(s) : GAMESRADAR, GTABASE
+167 infos fraîches et jamais traitées (sur 429 lues)
+   6/10 ✓ « GTA 6 players discover hidden scam call center & bot farm but can’t ge »
+   0/10 ✗ pas une news « GTA 6: How to Get John Wick Car & Outfit »
+   0/10 ✗ pas une news « Enfin moins chère depuis la sortie de GTA 6, la PS5 Pro 2 TO se vend p »
+   5/10 ✗ déjà publiée « 'GTA 6' update: Rockstar may add 'Reduce Vignetting' setting »
+   0/10 ✗ pas une news « GTA 6 Chapter 4 hotel shortcut could save you endless amounts of time »
+   0/10 ✗ pas une news « 5 GTA 6 Features Rockstar Still Needs to Fix After the Game’s Latest U »
+  10/10 ✓ « GTA VI s’est déjà vendue à 65,4 millions d’exemplaires »
+   7/10 ✓ « Rockstar Games faces a GTA 6 likeness suit after earlier GTA cases »
+   7/10 ✗ déjà publiée « GTA 6 likeness suit follows four earlier cases against game makers »
+   7/10 ✓ « GTA 6 Update Made Secret Changes to Jason and Lucia Relationship »
+   0/10 ✗ pas une news « Expose A Cloning Conspiracy By Following No Flusher Clues In GTA 6 »
+   8/10 ✗ déjà publiée « Les ventes de GTA 6 ont dépassé les 65 millions d'exemplaires »
+   7/10 ✓ « Pretend to act surprised, as GTA VI is the UK’s Christmas no.1 »
+   6/10 ✓ « La mise à jour Icardi More Better 1.0 améliore Grand Theft Auto VI à 2 »
+   7/10 ✗ déjà publiée « GTA 6 Hospital Violence Has ER Doctors Calling For An Emergency Patch »
+   5/10 ✗ déjà publiée « GTA 6 Could Finally Let Players Turn Down Its Controversial Vignette E »
+   5/10 ✗ trop faible (mini 6) « 'Make the Fighting Like GTA 6 and Def Jam Vendetta' — Soulja Boy Is Vi »
+   8/10 ✓ « Over 22 million a day: GTA 6 dominates Christmas week on PlayStation a »
+   0/10 ✗ pas une news « GTA 6 just made me love Crimson Desert even more »
+   7/10 ✗ déjà publiée « Un acteur de GTA 6 attaque Rockstar en justice pour l’usage de son app »
+   0/10 ✗ pas une news « Who won holiday week on Xbox, PlayStation, and Steam? »
+GAMING · 7 infos retenues, meilleure : « GTA VI s’est déjà vendue à 65,4 millions d’exemplaires » (10/10)
+  article · root-nation.com
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « GTA VI s’est déjà vendue à 65,4 millions d’exemplaires »
+  article · invenglobal.com
+  article · 3466 caractères lus
+  photo · 1 image(s) : 1920x1080
+  contexte · 3 complément(s) : ACTU.FR, DEXERTO, ROCKSTAR INTEL
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche « GTA 6 gameplay » trop vague : pas de vidéo
+  vidéo · recherche « Grand Theft Auto VI gameplay » trop vague : pas de vidéo
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
   couverture · photo1 · zoom 1.0 · propre
-  carrousel prêt : « GTA 6 vend 2,5 millions de copies à Noël » (4 slides)
-  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (11.6 s)
-  voix · 11.6 s → accélérée ×1.05 (11.0 s)
-  reel · 12.7 s · 8 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/Dhiu7-ijjGa/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dhiu9hDOCMi/
+  carrousel prêt : « GTA 6 domine la semaine de Noël sur console » (4 slides)
+  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (10.7 s)
+  reel · 12.3 s · 8 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhjAQzNHyuZ/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhjAS0vuk2j/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-flash-latest : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 10 s
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse illisible (JSONDecodeError) · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : réponse en 2 s
