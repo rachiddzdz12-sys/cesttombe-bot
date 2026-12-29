@@ -1,1 +1,53 @@
-Pas de post : hors horaires (09:01 à Paris)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (26 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 0UcnMBw5b6RsFE9DV, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: aXZC5SQJvXONrdKVM, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 8upaLpQRUSnKBLCka, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 2PM5PnLGxhHHNx7fv, status: FAILED)."
+  }
+}
+4 infos fraîches et jamais traitées (sur 36 lues)
+   8/10 ✓ « OLDPEE dévoile des messages avec Ademo 💭 »
+   9/10 ✓ « Orelsan finit son run de 15 Bercy sur "Du propre" 🔥 »
+   7/10 ✓ « Franglish apporte son soutien à Tiakola 🤝 »
+   5/10 ✗ pas une news « Les 10 morceaux les plus streamés de Gazo 🎧 »
+RAP FR · 3 infos retenues, meilleure : « Orelsan finit son run de 15 Bercy sur "Du propre" 🔥 » (9/10)
+  photo · 1 image(s) : 720x1280
+  contexte · 1 complément(s) : Deezer (officiel)
+  visuels · deezer « Orelsan » → 6 image(s)
+  vidéo · recherche X « Orelsan Bercy Du propre » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Orelsan Bercy » : rien qui montre vraiment le sujet
+  vidéo · @orelsan : pas de vidéo récente liée à l'info
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « Orelsan termine ses quinze concerts à Bercy sur Du propre » (4 slides)
+  voix · contrôle OK (97%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (5.1 s)
+  reel LE BRUIT · 6.3 s · 3 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dhh0bVij2t5/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dhh0eZ-RZLp/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : réponse en 4 s
