@@ -1,1 +1,58 @@
-Pas de post : dernier post il y a 179 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (30 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: Jb5waiWa7mLuOJqWt, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: Sh40nSpk5XBdErA8c, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: j1QtSsCFHlxsqtuq1, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 4NMVj8QX1A97WH5gr, status: FAILED)."
+  }
+}
+6 infos fraîches et jamais traitées (sur 36 lues)
+   1/10 ✗ pas une news « Cet artiste réalise des illustrations personnalisées dans le rap et le »
+   7/10 ✓ « McPao entre officiellement en clash avec SDM 🥶 »
+   8/10 ✓ « Les artistes féminines les plus streamées cette année en France 🏆 »
+   0/10 ✗ pas une news « ⚡ Harry Potter pulvérise les records d’audience de HBO.  »
+   9/10 ✓ « OLDPEE dévoile des messages avec Ademo 💭 »
+   6/10 ✓ « Franglish apporte son soutien à Tiakola 🤝 »
+RAP FR · 4 infos retenues, meilleure : « OLDPEE dévoile des messages avec Ademo 💭 » (9/10)
+  photo · 1 image(s) : 1080x1375
+  visuels · deezer « OLDPEE » → 0 image(s)
+  visuels · deezer « Ademo » → 0 image(s)
+  vidéo · recherche X « OLDPEE Ademo PNL messages » : rien qui montre vraiment le sujet
+  vidéo · recherche X « OLDPEE Ademo » : rien qui montre vraiment le sujet
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « OLDPEE dévoile des messages privés avec Ademo » (4 slides)
+  voix · Gemini (Aoede) indisponible : gemini-3.1-flash-tts-preview HTTP 503 : {
+  "error": {
+    "code": 503,
+    "message": "This model is currently experien
+  voix · edge-tts (11.8 s)
+  voix · 11.8 s → accélérée ×1.07 (11.0 s)
+  reel LE BRUIT · 11.9 s · 6 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhiNYj8nkcU/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhiNaO6h5FV/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : réponse illisible (JSONDecodeError) · gemini-flash-lite-latest : réponse en 9 s
