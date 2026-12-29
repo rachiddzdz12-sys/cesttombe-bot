@@ -1,1 +1,72 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (29 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 7 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 7JyaFg4go1J1ifl0T, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: IaNSsmzXL10NSeFIn, status: FAILED)."
+  }
+}
+152 infos fraîches et jamais traitées (sur 432 lues)
+   6/10 ✓ « Le portage non officiel de GTA VI sur PC par CNF atteint 79 FPS en 108 »
+   6/10 ✗ déjà publiée « CNF's unofficial GTA VI PC port hits 79 FPS at 1080p with a 6GB VRAM l »
+   5/10 ✗ trop faible (mini 6) « 'I Took One Picture' — GTA 6 Cal Actor Bobby Moynihan Says He Was Told »
+   8/10 ✗ déjà publiée « « Le mec a saboté sa propre carrière » GTA 6 : un acteur du jeu poursu »
+   8/10 ✗ déjà publiée « Un acteur poursuit Rockstar Games en justice, affirmant que le dévelop »
+   8/10 ✗ déjà publiée « Un acteur poursuit Rockstar Games en justice, affirmant que le dévelop »
+   7/10 ✗ déjà publiée « Doctors Send Letter to Sam Houser Over GTA VI Hospital Violence »
+   5/10 ✗ déjà publiée « A GTA 6 Debug Menu Is Claimed to Point to a Switch for the Yellow Heat »
+   5/10 ✗ déjà publiée « The GTA 6 Debug Menu Reportedly Has a Yellow Filter Toggle That Didn't »
+   6/10 ✓ « Nexus Mods Is Getting Ready for GTA VI With a New Dedicated Hub »
+   7/10 ✓ « GTA 6 : les mods PC fonctionnent désormais sur PS5 grâce à VIModLoader »
+   8/10 ✓ « New GTA 6 update leaks ahead of time and addresses most-hated feature »
+   4/10 ✗ pas une news « The worst part of GTA 6 is also the best thing about it - its sad and  »
+   3/10 ✗ pas une news « Paige Cook's top stories of 2026: GTA 6's record-breaking launch, Xbox »
+   8/10 ✗ déjà publiée « GTA 6 actor sues Rockstar for using his likeness »
+   8/10 ✗ déjà publiée « GTA 6 Actor Is Suing Rockstar Over Character Likeness Claim »
+   8/10 ✗ déjà publiée « Actor George Anthony Richardson is suing Rockstar Games for using his  »
+   5/10 ✗ trop faible (mini 6) « SAS 2.5 update speeds up the unofficial PC port of GTA VI on graphics  »
+   8/10 ✗ déjà publiée « Rockstar Is Being Sued By An Actor From GTA 6 »
+   2/10 ✗ pas une news « Grand Theft Auto VI – Where to Find the Maibatsu Yesteryear Boomazoom »
+GAMING · 4 infos retenues, meilleure : « New GTA 6 update leaks ahead of time and addresses most-hated feature » (8/10)
+  article · gamingbible.com
+  article · 2823 caractères lus
+  photo · 1 image(s) : 1200x675
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 leak reduce vignetting » : rien qui montre vraiment le sujet
+  vidéo · recherche X « reduce vignetting » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « GTA 6 va ajouter une option pour enlever le vignettage » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.1 s)
+  reel · 10.7 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dhh4KSCDF9I/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dhh4MHQKOYV/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : réponse en 2 s · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : réponse en 2 s
