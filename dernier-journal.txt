@@ -1,8 +1,8 @@
 Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
-Instagram · @cesttombe.actu (22 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 15 / 100
+Instagram · @cesttombe.actu (25 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   10 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
@@ -15,7 +15,7 @@ Web · GTA BOOM → 30 infos
 Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 2 infos
-Web · IGN FRANCE → 3 infos
+Web · IGN FRANCE → 4 infos
 Web · JEUXVIDEO.COM → 7 infos
 Web · INSIDER GAMING → 2 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
@@ -23,53 +23,59 @@ Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 6lHUPnGVcj3X8sDLk, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: I9xTJguFUCtPD2yP3, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: bKluogZjvFssbiX6z, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 4dOuPjwu4jWzWLrEL, status: FAILED)."
   }
 }
-138 infos fraîches et jamais traitées (sur 430 lues)
-   4/10 ✗ trop faible (mini 6) « La version non officielle de Grand Theft Auto VI sur PC a reçu une mod »
-   4/10 ✗ déjà publiée « The unofficial PC port of Grand Theft Auto VI has received a modificat »
-   7/10 ✓ « One of GTA 6's Best Missions Is Getting Officially Getting Backlash Fr »
-   0/10 ✗ pas une news « All Safehouses & Places To Sleep in GTA 6 »
-   0/10 ✗ pas une news « All Safehouses & Places To Sleep in GTA 6 »
-   5/10 ✗ trop faible (mini 6) « Une version non officielle de GTA 6 a affiché jusqu'à 45 FPS en résolu »
-   5/10 ✗ déjà publiée « An unofficial version of GTA 6 showed up to 45 FPS with frame rates in »
-   0/10 ✗ pas une news « How to hunt animals in GTA 6 »
-   6/10 ✗ déjà publiée « GTA 6 star calls video games ‘waste of time' after three years working »
-   6/10 ✗ déjà publiée « 'GTA 6' update: Rockstar may add 'Reduce Vignetting' setting »
-   5/10 ✗ trop faible (mini 6) « Next GTA 6 Update Could Be The Most Important Yet »
-   6/10 ✓ « Le portage PC non officiel de GTA 6 renaît malgré les efforts de Take- »
-   5/10 ✗ trop faible (mini 6) « Le portage non officiel NVIDIA de Grand Theft Auto VI Victory Bogdy v1 »
-   5/10 ✗ déjà publiée « Unofficial NVIDIA port of Grand Theft Auto VI Victory Bogdy v1.1 recei »
-   3/10 ✗ pas une news « How GTA VI Launch At Take Two Interactive Software Has Changed Its Inv »
-   8/10 ✗ déjà publiée « GTA 6 Actor Says He Got Death Threats Over Lucia Caminos »
-   0/10 ✗ pas une news « GTA 6: Keep Your Custom Van Looking Fresh! »
-   7/10 ✓ « GTA 6’s Vice City Call Center Hides a Wildly Realistic Detail »
-   5/10 ✗ trop faible (mini 6) « Le portage amateur de GTA VI, Suspect v3.1.0, a complètement éliminé l »
-   5/10 ✗ déjà publiée « The fan-made GTA VI port Suspect v3.1.0 completely eliminated long stu »
-   6/10 ✗ trop faible (mini 9) « Swift-Kelce wedding, a $3.8 billion video game launch define 2026 in e »
-   6/10 ✗ déjà publiée « Take-Two Files a SixM Trademark for Multiplayer Mod and Server Softwar »
-GAMING · 3 infos retenues, meilleure : « One of GTA 6's Best Missions Is Getting Officially Getting Backlash From Doctors » (7/10)
-  article · polygon.com
-  article · 2081 caractères lus
-  photo · 1 image(s) : 1600x900
-  contexte · 3 complément(s) : DEXERTO, GTA BOOM, GTABASE
-  visuels · steam « Grand Theft Auto VI » → 3 image(s)
-  vidéo · recherche X « GTA 6 Discharge Time hospital mission » : rien qui montre vraiment le sujet
-  vidéo · recherche X « Discharge Time » : rien qui montre vraiment le sujet
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: rwOA0PXZy6uB5c9bH, status: FAILED)."
+  }
+}
+133 infos fraîches et jamais traitées (sur 431 lues)
+   5/10 ✗ trop faible (mini 6) « RPG dev hopes GTA 6 lead Jason seriously helps some young men "learn t »
+   6/10 ✓ « GTA 6's Reduced Vignette Makes Huge Difference, New Video Shows »
+   6/10 ✓ « Ambitious GTA VI PC mod lets players roll up everything from hydrants  »
+   7/10 ✗ déjà publiée « Emergency Doctors Say They Want Violent Hospital Missions Removed From »
+   5/10 ✗ trop faible (mini 6) « Is a new GTA VI update coming? What Rockstar Games has confirmed so fa »
+   6/10 ✓ « GTA 6 : ce luxueux penthouse cache un message bien plus profond »
+   6/10 ✓ « Un développeur a recompilé 100 % du code de GTA 6 pour le portage PC m »
+   5/10 ✗ trop faible (mini 6) « Opinion: GTA VI lets women take the wheel »
+   7/10 ✓ « GTA 6 : un acteur attaque Rockstar et affirme que Boobie Ike lui resse »
+   3/10 ✗ pas une news « Does GTA 6 have a Fight Club? Location, access, and features explained »
+   2/10 ✗ pas une news « GTA 6 : meilleures armes furtives et loadout d'infiltration »
+   6/10 ✗ déjà publiée « GTA 6 sur PC : tout le code recompilé en C, mais 0 % GPU »
+   2/10 ✗ pas une news « Grand Theft Auto 6: Best Weapons For Stealth Missions »
+   6/10 ✗ déjà publiée « GTA 6 Patch Watch: A Setting to Reduce Vignetting Is Hidden in the Gam »
+   7/10 ✓ « Un passionné transforme une Xbox Series S en console portable capable  »
+   1/10 ✗ pas une news « GTA 6 : où trouver le Gallivanter Big Shot Baller ST-D »
+   6/10 ✓ « Unofficial GTA 6 PC port Tequila 0.6.0 adds Max Ray Tracing and DualSe »
+   7/10 ✗ déjà publiée « Rockstar Games and Take-Two Sued Over GTA 6 Character »
+   7/10 ✗ déjà publiée « 5 Trillion Won in Sales: ‘GTA 6’ Character Controversy... Lawsuit: ‘My »
+   6/10 ✓ « GTA 6 Invisible or Merged Characters? Check the December 8 Update on P »
+   2/10 ✗ pas une news « Music in 2026 – Big breakthroughs, old hits and endless documentaries »
+   2/10 ✗ pas une news « Les meilleurs clips FR de la semaine sur les jeux de tir »
+GAMING · 8 infos retenues, meilleure : « GTA 6 : un acteur attaque Rockstar et affirme que Boobie Ike lui ressemble trop » (7/10)
+  article · geekslands.fr
+  article · 2367 caractères lus
+  photo · 1 image(s) : 1200x630
+  contexte · 3 complément(s) : DEXERTO, GTA BOOM, LE PARISIEN
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « Boobie Ike GTA 6 » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Boobie Ike » : rien qui montre vraiment le sujet
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.4 · propre
-  carrousel prêt : « Médecins contre la violence dans GTA 6 » (4 slides)
-  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (9.7 s)
-  reel · 11.3 s · 7 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhgX0ojj3aG/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhgX5aXJ-nW/
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « Un acteur attaqué Rockstar pour sa ressemblance avec Boobie Ike » (4 slides)
+  voix · contrôle OK (95%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.3 s)
+  reel · 9.9 s · 6 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dhhmss3jhQA/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhhmvF4B6Rd/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 7 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 3 s
