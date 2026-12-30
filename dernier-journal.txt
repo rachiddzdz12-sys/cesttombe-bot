@@ -1,1 +1,76 @@
-Pas de post : dernier post il y a 118 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (33 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 11 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 1 infos
+Web · IGN FRANCE → 5 infos
+Web · JEUXVIDEO.COM → 5 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: cWXzXDBwgvCK9VaVI, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: KT28BSXAwOWgug4lb, status: FAILED)."
+  }
+}
+162 infos fraîches et jamais traitées (sur 430 lues)
+   4/10 ✗ trop faible (mini 6) « More than Just Hype: The Anatomy of GTA VI’s Record-Breaking Success »
+   7/10 ✓ « GTA Online Event Week: New Year 2027 Weekly Update (December 30th-Janu »
+   8/10 ✓ « GTA 6: Rockstar Reportedly Nerfs Jason and Lucia’s Relationship System »
+   8/10 ✗ déjà publiée « GTA 6 quietly adjusts relationship system as players brand the update  »
+   8/10 ✗ déjà publiée « GTA 6 has secretly made relationship system even harder in new update »
+   0/10 ✗ pas une news « Meilleure muscle car dans GTA 6 : Gauntlet Hellfire, Vigero ZX, Domina »
+   6/10 ✓ « GTA 6: Players discover bank vault glitch with up to $100,000 in loot »
+   5/10 ✗ trop faible (mini 6) « GTA 6 Players Are Making Maps and Studying Cut Content to Predict Pote »
+   0/10 ✗ pas une news « GTA 6 Gas Station locations »
+   8/10 ✗ déjà publiée « GTA 6 : Rockstar a fait des changements en secret et ça divise les jou »
+   6/10 ✗ déjà publiée « GTA 6 est le meilleur argument contre l'intelligence artificielle selo »
+   0/10 ✗ pas une news « GTA 6 Takes Over 210GB on PS5: How to Free Up Space Without Deleting Y »
+   8/10 ✗ déjà publiée « GTA VI: Rockstar seems to have tightened the relationship system betwe »
+   6/10 ✓ « GTA 6 : où trouver l'OVNI de Kelly County et se faire enlever par les  »
+   6/10 ✓ « Chronique Edito : Le grand mystère du Glinding Man de GTA 6 »
+   6/10 ✗ déjà publiée « Le grand mystère du Glinding Man de GTA 6 ! »
+   0/10 ✗ pas une news « MODE EXPERT : Les ouvertures de coffres lors de braquages dans GTA 6 ! »
+   0/10 ✗ pas une news « MODE EXPERT : Les ouvertures de coffres lors de braquages dans GTA 6 ! »
+   5/10 ✗ trop faible (mini 6) « Chronique Edito : La radio de métal de GTA 6 est pas ouf non »
+   5/10 ✗ déjà publiée « La radio de métal de GTA 6 est pas ouf non ? »
+   6/10 ✗ trop faible (mini 9) « Crimson Desert, Phantom Blade 0, Subnautica 2… voici les 100 jeux qui  »
+   6/10 ✗ trop faible (mini 9) « Hideaki Itsuno (Devil May Cry 5, Dragon’s Dogma 2) devrait annoncer so »
+   0/10 ✗ pas une news « Ventes d’albums 2026 : PLK, Gims et Werenoi dominent le classement »
+GAMING · 5 infos retenues, meilleure : « GTA Online Event Week: New Year 2027 Weekly Update (December 30th-January 6th) » (7/10)
+  photo · 4 image(s) : 960x1200, 1024x576, 1024x576, 2048x1152
+  contexte · 3 complément(s) : @ROCKSTARGAMES, GTA BOOM, GTABASE
+  visuels · steam « Grand Theft Auto Online » → 0 image(s)
+  vidéo · recherche X « GTA Online Maibatsu MonstroCiti gameplay » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Online Maibatsu » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo2 · zoom 1.0 · propre
+  slide 3 · photo4 : pas de zone parfaitement propre
+  slide 4 · photo1 : pas de zone parfaitement propre
+  carrousel prêt : « GTA Online : Maibatsu MonstroCiti gratuite et bonus du Nouvel An » (5 slides)
+  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.9 s)
+  reel · 11.5 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhkdGxJD2nj/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhkdJI3KaAu/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : ReadTimeout après 60 s · gemini-flash-latest : ReadTimeout après 60 s · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3.5-flash-lite : surchargé (HTTP 503) · gemini-3-flash-preview : réponse en 12 s
