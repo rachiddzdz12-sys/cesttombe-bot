@@ -8,7 +8,7 @@ Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
 Web · GOOGLE ACTU → 100 infos
 Web · GOOGLE NEWS → 102 infos
 Web · BING ACTU → 12 infos
-Web · BING ACTU VI → 12 infos
+Web · BING ACTU VI → 10 infos
 Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
@@ -16,66 +16,57 @@ Web · GAMESRADAR → 50 infos
 Web · GTABASE → 30 infos
 Web · GAMEKULT → 1 infos
 Web · IGN FRANCE → 5 infos
-Web · JEUXVIDEO.COM → 8 infos
+Web · JEUXVIDEO.COM → 6 infos
 Web · INSIDER GAMING → 1 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: J9J9hMvwtFHYrVhS0, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: MZ35EuhQ3QRiihnds, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: L4Y45QKm1YU67E0CS, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: tp5bq79dUlkJxEJ0W, status: FAILED)."
   }
 }
-X · @recherche → refus Apify HTTP 400 : {
-  "error": {
-    "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: JePOZY9GIHEDN2fUa, status: FAILED)."
-  }
-}
-188 infos fraîches et jamais traitées (sur 433 lues)
-   6/10 ✓ « Ex-GTA dev says Rockstar paid someone $64K to campaign “against the ga »
-   7/10 ✗ déjà publiée « GTA 6 Secretly Tweaked Its Relationship System, Making It More Complic »
-   6/10 ✓ « Bobby Moynihan Says He Took Just One Mocap Selfie in Six Years on GTA  »
-   7/10 ✓ « Bobby Moynihan Took One Selfie in Six Years on GTA 6 and Was Told to D »
-   5/10 ✗ trop faible (mini 6) « GTA 6 Gets the Pregnancy Test Treatment in This Bizarre Gaming Experim »
-   9/10 ✓ « GTA 6 aurait atteint 65,4 millions de ventes après Noël »
-   0/10 ✗ pas une news « GTA 6 : où trouver les 36 cartes The Legend Of Ratface ? »
-   0/10 ✗ pas une news « Best Cars in GTA 6: Fastest Cars, Locations and Cost »
-   7/10 ✗ déjà publiée « Une mise à jour de GTA 6 aurait discrètement compliqué la relation de  »
-   8/10 ✓ « GTA 6 sur PC : date de sortie, configuration et infos confirmées »
-   7/10 ✓ « La mise à jour Tequila 1.0 transforme le portage de GTA VI en démo Pat »
-   7/10 ✓ « GTA 6 est déjà devenu le troisième jeu de tous les temps en termes de  »
-   5/10 ✗ trop faible (mini 6) « YouTuber Travels to Real Key Lento and Meets GTA 6 NPCs While Touring  »
-   8/10 ✓ « GTA 6 Money Glitch Is Back, And It Runs On Hot Dogs And Boats »
-   0/10 ✗ pas une news « GTA 6 That's Where The Money Is walkthrough »
-   0/10 ✗ pas une news « GTA 6 Headliners walkthrough »
-   0/10 ✗ pas une news « GTA 6 Fully Catered walkthrough »
-   0/10 ✗ pas une news « Niveau de recherche GTA 6 : comment échapper à la police et perdre vos »
-   0/10 ✗ pas une news « Chronique Hall of Game : Non merci pas de GTA 6 j'ai un JEU NES à fair »
-   0/10 ✗ pas une news « Non merci pas de GTA 6 j'ai un JEU NES à faire en 2026 »
-   7/10 ✗ trop faible (mini 9) « PlayStation Plus : Voici les 4 jeux qui vont rejoindre l’abonnement Es »
-   0/10 ✗ pas une news « Les 10 meilleurs jeux de cette année ne sont pas du tout ceux auxquels »
-GAMING · 8 infos retenues, meilleure : « GTA 6 aurait atteint 65,4 millions de ventes après Noël » (9/10)
-  article · games.gg
-  article · 1809 caractères lus
-  photo · 1 image(s) : 1200x630
+176 infos fraîches et jamais traitées (sur 429 lues)
+   2/10 ✗ pas une news « La PS5 Digital est enfin revenu à son prix d’avant GTA 6 en France ce  »
+   6/10 ✓ « Does Jason and Lucia's relationship affect the GTA 6 ending? What the  »
+   4/10 ✗ pas une news « GTA 6 players can already turn down three distracting screen effects w »
+   7/10 ✗ déjà publiée « Un acteur poursuit Rockstar Games en justice, affirmant que le dévelop »
+   4/10 ✗ trop faible (mini 6) « November Rain for Sportsbooks, GTA 6 Was a Culprit »
+   4/10 ✗ pas une news « GTA 6 : Rockstar a discrètement préparé un changement graphique très a »
+   2/10 ✗ pas une news « GTA 6 Chapter 1 Phone Call Is the Key to an Easily Missable Jacket »
+   5/10 ✗ trop faible (mini 6) « GTA 6 Launch, Xbox Cuts and Loot Box Law: 2026 Recap »
+   1/10 ✗ pas une news « Best Weapons in GTA 6: Top Guns, Prices and Free Locations »
+   2/10 ✗ pas une news « 10 best games to play after finishing GTA 6 »
+   6/10 ✓ « GTA VI Borrows Heavily From GTA IV — But Rockstar Says Its Postgame Fe »
+   6/10 ✗ déjà publiée « Did the GTA 6 update make the relationship system harder? A dataminer  »
+   7/10 ✗ déjà publiée « Rockstar Games and Take-Two Sued Over GTA 6 Character »
+   5/10 ✗ déjà publiée « Unofficial GTA 6 PC Ports Signal Interest, Not Sales; Copycat Download »
+   6/10 ✓ « Michael Jai White Opened Up About His Grand Theft Auto VI Pay, But Was »
+   7/10 ✓ « GTA 6 is "a smart game that assumes its players are smart," veteran de »
+   5/10 ✗ trop faible (mini 6) « Despite GTA 6’s Domination, One Video Game Studio Dominated 2026 With  »
+   1/10 ✗ pas une news « GTA 6 Garages: All 8 Locations, Prices and the 20% Discount »
+   3/10 ✗ pas une news « ‘Grand Theft Auto VI’ is a remarkable gaming achievement — and perhaps »
+   7/10 ✓ « Ex-GTA dev says Rockstar paid someone $64K to campaign “against the ga »
+   2/10 ✗ pas une news « EA Sports FC 27 dévoile la seizième Team Of The Week »
+GAMING · 5 infos retenues, meilleure : « GTA 6 is "a smart game that assumes its players are smart," veteran dev says » (7/10)
+  article · 3078 caractères lus
+  photo · 1 image(s) : 1920x1080
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « Grand Theft Auto VI gameplay PS5 » : rien qui montre vraiment le sujet
-  vidéo · recherche X « PS5 » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay open world » : rien qui montre vraiment le sujet
+  vidéo · recherche X « open world » : rien qui montre vraiment le sujet
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.12 · PAS PROPRE
-  carrousel prêt : « GTA 6 aurait atteint 65,4 millions de ventes après Noël » (4 slides)
-  voix · contrôle OK (99%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (14.5 s)
-  voix · 14.5 s → accélérée ×1.22 (11.9 s)
-  reel · 13.5 s · 8 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhlQPUmofDs/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhlQQx0IARE/
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « GTA 6 qualifie par Mike Bithell de jeu intelligent » (4 slides)
+  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.9 s)
+  reel · 11.5 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhlhVW8jHMk/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhlhdVjJt6X/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 6 s
+Gemini : gemini-flash-lite-latest : réponse en 3 s · gemini-flash-lite-latest : réponse en 2 s
