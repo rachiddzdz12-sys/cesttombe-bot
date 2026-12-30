@@ -1,1 +1,50 @@
-Pas de post : dernier post il y a 179 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (33 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: Uu2hhQU6pD1kpJnjB, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: TfdxuKayEBAVrs3t0, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: gzN8LnqnvCDJkEwkK, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: sHrHGbkTEgDg4logC, status: FAILED)."
+  }
+}
+1 infos fraîches et jamais traitées (sur 36 lues)
+   6/10 ✓ « Theodora dénonce les dérives de l’événementiel africain »
+RAP FR · 1 infos retenues, meilleure : « Theodora dénonce les dérives de l’événementiel africain » (6/10)
+  photo · 1 image(s) : 1080x1440
+  visuels · deezer « Theodora » → 3 image(s)
+  visuels · deezer « Tiakola » → 3 image(s)
+  vidéo · recherche X « Theodora interview live » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Theodora » : rien qui montre vraiment le sujet
+  vidéo · @theodorachannels : compte introuvable ou trop petit, pas de vidéo officielle
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « Theodora dénonce les dérives de l’événementiel africain » (5 slides)
+  voix · contrôle OK (100%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.4 s)
+  reel LE BRUIT · 10.6 s · 5 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhloMy_oXSv/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhloRO5if0U/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : réponse en 4 s
