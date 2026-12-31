@@ -1,1 +1,73 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (34 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 11 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 6 infos
+Web · JEUXVIDEO.COM → 3 infos
+Web · INSIDER GAMING → 1 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: DPp2me1yNvUZgvHPs, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: COxyBMwd7OcdclfCR, status: FAILED)."
+  }
+}
+153 infos fraîches et jamais traitées (sur 429 lues)
+   0/10 ✗ pas une news « Bienvenue à Vice City GTA 6 : soluce de la première mission du chapitr »
+   0/10 ✗ pas une news « Cette astuce GTA 6 permet de gagner de l’argent à l’infini grâce à deu »
+   6/10 ✓ « Le joueurs GTA 6 récoupent les cartes et le contenu possiblement coupé »
+   6/10 ✗ déjà publiée « Le joueurs GTA 6 récoupent les cartes et le contenu possiblement coupé »
+   0/10 ✗ pas une news « Chapitre 3 GTA 6 : soluce des 28 missions dans l'ordre »
+   8/10 ✓ « Un moddeur a transformé les fusillades de Grand Theft Auto VI en un je »
+   8/10 ✗ déjà publiée « A modder has transformed Grand Theft Auto VI's gunfights into a realis »
+   8/10 ✓ « Un mois après la sortie de GTA 6, pourquoi Jason, Lucia et le Chapitre »
+   7/10 ✓ « GTA VI on PC: Tequila 1.0.0's PS5 Pro Ray Tracing costs the RTX 4090 j »
+   7/10 ✓ « GTA 6 : Mallory Wu raconte pourquoi elle avait peur de tout révéler »
+   3/10 ✗ pas une news « [BILAN 2026] "GTA VI", "Marathon", "International Obsession"... Nos je »
+   2/10 ✗ pas une news « ICYMI 2026: Jensen Huang, GTA VI, iPhone Duo »
+   2/10 ✗ pas une news « 10 Best Games of 2026: GTA VI, Zelda, 8 Unnamed »
+   6/10 ✓ « Victor Cadet Completes Long Distance Triathlon in GTA 6: 'Little Crowd »
+   7/10 ✓ « Rockstar Games | Le bilan de cette année 2026 complètement folle »
+   9/10 ✓ « GTA 6 a rassemblé près de 23 millions de joueurs par jour durant la se »
+   8/10 ✗ déjà publiée « Un acteur poursuit Rockstar Games en justice, affirmant que le dévelop »
+   6/10 ✗ déjà publiée « GTA 6 Fans Believe Rockstar Quietly Made It Harder to Maintain Relatio »
+   8/10 ✗ déjà publiée « GTA 6 : Rockstar Games aurait-il utilisé le visage d’un acteur sans so »
+   7/10 ✓ « 6 Weeks Later, GTA 6's Looney Tunes Wall Claims Another Victim »
+GAMING · 9 infos retenues, meilleure : « GTA 6 a rassemblé près de 23 millions de joueurs par jour durant la semaine de N » (9/10)
+  article · gamewave.fr
+  article · 2839 caractères lus
+  photo · 1 image(s) : 1280x720
+  contexte · 1 complément(s) : GAMEWAVE
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 gameplay PS5 Xbox Series » : rien qui montre vraiment le sujet
+  vidéo · recherche X « PS5 Xbox » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.25 · PAS PROPRE
+  carrousel prêt : « GTA 6 a rassemblé 22 millions de joueurs par jour à Noël » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (11.0 s)
+  reel · 12.6 s · 8 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhnBfAUDspy/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhnBglMgC0B/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : réponse en 2 s
