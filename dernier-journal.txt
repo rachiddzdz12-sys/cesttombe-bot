@@ -1,1 +1,85 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (34 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 11 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 1 infos
+Web · IGN FRANCE → 9 infos
+Web · JEUXVIDEO.COM → 3 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: MGsMovDjfnUVqcJWb, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: cgbpdxoZh1cEChYrl, status: FAILED)."
+  }
+}
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: Sl7Mod3kbtJG8FOuT, status: FAILED)."
+  }
+}
+151 infos fraîches et jamais traitées (sur 432 lues)
+   6/10 ✓ « Galerie d'images: GTA 6 Standout Vehicles »
+   7/10 ✓ « On a testé les voitures de GTA 6 en vrai »
+   0/10 ✗ pas une news « En vedette GTA 6 : soluce, retrouver Roxy et couper le courant »
+   9/10 ✗ déjà publiée « GTA 6 Reportedly Hits 65.4 Million Sales and Almost $6 Billion in Reve »
+   6/10 ✗ déjà publiée « GTA 6 Standout Vehicles »
+   5/10 ✗ déjà publiée « Les joueurs de GTA 6 pensent que Rockstar compte les laisser réduire l »
+   5/10 ✗ déjà publiée « Les joueurs de GTA 6 pensent que Rockstar compte les laisser réduire l »
+   0/10 ✗ pas une news « Grand Theft Auto 6: How To Save Nicole »
+   6/10 ✗ déjà publiée « GTA 6 Kordell Actor Clarifies Controversial Gaming Statement »
+   9/10 ✗ déjà publiée « GTA 6 has sold over 65 million copies, according to new analyst estima »
+   8/10 ✗ déjà publiée « GTA 6 Update Quietly Hides a Highly-Requested Feature, but There’s a C »
+   7/10 ✗ déjà publiée « Actor sues over Grand Theft Auto 6 character's resemblance to him »
+   6/10 ✓ « GTA 6 Karim Actor Explains Chapter 4's “Intimate” Scene »
+   7/10 ✗ déjà publiée « Les fans de GTA 6 pensent que Rockstar a discrètement rendu la mécaniq »
+   7/10 ✗ déjà publiée « Les fans de GTA 6 pensent que Rockstar a discrètement rendu la mécaniq »
+   4/10 ✗ trop faible (mini 6) « RenoDX DLSS5 Generic v10.8.0 brings photorealistic graphics to the Gra »
+   0/10 ✗ pas une news « GTA 6 Operation Savage Glory walkthrough »
+   0/10 ✗ pas une news « GTA 6 VC Baby walkthrough »
+   0/10 ✗ pas une news « GTA 6 Taking Liberties walkthrough »
+   6/10 ✓ « Japan Reveals Its Best-Selling Physical Game of 2026—and Zelda: Ocarin »
+   0/10 ✗ pas une news « ActuGaming vous souhaite une bonne année 2027 (et on a pas mal de chos »
+GAMING · 4 infos retenues, meilleure : « On a testé les voitures de GTA 6 en vrai » (7/10)
+  article · jeuxvideo.com
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « On a testé les voitures de GTA 6 en vrai »
+  article · fr.ign.com
+  article · 0 caractères lus
+  ⏭️ article illisible, info écartée : « Galerie d'images: GTA 6 Standout Vehicles »
+  article · thegamer.com
+  article · 3236 caractères lus
+  photo · 1 image(s) : 1600x900
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 Karim death scene Rafi Silver » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Karim death » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · PAS PROPRE
+  carrousel prêt : « L'acteur de Karim dans GTA 6 évoque la mort du personnage » (4 slides)
+  voix · contrôle OK (95%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.1 s)
+  reel · 10.8 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dhn1DZUDRTJ/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dhn1FFCAMmo/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 5 s
