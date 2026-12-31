@@ -9,28 +9,26 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: FegadVVNmfCbUz8No, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 42EeDszEh3Cpj6BmQ, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: rHxfC9SugANcCzgQk, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: cs4eXSOVa1u9WqBln, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 5aRf1pGzp32v1VbPA, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: HEPInNLBrxqMkF4Mw, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: gWWBW3iNW3cLWUeHq, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: g8Fi3Hc1dmAmIChIA, status: FAILED)."
   }
 }
-1 infos fraîches et jamais traitées (sur 36 lues)
-   3/10 ✗ pas une news « La B7, Timar, La Rvfleuze... Toute l'actu du jour est dans le Flash Ra »
-RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : réponse en 3 s
+0 infos fraîches et jamais traitées (sur 36 lues)
+RAP FR · aucune info fraîche
