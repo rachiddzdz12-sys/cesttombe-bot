@@ -9,26 +9,28 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: Be3L5c5Rk9JlyV6hy, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 4kQidOBIInXECfFR5, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: BefepqBkWhNqvih9w, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: bEZSzdknHobjYxc0w, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: YZI9gaMTPFfyCYMkt, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: duQcJCaLt1VchRO2M, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 0luig5bXaIdsHHjpt, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 8YcKYTnyLRgCSUSkJ, status: FAILED)."
   }
 }
-0 infos fraîches et jamais traitées (sur 36 lues)
-RAP FR · aucune info fraîche
+1 infos fraîches et jamais traitées (sur 36 lues)
+   4/10 ✗ trop faible (mini 6) « Morad a trouvé la solution pour plus qu’on ne lui jette de téléphones  »
+RAP FR · 0 infos retenues
+Gemini : gemini-flash-lite-latest : réponse en 3 s
