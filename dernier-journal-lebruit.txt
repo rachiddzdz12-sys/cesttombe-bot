@@ -9,26 +9,28 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: Tm5wMDHeMeFIxlp0A, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 3FuNmTIYz6qIHKe0q, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 6ZRff4Jb2jUoBRqqe, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 5OEiN5yfoVbnkcXQe, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: HDqT6rhql9e0DZJ5i, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: dRfOGGP94PNIkQJx8, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: lR3LVI6lUhnKv5TTq, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: Z2fLjxNWo0SbzVIFH, status: FAILED)."
   }
 }
-0 infos fraîches et jamais traitées (sur 36 lues)
-RAP FR · aucune info fraîche
+1 infos fraîches et jamais traitées (sur 36 lues)
+   2/10 ✗ pas une news « L’entrée de Kaaris sur ce son c’est fort 🤝 »
+RAP FR · 0 infos retenues
+Gemini : gemini-flash-lite-latest : réponse en 3 s
