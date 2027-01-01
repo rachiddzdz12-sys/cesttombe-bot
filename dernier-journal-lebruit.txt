@@ -9,25 +9,25 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: frv53EGpTYhy17pbA, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: JSDkdccuL2lh3GTfN, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: gLlWXcggxKXkpb1bn, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: hzH1CZm4TULBoTmsq, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: ylcXrxtynuibvCi88, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: kbPFDi4i2vXYBvDRA, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: L5Q0rC04HW52EgVnX, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: VUawFjkp9z4PsGf9w, status: FAILED)."
   }
 }
 0 infos fraîches et jamais traitées (sur 36 lues)

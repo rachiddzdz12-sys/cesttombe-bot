@@ -1,1 +1,80 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (37 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 10 infos
+Web · JEUXVIDEO.COM → 5 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 8mYQQbho1rHWHb7fq, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: WwPgOmHxZRv9InznN, status: FAILED)."
+  }
+}
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 5poVsPGRfMLqfz5yI, status: FAILED)."
+  }
+}
+80 infos fraîches et jamais traitées (sur 337 lues)
+   4/10 ✗ trop faible (mini 6) « Games that could potentially dethrone GTA VI | commentary »
+   4/10 ✗ trop faible (mini 6) « An enthusiast overclocked Grand Theft Auto VI on a laptop GeForce RTX  »
+   6/10 ✓ « GTA 6 Online Files Hint at Cash Caps Tied to Owned Properties »
+   5/10 ✗ trop faible (mini 6) « The community has recognized Crimson Desert GTA 6's main rival for the »
+   8/10 ✓ « GTA 6 Online may get an official FiveM equivalent called SixM with a t »
+   0/10 ✗ pas une news « GTA 5 Mods - Insane Ultra Photorealistic Graphics Mod And Enhanced GTA »
+   6/10 ✓ « Un YouTuber voyage au vrai Key Lento et croise des PNJ de GTA 6 en fai »
+   8/10 ✗ déjà publiée « GTA 6 actor sues Rockstar, claiming a main character has his face »
+   5/10 ✗ déjà publiée « Report: Rockstar allegedly speeds up GTA 6 relationship decay »
+   8/10 ✗ déjà publiée « GTA 6 Actor Sues Rockstar Over Boobie Ike’s Likeness »
+   5/10 ✗ trop faible (mini 6) « L.A. Noire 2 Leak: 2030 Claim, 0 Rockstar Confirmations »
+   0/10 ✗ pas une news « GTA 6: Doggie Bag | Gameplay Walkthrough (4K) »
+   7/10 ✓ « Grand Theft Auto VI Tops the UK Retail Charts »
+   5/10 ✗ trop faible (mini 6) « GTA 6 Player Finds Floating Beta Gun Developers Forgot About »
+   7/10 ✓ « C’est grâce à « GTA VI » que cette chanson de 2015 était la star du No »
+   6/10 ✓ « Après 120 heures sur GTA 6, un journaliste de jeuxvideo.com liste ce q »
+   8/10 ✗ déjà publiée « GTA VI : un acteur poursuit les créateurs du jeu, estimant qu'un perso »
+   5/10 ✗ trop faible (mini 6) « VIDEOS. Jeux vidéo : après le raz de marée provoqué par « GTA VI », si »
+   5/10 ✗ trop faible (mini 6) « Players have found an alternative to PengVIn to run GTA 6 on Windows w »
+   8/10 ✗ déjà publiée « Actor Behind ‘GTA 6’ Character Boobie Ike Sues Rockstar Games »
+   6/10 ✗ trop faible (mini 9) « Game of the Year 2026 – Overall Winner »
+GAMING · 6 infos retenues, meilleure : « GTA 6 Online may get an official FiveM equivalent called SixM with a trading pla » (8/10)
+  article · en.gamegpu.com
+  article · 2400 caractères lus
+  photo · 1 image(s) : 1920x1080
+  contexte · 1 complément(s) : GAMESRADAR
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 Online SixM FiveM » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Online SixM » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.12 · propre
+  carrousel prêt : « Take-Two dépose la marque SixM pour GTA 6 Online » (5 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (10.5 s)
+  reel · 12.1 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dhp3c98DzFB/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dhp3euNqZXx/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
