@@ -9,28 +9,26 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: df7zk8XAxlHLp0qEy, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: eaqfgdl61iQ1y3AiS, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: YFveTeay42SyTYgvY, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: NONvv7LiWFBzvMG9d, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: VAXhidZph0xaH0jrt, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: rTof9j8FqOdv5m1c6, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 6rbo6G4ZNNrqlRwWH, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: cNzivaFMx78vZ51Xf, status: FAILED)."
   }
 }
-1 infos fraîches et jamais traitées (sur 36 lues)
-   2/10 ✗ pas une news « Le passage à la nouvelle année en compagnie de PLK au FCKNYE Festival  »
-RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : réponse en 3 s
+0 infos fraîches et jamais traitées (sur 36 lues)
+RAP FR · aucune info fraîche
