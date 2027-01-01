@@ -9,30 +9,26 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: DYkgWDZcKXOJwx9Q0, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: fmJoehDkaJvAAisj1, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 76JirrJ2jCXBZD9UG, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: gWoLKEe7uBAaku6E1, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: g8a3whtwQvfSOAZOc, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: CGhOSNkHoNCntSkU5, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 5bGVVOz0KRy3U3qWz, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: R9MxeE8lJ9kYVS4Nl, status: FAILED)."
   }
 }
-3 infos fraîches et jamais traitées (sur 36 lues)
-   0/10 ✗ pas une news « 🗓️ Et si le 1er janvier devenait aussi le jour où la France se souvena »
-   2/10 ✗ pas une news « Déjà 12 ans pour ce classique de Gradur 😂 »
-   0/10 ✗ pas une news « Bonne année à tous l’équipe ! 🥂 »
-RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : réponse en 1 s
+0 infos fraîches et jamais traitées (sur 36 lues)
+RAP FR · aucune info fraîche
