@@ -1,1 +1,81 @@
-Pas de post : quota du jour atteint (6 posts)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (35 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 102 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 10 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 9 infos
+Web · JEUXVIDEO.COM → 5 infos
+Web · INSIDER GAMING → 2 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: yxoShoUW7yzkWhKgn, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: te72E4MOsIkPCHaLp, status: FAILED)."
+  }
+}
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: wxzIhL9uZY9w2DKvA, status: FAILED)."
+  }
+}
+125 infos fraîches et jamais traitées (sur 434 lues)
+   0/10 ✗ pas une news « Guide GTA 6 : où trouver Paleo Bro et sa panthère au mont Kalaga (et g »
+   8/10 ✗ déjà publiée « GTA 6 Actor Sues Rockstar Over Boobie Ike’s Likeness »
+   6/10 ✓ « L.A. Noire 2 Leak: 2030 Claim, 0 Rockstar Confirmations »
+   5/10 ✗ trop faible (mini 6) « GTA 6 crosses 70 fps on Asus ROG Xbox Ally X with frame generation but »
+   0/10 ✗ pas une news « GTA 6: Best Ending | Gameplay Walkthrough (4K) »
+   7/10 ✗ déjà publiée « GTA 6 : une option cachée s’attaque au vignettage qui agace les joueur »
+   0/10 ✗ pas une news « GTA 6: The End of the Road | Gameplay Walkthrough (4K) »
+   0/10 ✗ pas une news « GTA 6: Operation Savage Glory | Gameplay Walkthrough (4K) »
+   0/10 ✗ pas une news « GTA 6: Bird in the Hand | Gameplay Walkthrough (4K) »
+   7/10 ✓ « Agenda - Metroid Ravenous, Stranger Than Heaven, Until Dawn 2... Les s »
+   6/10 ✓ « Après le raz de marée "GTA VI", six jeux vidéo à surveiller en 2027 »
+   7/10 ✓ « Grand Theft Auto VI Tops the UK Retail Charts »
+   6/10 ✓ « GTA 6 Player Finds Floating Beta Gun Developers Forgot About »
+   0/10 ✗ pas une news « GTA 6 sur PS5 : voici l’accessoire surprenant qui fait sensation chez  »
+   6/10 ✓ « Les joueurs ont trouvé une alternative à PengVIn pour faire tourner GT »
+   6/10 ✗ déjà publiée « Players have found an alternative to PengVIn to run GTA 6 on Windows w »
+   0/10 ✗ pas une news « How To Destroy All Synthetic Drug Labs In GTA 6 »
+   8/10 ✗ déjà publiée « Actor Behind ‘GTA 6’ Character Boobie Ike Sues Rockstar Games, Claimin »
+   4/10 ✗ trop faible (mini 6) « Le développeur du portage de GTA VI a testé Victory Bogdy V3.5 sur une »
+   7/10 ✓ « Les joueurs de Grand Theft Auto VI ont révélé les conditions permettan »
+   0/10 ✗ pas une news « 9 Video Games That Impressed Us In 2026 »
+   0/10 ✗ pas une news « Bonne année 2027 à toute la communauté GTA6Modding ! »
+   0/10 ✗ pas une news « Media Stocks Winners & Losers In 2026: Shares Catch Year-End Break As  »
+   5/10 ✗ déjà publiée « Virtual cruelty should not be harmless fun »
+GAMING · 7 infos retenues, meilleure : « Agenda - Metroid Ravenous, Stranger Than Heaven, Until Dawn 2... Les sorties JV  » (7/10)
+  article · 3312 caractères lus
+  photo · 2 image(s) : 800x800, 1920x1080
+  visuels · steam « Stranger Than Heaven » → 4 image(s)
+  vidéo · recherche X « Stranger Than Heaven gameplay » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Stranger Than » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo2 · zoom 1.0 · propre
+  carrousel prêt : « Les sorties de jeux vidéo du mois de janvier 2027 » (5 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (8.5 s)
+  reel · 10.2 s · 6 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhpVGzXIHsN/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhpVIsCI9Ku/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 2 s
