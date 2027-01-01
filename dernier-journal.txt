@@ -1,1 +1,81 @@
-Pas de post : dernier post il y a 90 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (37 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 2 infos
+Web · IGN FRANCE → 10 infos
+Web · JEUXVIDEO.COM → 6 infos
+Web · INSIDER GAMING → 1 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: bHoak07eNO1yhTlzd, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: XewQQrv7IKWty8MjA, status: FAILED)."
+  }
+}
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: BZtPyMfQzXxYnJnTD, status: FAILED)."
+  }
+}
+86 infos fraîches et jamais traitées (sur 335 lues)
+   8/10 ✓ « GTA 6 Easter Egg: Little Arthur Morgan Discovered »
+   1/10 ✗ pas une news « What Did The Nu World Get Before GTA VI? »
+   0/10 ✗ pas une news « GTA 6 Sunrise RV Park Key Valuables – All Locations and Safe Code »
+   0/10 ✗ pas une news « 5 Best Motorcycles In GTA 6, Ranked »
+   6/10 ✓ « Michael Jai White Explains Why He Hasn't Played GTA 6 »
+   0/10 ✗ pas une news « Missing Persons in GTA 6: The Complete Walkthrough for the Secret Port »
+   2/10 ✗ pas une news « Crimson Desert GTA 6 GOTY Claim: 87% Steam, 0 Polls »
+   7/10 ✓ « GTA 6: Why 60 FPS is IMPOSSIBLE on Consoles (The CPU Bottleneck Explai »
+   7/10 ✓ « Unofficial GTA 6 PC Port Adds PS5 Pro Ray Tracing Mode, Hits 74 FPS In »
+   8/10 ✓ « Game of the Year: #1 - GTA 6 Is the Game of the Generation »
+   0/10 ✗ pas une news « How To Find Nudist Yachts In GTA 6—Topless Party Boat Location »
+   0/10 ✗ pas une news « How To Find Nudist Yachts In GTA 6—Topless Party Boat Location »
+   6/10 ✓ « Lucia Caminos' customization in GTA 6 combines six iconic femme fatale »
+   7/10 ✗ déjà publiée « Actor Sues Rockstar and Take-Two Over Alleged GTA VI Likeness Use »
+   7/10 ✗ déjà publiée « Actor Sues Rockstar and Take-Two Over Alleged GTA VI Likeness Use »
+   6/10 ✓ « January 7 Could Be a Very Exciting Day for GTA 6 Players »
+   4/10 ✗ trop faible (mini 6) « Carly Rae Jepsen brings song 'GTA VI' revived to Times Square »
+   7/10 ✓ « GTA 6 Online Files Hint at Cash Caps Tied to Owned Properties »
+   8/10 ✓ « Empreintes grasses, cernes sous les yeux, déformations : les détails l »
+   0/10 ✗ pas une news « GTA 6 Has an Overlooked Location That's Perfect for Taking Photos »
+GAMING · 9 infos retenues, meilleure : « GTA 6 Easter Egg: Little Arthur Morgan Discovered » (8/10)
+  article · tech.yahoo.com
+  article · 161 caractères lus
+  ⏭️ article illisible, info écartée : « GTA 6 Easter Egg: Little Arthur Morgan Discovered »
+  article · pushsquare.com
+  article · 1733 caractères lus
+  photo · 1 image(s) : 1280x720
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 Leonida gameplay trailer » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Leonida » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « GTA 6 est élu jeu de la génération par Push Square » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.5 s)
+  reel · 11.2 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhqZ1HlCVmD/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhqZ3M5vZ-j/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 3 s
