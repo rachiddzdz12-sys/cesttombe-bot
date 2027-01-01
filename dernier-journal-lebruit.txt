@@ -1,7 +1,7 @@
 Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
-Instagram · @le.bruit.rap (35 abonnés)
+Instagram · @le.bruit.rap (37 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 0 / 100
 Rap · @rap.minute → 12 posts lus
 Rap · @rapfractusofficiel → 12 posts lus
@@ -9,25 +9,25 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: JSDkdccuL2lh3GTfN, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: CakpjkvXh4rzqBGWL, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: hzH1CZm4TULBoTmsq, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: Q7RXhHw5wq39JeWVf, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: kbPFDi4i2vXYBvDRA, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: gr689obM96hGh0gWC, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: VUawFjkp9z4PsGf9w, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: EKQzTf3tp47EorzF1, status: FAILED)."
   }
 }
 0 infos fraîches et jamais traitées (sur 36 lues)
