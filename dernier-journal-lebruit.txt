@@ -1,7 +1,7 @@
 Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
-Instagram · @le.bruit.rap (45 abonnés)
+Instagram · @le.bruit.rap (46 abonnés)
 Instagram · posts publiés par l'API sur 24 h : 6 / 100
 Rap · @rap.minute → 12 posts lus
 Rap · @rapfractusofficiel → 12 posts lus
@@ -9,28 +9,28 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: H7J9lQKTkLrbcwfpX, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: slqDhH4winLKrg5EW, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 3Da124kB1LpmdWJZ1, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 2EKYCVaRPvMRHEoxZ, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 3k19dMPXaIGDhImBK, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: Nk9rLC3Ff0wOOJ1ow, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: xfd5osS9tEdJ3G7Q1, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: RrjpgYTdFLQzU4ouB, status: FAILED)."
   }
 }
 1 infos fraîches et jamais traitées (sur 36 lues)
    8/10 ✗ déjà publiée « Kalash criminel de retour en 2027 🤯 »
 RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 1 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s
