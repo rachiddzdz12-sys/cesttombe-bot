@@ -2,13 +2,13 @@ Mode : auto
 Meta · token valide (utilisateur : cesttombe-bot)
 Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
 Instagram · @cesttombe.actu (38 abonnés)
-Instagram · posts publiés par l'API sur 24 h : 15 / 100
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
 Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
   9 infos retenues après filtre
 Web · GOOGLE ACTU → 100 infos
 Web · GOOGLE NEWS → 100 infos
-Web · BING ACTU → 11 infos
-Web · BING ACTU VI → 12 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 11 infos
 Web · ROCKSTAR INTEL → 10 infos
 Web · DEXERTO → 50 infos
 Web · GTA BOOM → 30 infos
@@ -17,60 +17,59 @@ Web · GTABASE → 30 infos
 Web · GAMEKULT → 3 infos
 Web · IGN FRANCE → 10 infos
 Web · JEUXVIDEO.COM → 7 infos
-Web · INSIDER GAMING → 1 infos
+Web · INSIDER GAMING → 0 infos
 Instagram · @rockstargames → 12 posts lus, 12 gardés
 Instagram · @playstationfr → 12 posts lus, 0 gardés
 X · @RockstarGames → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: LUm0uUU9eEoUfDcgc, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: svFjMA2fZbIPjmCmj, status: FAILED)."
   }
 }
 X · @RockstarIntel → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: q4HtMUmOOZiACHDSV, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: KZgFVclLCxQzZ4IaX, status: FAILED)."
   }
 }
-76 infos fraîches et jamais traitées (sur 435 lues)
-   6/10 ✓ « GTA 6 : derrière Vice City, Rockstar Games dépeint une Amérique bien p »
+77 infos fraîches et jamais traitées (sur 434 lues)
+   0/10 ✗ pas une news « GTA 6 Toilet Glitch – How to Make Millions in Minutes »
+   0/10 ✗ pas une news « GTA 6 vehicle controls: how to use turn signals, turn off the engine,  »
+   6/10 ✓ « A Far-Fetched ‘GTA 6’ Storyline Has Now Come To The Real World »
+   0/10 ✗ pas une news « GTA 6 : vous pouvez conduire votre propre Batmobile dans Vice City »
+   7/10 ✓ « « Aider toute une génération de jeunes hommes à bien traiter les femme »
+   6/10 ✓ « Le développeur CNF de Grand Theft Auto VI sur PC a révélé son projet d »
+   6/10 ✗ déjà publiée « Grand Theft Auto VI PC developer CNF has revealed plans for an upcomin »
+   7/10 ✓ « GTA 6 Fan Spots Hidden Message During Secret UFO Encounter »
+   8/10 ✗ déjà publiée « GTA 6 Makes It Harder To Maintain a Relationship in New Update »
+   8/10 ✗ déjà publiée « GTA 6 sur PC au premier trimestre 2027, rumeurs avant le CES »
+   5/10 ✗ trop faible (mini 6) « Les captures d'écran de Grand Theft Auto VI avec DLSS 5 montrent la di »
+   5/10 ✗ déjà publiée « Grand Theft Auto VI screenshots with DLSS 5 show the difference betwee »
+   6/10 ✓ « Portage non officiel PC de Grand Theft Auto VI CNF v2 lancé le GeForce »
+   6/10 ✗ déjà publiée « Unofficial PC port of Grand Theft Auto VI CNF v2 launched on GeForce R »
+   7/10 ✓ « La version en ligne ou sur PC de GTA 6 pourrait être dévoilée la semai »
+   6/10 ✓ « Un mod pour GTA 6 permet aux joueurs de jouer à GTA 6 dans GTA 6 sur l »
+   0/10 ✗ pas une news « Yes, you can play GTA 6 on Xbox One, but there are a few compromises »
+   6/10 ✗ déjà publiée « GTA 6 : derrière Vice City, Rockstar Games dépeint une Amérique bien p »
+   7/10 ✗ déjà publiée « Actor Sues Rockstar Games and Take-Two Over Unauthorized Likeness in G »
    8/10 ✗ déjà publiée « Selon quatre sources, Grand Theft Auto VI pourrait sortir sur PC entre »
-   8/10 ✗ déjà publiée « Grand Theft Auto VI could be released on PC between January and March  »
-   7/10 ✗ déjà publiée « Take-Two CEO Strauss Zelnick to attend CES 2027 as GTA 6 PC and Online »
-   4/10 ✗ trop faible (mini 6) « The Grand Theft Auto VI CNF port build beat Tequila and ViceHook by 5  »
-   4/10 ✗ trop faible (mini 6) « GTA 6 Story DLC Theory: Five January Chapters Claim Has No Source »
-   6/10 ✓ « GTA 6 mod lets players play GTA 6 inside GTA 6 using Jason's in-game T »
-   3/10 ✗ pas une news « Noté 19/20, le génial jeu en monde ouvert de Rockstar est à moins de 1 »
-   7/10 ✓ « GTA 6: Reports Suggest Major Update About Online Mode Will Be Announce »
-   7/10 ✗ déjà publiée « GTA 6 : une mise à jour discrète rend la relation entre Jason et Lucia »
-   7/10 ✗ déjà publiée « GTA 6 PC & Online hopes surge as Take-Two CEO joins Geoff Keighley at  »
-   7/10 ✓ « Michael Jai White provoque les fans de GTA 6 et ne compte pas s’excuse »
-   6/10 ✓ « Un film d'animation Demon Slayer fait entièrement par IA, la fatigue q »
-   6/10 ✓ « Bilan jeu vidéo 2026 entre sacre de GTA 6 et virages de l’IA »
-   7/10 ✗ déjà publiée « Take-Two CEO Joins CES 2027 Keynote Amid GTA 6 PC and Online Rumors »
-   5/10 ✗ trop faible (mini 6) « ‘Grand Theft Auto VI’ Theory Suggests Unsettling NPCs Are ‘Trapped Sou »
-   5/10 ✗ trop faible (mini 6) « GTA 6 Leaker Cyberleek Still Hasn't Been Caught »
-   4/10 ✗ pas une news « GTA 6 Players Reveal the Hardest Place to Rob »
-   3/10 ✗ pas une news « GTA 6 : cette petite astuce de furtivité pourrait bien changer vos inf »
-   7/10 ✗ déjà publiée « GTA 6 online : Le patron de Take-Two prendra la parole le 7 janvier, e »
-GAMING · 6 infos retenues, meilleure : « GTA 6: Reports Suggest Major Update About Online Mode Will Be Announced Soon » (7/10)
-  article · fandomwire.com
+GAMING · 7 infos retenues, meilleure : « « Aider toute une génération de jeunes hommes à bien traiter les femmes » : ce d » (7/10)
+  article · jeuxvideo.com
   article · 0 caractères lus
-  ⏭️ article illisible, info écartée : « GTA 6: Reports Suggest Major Update About Online Mode Will B »
-  article · begeek.fr
-  article · 3162 caractères lus
-  photo · 1 image(s) : 1344x756
-  contexte · 3 complément(s) : CNEWS, DEXERTO
+  ⏭️ article illisible, info écartée : « « Aider toute une génération de jeunes hommes à bien traiter »
+  article · thegamer.com
+  article · 2174 caractères lus
+  photo · 1 image(s) : 1600x900
   visuels · steam « Grand Theft Auto VI » → 4 image(s)
-  vidéo · recherche X « Michael Jai White Vlad TV interview » : rien qui montre vraiment le sujet
-  vidéo · recherche X « Michael Jai » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 UFO secret message Morse code » : rien qui montre vraiment le sujet
+  vidéo · recherche X « UFO secret » : rien qui montre vraiment le sujet
   vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
-  couverture · photo1 · zoom 1.12 · propre
-  carrousel prêt : « Michael Jai White provoque les fans de GTA 6 » (4 slides)
-  voix · contrôle OK (96%, essai 1, gemini-3.1-flash-tts-preview)
-  voix · Gemini (Aoede) (8.2 s)
-  reel · 9.9 s · 6 plans dont 0 extraits vidéo · voix + musique
-  ✅ PUBLIÉ : https://www.instagram.com/p/DhsctuSjqz5/
-  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhscvHKB06W/
+  couverture · photo1 · zoom 1.6 · propre
+  carrousel prêt : « Un OVNI caché un message en morse dans GTA 6 » (4 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.1 s)
+  reel · 10.7 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/DhstVapjQrG/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/DhstXSVpklQ/
   ✅ STORY PUBLIÉE (vidéo)
-Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 3 s
+Gemini : gemini-flash-lite-latest : réponse en 2 s · gemini-flash-lite-latest : réponse en 6 s
