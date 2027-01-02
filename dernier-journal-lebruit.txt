@@ -9,28 +9,26 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: K98v0vwBeVVLjGC0R, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: NfQt8U9ZN7XdmME14, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: i6YCiHdAQzasnjf80, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 4twkYCIlKkC89evrn, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: galviiRL0NOGd7MOM, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: URdetZqVBmK2nm6lQ, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: SyD7kvUMVdZfWK7HU, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: bFA4sVpyso2Jd0Hlh, status: FAILED)."
   }
 }
-1 infos fraîches et jamais traitées (sur 36 lues)
-   2/10 ✗ pas une news « 🍿 On va bien manger en 2027 ! »
-RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : réponse en 0 s
+0 infos fraîches et jamais traitées (sur 36 lues)
+RAP FR · aucune info fraîche
