@@ -1,1 +1,40 @@
-Pas de post : dernier post il y a 208 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (57 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: QpQriggjKXXuDzDjD, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 5ddfKZ34oscZrQNHf, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: Ty6HWCrRRXxphXvDM, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: jPmKZGkzMY7f7xVOY, status: FAILED)."
+  }
+}
+5 infos fraîches et jamais traitées (sur 36 lues)
+   2/10 ✗ pas une news « Archives YouTube 2018 : 24h avec Jul & Alonzo à Cannes 🔥 »
+   0/10 ✗ pas une news « Et si les affiches de films cultes avaient été complètement différente »
+   5/10 ✗ trop faible (mini 6) « Kaaris se lâche sur la fin du couplet 🥶 »
+   8/10 ✗ déjà publiée « 🔥 « Je m’arrête là en vrai, je finis même pas le son… 2027, l’album ar »
+   8/10 ✗ déjà publiée « Kalash criminel de retour en 2027 🤯 »
+RAP FR · 0 infos retenues
+Gemini : gemini-flash-lite-latest : réponse en 4 s
