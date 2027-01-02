@@ -1,1 +1,36 @@
-Pas de post : hors horaires (09:01 à Paris)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (45 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 6 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: HVcs93xlGHOfFJ2QS, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: eAHXclBfnuwSGKGxJ, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: tZukboejXdPDOfkxu, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: Ii1FME6UH5GACdO1V, status: FAILED)."
+  }
+}
+1 infos fraîches et jamais traitées (sur 36 lues)
+   2/10 ✗ pas une news « Oli est le plus grand fan de Booba 🤣 »
+RAP FR · 0 infos retenues
+Gemini : gemini-flash-lite-latest : réponse en 0 s
