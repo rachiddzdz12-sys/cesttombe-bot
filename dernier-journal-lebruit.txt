@@ -1,1 +1,56 @@
-Pas de post : dernier post il y a 148 min (minimum 210)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @le.bruit.rap (53 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 9 / 100
+Rap · @rap.minute → 12 posts lus
+Rap · @rapfractusofficiel → 12 posts lus
+Rap · @booska_p → 12 posts lus
+X · @RapFrActus → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: ZLrhysTNWYpsX6ulf, status: FAILED)."
+  }
+}
+X · @FrenchRapUS → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: AGBpcooNkix1J93tN, status: FAILED)."
+  }
+}
+X · @Rapunchline → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: kROjpIb1CdCkGNwMq, status: FAILED)."
+  }
+}
+X · @SpotifyFrance → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: ELNAYoehJseuFqof9, status: FAILED)."
+  }
+}
+7 infos fraîches et jamais traitées (sur 36 lues)
+   6/10 ✓ « Young Thug et Paul Pogba qui se checkent. Qui aurait pu imaginer ce cr »
+   0/10 ✗ pas une news « Classement à l’aveugle des jeux vidéos 🎮 »
+   4/10 ✗ trop faible (mini 6) « Archives Youtube 2018 : PLK au studio pendant l’enregistrement du morc »
+   2/10 ✗ pas une news « Niska a carrément mouillé le maillot là 😂 »
+   2/10 ✗ pas une news « Theodora a ressorti un T-shirt de fou 🤣 »
+   8/10 ✗ déjà publiée « 🔥 « Je m’arrête là en vrai, je finis même pas le son… 2027, l’album ar »
+   8/10 ✗ déjà publiée « Kalash criminel de retour en 2027 🤯 »
+RAP FR · 1 infos retenues, meilleure : « Young Thug et Paul Pogba qui se checkent. Qui aurait pu imaginer ce crossover ? » (6/10)
+  photo · 1 image(s) : 720x1280
+  visuels · deezer « Young Thug » → 4 image(s)
+  vidéo · recherche X « Young Thug Paul Pogba check » : rien qui montre vraiment le sujet
+  vidéo · recherche X « Young Thug » : rien qui montre vraiment le sujet
+  vidéo · @paulpogba : pas de vidéo récente liée à l'info
+  couverture LE BRUIT · photo1 · haut
+  carrousel prêt : « Young Thug et Paul Pogba se checkent » (4 slides)
+  voix · contrôle OK (100%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (11.3 s)
+  voix · 11.3 s → accélérée ×1.03 (11.0 s)
+  reel LE BRUIT · 12.2 s · 6 plans · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dhs3unmj-vn/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dhs3w2aRITe/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 1 s · gemini-flash-lite-latest : réponse en 7 s
