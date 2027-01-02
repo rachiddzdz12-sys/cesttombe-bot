@@ -9,28 +9,28 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: HVcs93xlGHOfFJ2QS, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: K98v0vwBeVVLjGC0R, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: eAHXclBfnuwSGKGxJ, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: i6YCiHdAQzasnjf80, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: tZukboejXdPDOfkxu, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: galviiRL0NOGd7MOM, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: Ii1FME6UH5GACdO1V, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: SyD7kvUMVdZfWK7HU, status: FAILED)."
   }
 }
 1 infos fraîches et jamais traitées (sur 36 lues)
-   2/10 ✗ pas une news « Oli est le plus grand fan de Booba 🤣 »
+   2/10 ✗ pas une news « 🍿 On va bien manger en 2027 ! »
 RAP FR · 0 infos retenues
 Gemini : gemini-flash-lite-latest : réponse en 0 s
