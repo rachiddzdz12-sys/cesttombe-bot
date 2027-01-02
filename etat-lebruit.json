@@ -127,7 +127,8 @@
   "ig:18117075632289158": "2027-01-01T21:02:06.018439+00:00",
   "ig:18121625369172738": "2027-01-02T10:01:52.616486+00:00",
   "ig:18155127169562513": "2027-01-02T10:36:39.600706+00:00",
-  "ig:17984067411190519": "2027-01-02T11:31:32.206951+00:00"
+  "ig:17984067411190519": "2027-01-02T11:31:32.206951+00:00",
+  "ig:18000038847096026": "2027-01-02T13:02:08.511649+00:00"
  },
  "publies": [
   {
@@ -1386,6 +1387,15 @@
    "lien": "https://www.instagram.com/p/DhqueQDDSoP/",
    "reel": "https://www.instagram.com/reel/DhqugR-xsj6/",
    "story": "18120338831114086"
+  },
+  {
+   "ts": "2027-01-02T13:02:08.511649+00:00",
+   "categorie": "RAP FR",
+   "titre": "B.B Jacques annonce son nouveau projet Bluebird pour 2027",
+   "source_id": "ig:18000038847096026",
+   "lien": "https://www.instagram.com/p/DhscQolDeKB/",
+   "reel": "https://www.instagram.com/reel/DhscSrYqvSz/",
+   "story": "18103838660400243"
   }
  ],
  "x_mois": {

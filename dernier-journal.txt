@@ -1,1 +1,65 @@
-Pas de post : dernier post il y a 119 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (38 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  9 infos retenues après filtre
+Web · GOOGLE ACTU → 100 infos
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 3 infos
+Web · IGN FRANCE → 10 infos
+Web · JEUXVIDEO.COM → 7 infos
+Web · INSIDER GAMING → 1 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 8QWt9ZUfM3YSXOagc, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: LpJmJofVVELzjo2eT, status: FAILED)."
+  }
+}
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 61PiJQW9thSrTdzaC, status: FAILED)."
+  }
+}
+90 infos fraîches et jamais traitées (sur 436 lues)
+   0/10 ✗ pas une news « How to Use a Parachute in GTA 6 – Controls and Where to Get One »
+   0/10 ✗ pas une news « GTA 6 Missable Guide by Chapter: All Missions, Weapons & Cars »
+   3/10 ✗ trop faible (mini 6) « This Is Vegas, le GTA-like annulé à Las Vegas, refait surface, mais n' »
+   5/10 ✗ trop faible (mini 6) « A player ditched the PlayStation 5 for an unofficial port of Grand The »
+   6/10 ✓ « GTA VI Leaker Cyberleek Remains Unidentified as Fake PC Downloads Spre »
+   8/10 ✗ déjà publiée « Selon quatre sources, Grand Theft Auto VI pourrait sortir sur PC entre »
+   8/10 ✗ déjà publiée « Grand Theft Auto VI could be released on PC between January and March  »
+   7/10 ✗ déjà publiée « Take-Two CEO Strauss Zelnick to attend CES 2027 as GTA 6 PC and Online »
+   0/10 ✗ pas une news « GTA 6: How to Register & Store Giorgio’s Cars »
+   0/10 ✗ pas une news « GTA 6 : pensez à faire cette manipulation avant chaque gros braquage »
+   0/10 ✗ pas une news « GTA 6: From Jason’s boat to Kirk’s quest, how to find the Skunk Ape »
+   0/10 ✗ pas une news « Dinka Sugoi GTA 6 : la Honda Civic Type R FK8 du jeu »
+   0/10 ✗ pas une news « Emperor Vectre GTA 6 : la Lexus RC F du jeu, selon GTABase »
+   0/10 ✗ pas une news « Coil Raiden GTA 6 : la Tesla Model S électrique du jeu ? »
+   0/10 ✗ pas une news « Fathom FR36 GTA 6 : le coupé Infiniti G35 V35 du jeu »
+   0/10 ✗ pas une news « Albany Cavalcade XL GTA 6 : le Cadillac Escalade-V du jeu »
+   4/10 ✗ trop faible (mini 6) « La version CNF de Grand Theft Auto VI a battu Tequila et ViceHook de 5 »
+   4/10 ✗ déjà publiée « The Grand Theft Auto VI CNF port build beat Tequila and ViceHook by 5  »
+   5/10 ✗ trop faible (mini 6) « Zelda vs GTA 6 in Japan: Zelda Eyes the #1 Physical Spot »
+   4/10 ✗ déjà publiée « GTA 6 Story DLC Theory: Five January Chapters Claim Has No Source »
+GAMING · 1 infos retenues, meilleure : « GTA VI Leaker Cyberleek Remains Unidentified as Fake PC Downloads Spread Malware » (6/10)
+  article · lien Google Actualités non décodé : titre seul
+  ⏭️ article illisible, info écartée : « GTA VI Leaker Cyberleek Remains Unidentified as Fake PC Down »
+Gemini : gemini-flash-lite-latest : réponse en 2 s
