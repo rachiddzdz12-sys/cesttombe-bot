@@ -9,29 +9,28 @@ Rap · @booska_p → 12 posts lus
 X · @RapFrActus → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: 1CKm3EAz0uwZuK79O, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: H7J9lQKTkLrbcwfpX, status: FAILED)."
   }
 }
 X · @FrenchRapUS → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: dZCTaOtvqKdRmkHfn, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 3Da124kB1LpmdWJZ1, status: FAILED)."
   }
 }
 X · @Rapunchline → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: PsCUMfHic9nlB0DIC, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: 3k19dMPXaIGDhImBK, status: FAILED)."
   }
 }
 X · @SpotifyFrance → refus Apify HTTP 400 : {
   "error": {
     "type": "run-failed",
-    "message": "Actor run did not succeed (run ID: YbKPm5QqKHnWBU3d0, status: FAILED)."
+    "message": "Actor run did not succeed (run ID: xfd5osS9tEdJ3G7Q1, status: FAILED)."
   }
 }
-2 infos fraîches et jamais traitées (sur 36 lues)
+1 infos fraîches et jamais traitées (sur 36 lues)
    8/10 ✗ déjà publiée « Kalash criminel de retour en 2027 🤯 »
-   2/10 ✗ pas une news « 🎬 On va très bien manger en 2027 ! »
 RAP FR · 0 infos retenues
-Gemini : gemini-flash-lite-latest : réponse en 1 s
+Gemini : gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : réponse en 1 s
