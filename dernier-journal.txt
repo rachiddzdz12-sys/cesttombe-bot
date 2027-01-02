@@ -1,1 +1,81 @@
-Pas de post : dernier post il y a 89 min (minimum 120)
+Mode : auto
+Meta · token valide (utilisateur : cesttombe-bot)
+Meta · autorisations du token : ads_read, business_management, instagram_basic, instagram_content_publish, instagram_manage_insights, instagram_manage_messages, pages_read_engagement, pages_show_list, public_profile
+Instagram · @cesttombe.actu (38 abonnés)
+Instagram · posts publiés par l'API sur 24 h : 18 / 100
+Gaming · https://www.actugaming.net/actualites/feed/ → HTTP 200
+  10 infos retenues après filtre
+Web · GOOGLE ACTU → HTTP 429
+Web · GOOGLE NEWS → 100 infos
+Web · BING ACTU → 12 infos
+Web · BING ACTU VI → 12 infos
+Web · ROCKSTAR INTEL → 10 infos
+Web · DEXERTO → 50 infos
+Web · GTA BOOM → 30 infos
+Web · GAMESRADAR → 50 infos
+Web · GTABASE → 30 infos
+Web · GAMEKULT → 3 infos
+Web · IGN FRANCE → 10 infos
+Web · JEUXVIDEO.COM → 8 infos
+Web · INSIDER GAMING → 0 infos
+Instagram · @rockstargames → 12 posts lus, 12 gardés
+Instagram · @playstationfr → 12 posts lus, 0 gardés
+X · @RockstarGames → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: 2fpK5OSgydiAj0st3, status: FAILED)."
+  }
+}
+X · @RockstarIntel → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: j1rH8Mb2xrRZBq6ZP, status: FAILED)."
+  }
+}
+X · @recherche → refus Apify HTTP 400 : {
+  "error": {
+    "type": "run-failed",
+    "message": "Actor run did not succeed (run ID: KW6ByjgEXSR7LnWQZ, status: FAILED)."
+  }
+}
+61 infos fraîches et jamais traitées (sur 337 lues)
+   0/10 ✗ pas une news « GTA 6 - All Fitness Challenges & How to Complete Them »
+   3/10 ✗ pas une news « GTA 6: The 60 FPS Hack for PS5 Pro & Series X (And Why It's Flawed!) »
+   0/10 ✗ pas une news « GTA 6 meditation locations: all 10 spots and how to complete all 18 se »
+   5/10 ✗ trop faible (mini 6) « Did You Spot This Saw Reference in GTA 6?! »
+   0/10 ✗ pas une news « Don't Miss Any Of GTA 6's Iconic Landmarks With This Complete Map Loca »
+   6/10 ✓ « Man lists GTA 6 truck on Facebook Marketplace and people actually try  »
+   5/10 ✗ trop faible (mini 6) « GTA 6’s Airbnb Parody Has $356 in Cash Up for Grabs »
+   3/10 ✗ pas une news « You Cannot Book the GTA 6 Airbnb Parody CribCrash But You Can Rob It »
+   0/10 ✗ pas une news « 8 Things You SHOULD do Before Beating GTA 6 »
+   0/10 ✗ pas une news « WAiNK Scan The Strangest Places In GTA 6 With This Map Of Curiosities »
+   6/10 ✓ « GTA 6 PC Window: 4 Sources, 0 Rockstar Confirmations »
+   4/10 ✗ pas une news « The 60 Funniest "GTA VI" Memes On The Internet »
+   6/10 ✓ « From Vice City to Times Square: Carly Rae Jepsen sings her GTA VI hit »
+   0/10 ✗ pas une news « GTA 6 1010 Snapmatic Not Showing Up – Is the Quest Missable? »
+   0/10 ✗ pas une news « GTA 6 wallpapers: download official 4K, HD and mobile backgrounds »
+   2/10 ✗ pas une news « Long before GTA 6 was cutting to the chase with slick montages, there  »
+   7/10 ✓ « A Far-Fetched ‘GTA 6’ Storyline Has Now Come To The Real World »
+   4/10 ✗ pas une news « Quel est le meilleur GTA de l'ère PS2 : GTA 3, Vice City ou San Andrea »
+   6/10 ✓ « « Aider toute une génération de jeunes hommes à bien traiter les femme »
+   7/10 ✓ « Grand Theft Auto VI PC developer CNF has revealed plans for an upcomin »
+GAMING · 6 infos retenues, meilleure : « A Far-Fetched ‘GTA 6’ Storyline Has Now Come To The Real World » (7/10)
+  article · forbes.com
+  article · 43 caractères lus
+  ⏭️ article illisible, info écartée : « A Far-Fetched ‘GTA 6’ Storyline Has Now Come To The Real Wor »
+  article · en.gamegpu.com
+  article · 1780 caractères lus
+  photo · 1 image(s) : 1920x1080
+  visuels · steam « Grand Theft Auto VI » → 4 image(s)
+  vidéo · recherche X « GTA 6 PC unofficial port cnf » : rien qui montre vraiment le sujet
+  vidéo · recherche X « PC unofficial » : rien qui montre vraiment le sujet
+  vidéo · recherche X « GTA 6 gameplay » : rien qui montre vraiment le sujet
+  couverture · photo1 · zoom 1.0 · propre
+  carrousel prêt : « GTA 6 : le portage PC non officiel reçoit un patch » (5 slides)
+  voix · contrôle OK (98%, essai 1, gemini-3.1-flash-tts-preview)
+  voix · Gemini (Aoede) (9.0 s)
+  reel · 10.6 s · 7 plans dont 0 extraits vidéo · voix + musique
+  ✅ PUBLIÉ : https://www.instagram.com/p/Dhs-vEWDZGM/
+  ✅ REEL PUBLIÉ : https://www.instagram.com/reel/Dhs-zs6uIhm/
+  ✅ STORY PUBLIÉE (vidéo)
+Gemini : gemini-flash-lite-latest : réponse en 6 s · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-lite-latest : surchargé (HTTP 503) · gemini-flash-latest : réponse en 29 s
